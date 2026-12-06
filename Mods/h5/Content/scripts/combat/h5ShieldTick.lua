@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Proxy = require("lib/kadAiProxy")   -- Round 344: precise bonus removal (mark-fix)
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -55,7 +55,7 @@ function Script:onAfterAttacked(server, battle, unit, other, payload)
 	server:removeUnitBonuses(battle, unit, unit:getBonuses({ type = USED }))
 	if used >= (self.val or 0) then
 		-- Capacity used up: remove the shield (combat event bonus with spell source)
-		local shield = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER", sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
+		local shield = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER", sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
 			return b:getSourceID() == "heroes-memorial.h5:h5CelestialShield" or b:getSourceID() == "h5CelestialShield"
 		end)
 		if shield:size() > 0 then server:removeUnitBonuses(battle, unit, shield) end

@@ -5,7 +5,7 @@
 ---   - once any own stack has acted (after draining once), all other own stacks are marked "already drained this round" (drainedMana),
 ---     so the engine no longer lets them drain. The engine clears this mark at the start of a new round.
 --- Limitation: Lua has no interface to change hero mana (only adventure map scripts can), so the drained mana cannot go to the own hero; the enemy hero just loses it.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

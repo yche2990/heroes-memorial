@@ -128,7 +128,7 @@ function Script:summon(mechanics, server, battle, hex)
 		local any = battle:getUnitsIf(function(u) return u:isAlive() end)
 		if not (any[1] and L.hasCarrier(any[1], watch)) then
 			server:addBattleBonus(battle, {
-				type       = "COMBAT_EVENT_TRIGGER",
+				type       = "BATTLE_EVENT_TRIGGER",
 				subtype    = L.MOD .. ":" .. watch,
 				val        = 0,
 				duration   = ENUM.BonusDuration.oneBattle,
@@ -212,12 +212,12 @@ function Script:activate(mechanics, server, battle, stone)
 		local list = R.unitsInAura(battle, stone, function(u) return u:getSide() == side and L.isReal(u) end)
 		for _, u in ipairs(list) do
 			local cur = 0
-			local own = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h7RuneShield" end)
+			local own = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h7RuneShield" end)
 			for i = 1, own:size() do cur = math.max(cur, own:getBonus(i):getVal()) end
 			if amount > cur then
 				if own:size() > 0 then Proxy.removeExact(server, battle, u, own) end
 				server:addUnitBonus(battle, u, {
-					type = "COMBAT_EVENT_TRIGGER",
+					type = "BATTLE_EVENT_TRIGGER",
 					subtype = "heroes-memorial.h7:h7RuneShield",
 					val = amount,
 					duration = ENUM.BonusDuration.oneBattle,

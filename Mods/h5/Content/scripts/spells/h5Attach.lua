@@ -39,7 +39,7 @@ function Script:apply(mechanics, server, target)
 		local unit = dest.unit
 		if unit and unit:isAlive() then
 			local d = {
-				type = "COMBAT_EVENT_TRIGGER",
+				type = "BATTLE_EVENT_TRIGGER",
 				subtype = self.eventScript,
 				val = val,
 				duration = "N_TURNS",

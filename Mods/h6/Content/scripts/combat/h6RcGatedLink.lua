@@ -1,5 +1,5 @@
 --- H6 memorial Gating: when the source stack is wiped out, the demons it gated in (val = id of the summoned stack) return to the Abyss. Parameters: fx, sound
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

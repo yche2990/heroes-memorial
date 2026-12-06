@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local BattleLog = require("battleLog")
 local E = require("heroes-memorial.h7:combat/h7EarthLib")
 local Script = setmetatable({}, {__index = Base})
@@ -39,7 +39,7 @@ function Script.sting(server, battle, unit, dmg, remaining, spellKey, icon, even
 	}, true)
 	-- H7 audit B6: if this stack already carries a swarm (from another cast), the two merge into one, keeping the larger number of remaining moves instead of losing one
 	local okOld, old = pcall(function()
-		return unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == Script.TRIGGER end)
+		return unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == Script.TRIGGER end)
 	end)
 	if okOld and old then
 		for i = 1, old:size() do
@@ -47,9 +47,9 @@ function Script.sting(server, battle, unit, dmg, remaining, spellKey, icon, even
 			if v > remaining then remaining = v end
 		end
 	end
-	E.removeBy(server, battle, unit, "COMBAT_EVENT_TRIGGER", Script.TRIGGER)
+	E.removeBy(server, battle, unit, "BATTLE_EVENT_TRIGGER", Script.TRIGGER)
 	local d = {
-		type = "COMBAT_EVENT_TRIGGER",
+		type = "BATTLE_EVENT_TRIGGER",
 		subtype = eventScript or "heroes-memorial.h7:h7WaspSwarmJump",
 		val = math.max(0, remaining),
 		duration = "ONE_BATTLE",
@@ -66,7 +66,7 @@ end
 function Script:onActionFinished(server, battle, unit, other, payload)
 	if other == nil or other:unitID() ~= unit:unitID() then return end
 	E.removeBy(server, battle, unit, "LUCK", Script.LUCK)
-	E.removeBy(server, battle, unit, "COMBAT_EVENT_TRIGGER", Script.TRIGGER)
+	E.removeBy(server, battle, unit, "BATTLE_EVENT_TRIGGER", Script.TRIGGER)
 	local left = self.val or 0
 	if left <= 0 then
 		if unit:isAlive() then

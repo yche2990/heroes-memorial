@@ -138,7 +138,7 @@
 				"stacking": "h4DivineProtfire"
 			},
 			"guard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 20,
 				"hidden": true,
@@ -299,7 +299,7 @@
 				"stacking": "h4DivineProtearth"
 			},
 			"guard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 20,
 				"hidden": true,
@@ -444,7 +444,7 @@
 				"stacking": "h4DivineProtearth"
 			},
 			"guard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 20,
 				"hidden": true,
@@ -610,7 +610,7 @@
 				"stacking": "h4DivineProtlight"
 			},
 			"guard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 20,
 				"hidden": true,
@@ -761,7 +761,7 @@
 				"stacking": "h4DivineProtdark"
 			},
 			"guard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 20,
 				"hidden": true,

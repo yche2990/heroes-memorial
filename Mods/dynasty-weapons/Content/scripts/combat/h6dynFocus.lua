@@ -1,6 +1,6 @@
 --- H6 Dynasty Weapon, Asha's Eight-Headed Staff level 5 "Magic Focus": the first spell the hero casts each battle is +val% stronger.
 --- Approximation: the script is on enemy stacks; at battle start enemy stacks take +val% spell damage, and after the hero first hits an enemy with a damage / negative spell this bonus is removed from all enemy stacks.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

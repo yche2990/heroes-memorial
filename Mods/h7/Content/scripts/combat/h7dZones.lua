@@ -127,7 +127,7 @@ end
 function Z.ensureCarrier(server, battle, unit, script, stacking)
 	if L.hasCarrier(unit, script) then return end
 	server:addBattleBonus(battle, {
-		type       = "COMBAT_EVENT_TRIGGER",
+		type       = "BATTLE_EVENT_TRIGGER",
 		subtype    = L.MOD .. ":" .. script,
 		val        = 0,
 		duration   = ENUM.BonusDuration.oneBattle,

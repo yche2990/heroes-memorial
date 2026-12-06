@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Proxy = require("lib/kadAiProxy")   -- Round 344: precise bonus removal (mark-fix)
 local A = require("heroes-memorial.h5:combat/h5Area")
 local Script = setmetatable({}, {__index = Base})

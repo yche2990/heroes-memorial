@@ -1,6 +1,6 @@
 --- H6 Dynasty Weapon, Blade of Vengeance level 4 "Dust to Dust": in H6 the hero's Might +2 for each enemy stack wiped out.
 --- Approximation: the script is on enemy stacks (the weapon gives BATTLE_WIDE + OPPOSITE_SIDE); when an enemy stack is wiped out, all living stacks of the other side (the weapon owner's) get Attack +val (cumulative this battle).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

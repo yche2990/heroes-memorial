@@ -23,7 +23,7 @@ function Script:apply(mechanics, server, target)
 				if u:isAlive() or not u:isGhost() then
 					local cap = L.markValue(u, key) or L.initialHealth(u)
 					L.setMark(server, battle, u, key, math.max(0, cap - dealt))
-					server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpImplosionCap", val = 0,
+					server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpImplosionCap", val = 0,
 						duration = "ONE_BATTLE", sourceType = "OTHER", stacking = "h6SpImplosionCap", hidden = true, addInfo = { key = key } }, false)
 				end
 			end

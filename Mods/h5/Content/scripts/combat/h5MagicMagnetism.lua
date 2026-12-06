@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local H5R = require("combat/h5Common")
 local L = require("combat/h5B3Lib")
 local Script = setmetatable({}, {__index = Base})
@@ -28,7 +28,7 @@ function Script:onSpellHit(server, battle, unit, other, payload)
 
 	-- Only settled once with several Magnetic Golem stacks
 	for _, e in ipairs(targets) do
-		if e.unit and e.unit:unitID() < unit:unitID() and (L.has(e.unit, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h5:h5MagicMagnetism" }) or L.has(e.unit, { type = "COMBAT_EVENT_TRIGGER", subtype = "h5MagicMagnetism" })) then
+		if e.unit and e.unit:unitID() < unit:unitID() and (L.has(e.unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h5:h5MagicMagnetism" }) or L.has(e.unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "h5MagicMagnetism" })) then
 			return
 		end
 	end

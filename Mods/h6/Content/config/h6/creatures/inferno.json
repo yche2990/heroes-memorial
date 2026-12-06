@@ -288,7 +288,7 @@
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
 			},
 			"laughter": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Laughter",
 				"val": 1,
 				"icon": "h6/abilities/ab_Manic_Laughter",
@@ -516,7 +516,7 @@
 				"description": "{Unlimited Retaliation}\nRetaliates against every attack"
 			},
 			"eyeOfGluttony": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Gluttony",
 				"val": 20,
 				"icon": "h6/abilities/ab_Eye_of_Gluttony",
@@ -756,7 +756,7 @@
 				"description": "{Unlimited Retaliation}\nRetaliates against every attack"
 			},
 			"eyeOfGluttony": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Gluttony",
 				"val": 20,
 				"icon": "h6/abilities/ab_Eye_of_Gluttony",
@@ -1012,7 +1012,7 @@
 				"hidden": true
 			},
 			"reflect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Reflect",
 				"val": 10,
 				"icon": "h6/abilities/ab_Pleasure_in_Pain",
@@ -1285,7 +1285,7 @@
 				"hidden": true
 			},
 			"reflect": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Reflect",
 				"val": 20,
 				"icon": "h6/abilities/ab_Rapture_in_Agony",
@@ -1339,7 +1339,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbEnthrall": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1870,12 +1870,17 @@
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
 			},
 			"mobileShooter": {
-				"type": "FREE_SHOOTING",
+				"type": "H7_MOBILE_SHOOTER_H7C",
 				"icon": "h6/abilities/ab_Mobile_Shooter",
-				"description": "{Mobile Shooter}\nCan shoot even when adjacent to foes"
+				"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot."
+			},
+			"h7MobilePhase": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7MobilePhase",
+				"hidden": true
 			},
 			"proliferation": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Proliferate",
 				"val": 20,
 				"icon": "h6/abilities/ab_Proliferation",
@@ -2131,7 +2136,7 @@
 				"description": "{Dead Flesh}\nAttack damage taken -20%"
 			},
 			"tasteOfPain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6TasteOfPain",
 				"val": 15,
 				"icon": "h6/abilities/ab_Taste_of_Pain",
@@ -2185,7 +2190,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbRetractableSpikes": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2413,7 +2418,7 @@
 				"description": "{Dead Flesh}\nAttack damage taken -20%"
 			},
 			"tasteOfPain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6TasteOfPain",
 				"val": 15,
 				"icon": "h6/abilities/ab_Taste_of_Pain",
@@ -2467,7 +2472,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbExplodingSpikes": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2754,7 +2759,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbUnstoppableCharge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -3016,7 +3021,7 @@
 				"description": "{Taunt}\nFoes within 2 hexes: -50% dmg vs other targets"
 			},
 			"tauntZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Taunt",
 				"val": 0,
 				"hidden": true,
@@ -3055,7 +3060,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbUnstoppableCharge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -3281,7 +3286,7 @@
 				"subtype": "movementTeleporting"
 			},
 			"hatefulRetaliation": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6HatefulRetaliation",
 				"val": 0,
 				"icon": "h6/abilities/ab_Hateful_Retaliation",
@@ -3292,7 +3297,7 @@
 				}
 			},
 			"bladeOfHatred": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6AttackStatus",
 				"val": 0,
 				"icon": "h6/abilities/ab_Blade_of_Hatred",
@@ -3552,7 +3557,7 @@
 				"subtype": "movementTeleporting"
 			},
 			"hatefulRetaliation": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6HatefulRetaliation",
 				"val": 0,
 				"icon": "h6/abilities/ab_Hateful_Retaliation",
@@ -3563,7 +3568,7 @@
 				}
 			},
 			"bladeOfHatred": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6AttackStatus",
 				"val": 0,
 				"icon": "h6/abilities/ab_Blade_of_Hatred",
@@ -3635,7 +3640,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbBoundlessHate": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,

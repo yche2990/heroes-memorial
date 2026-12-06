@@ -138,7 +138,7 @@
 								"subtype": "defence"
 							},
 							"chill": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "heroes-memorial.h6:h6SpChillOnHit"
@@ -620,7 +620,7 @@
 								"subtype": "defence"
 							},
 							"chill": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "heroes-memorial.h6:h6SpChillOnHit"
@@ -1210,7 +1210,7 @@
 								"subtype": "spellSchool.any"
 							},
 							"burn": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "heroes-memorial.h6:h6SpFireShieldHit",
@@ -1415,7 +1415,7 @@
 								"val": 0
 							},
 							"guard": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "heroes-memorial.h6:h6SpMoraleGuard"
@@ -1765,7 +1765,7 @@
 								"val": 0
 							},
 							"guard": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "heroes-memorial.h6:h6SpMoraleGuard"
@@ -4397,7 +4397,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"refl": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "heroes-memorial.h6:h6SpRetribution",
@@ -5269,7 +5269,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"drain": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "lifeDrain"
@@ -5732,7 +5732,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"block": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "heroes-memorial.h6:h6SpBlockPositive"
@@ -5825,7 +5825,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"drain": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"duration": "N_TURNS",
 								"val": 0,
 								"subtype": "lifeDrain"

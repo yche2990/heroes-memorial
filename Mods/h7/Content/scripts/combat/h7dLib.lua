@@ -14,7 +14,7 @@
 ---   L.setMark(server, battle, unit, type, val, turns, stacking, hidden, extra)  removes an older mark of the same type and stacking first; turns = nil means the whole battle;
 ---                                      fields in extra (icon etc.) are copied into the descriptor
 ---   L.clearMark(server, battle, unit, type, stacking)
----   L.hasCarrier(unit, script)         whether the stack carries this combat event script (COMBAT_EVENT_TRIGGER subtype containing script)
+---   L.hasCarrier(unit, script)         whether the stack carries this combat event script (BATTLE_EVENT_TRIGGER subtype containing script)
 ---   L.refundCast(server, battle, unit) refund one cast (CASTS +1, whole battle): how "unlimited" creature active abilities are done
 ---   L.heroPower(unit)                  Spell Power of the stack's hero (0 without a hero)
 ---   L.name(unit)                       text id of the stack's name (singular or plural by count)
@@ -159,7 +159,7 @@ function L.setMark(server, battle, unit, typ, val, turns, stacking, hidden, extr
 end
 
 function L.hasCarrier(unit, script)
-	local list = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" })
+	local list = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" })
 	for i = 1, list:size() do
 		local st = list:getBonus(i):getSubtype() or ""
 		if string.find(st, script, 1, true) then return true end

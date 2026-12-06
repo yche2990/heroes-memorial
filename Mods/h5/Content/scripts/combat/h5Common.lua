@@ -17,7 +17,7 @@
 ---     M.procChance(attacker, defender, pf, defenderHealth)  chance of H5 probability-based abilities (percent, integer)
 ---                                      ratio = attacker total health / defender total health (the defender's current total health if defenderHealth is not given)
 ---                                      base = 0.25 +/- 0.03 x health ratio, limited to [0.05,0.75]; P = 1-(1-base)^pf; then x (100 + Deduction)/100, capped at 100
----     M.roll(server, battle, actor, pct) roll a chance (rollCombatAbility, falling back to rngInt)
+---     M.roll(server, battle, actor, pct) rolls a chance (rollAbility, falls back to rngInt)
 ---   Spell power
 ---     M.growth(unit)                   H5 weekly growth (hidden bonus H5_GROWTH_H5C on the creature, otherwise the engine's growth)
 ---     M.creatureSP(unit)               spell power of creature casts: trunc(21 x log10(10 + 10 x count / growth) - 22), at least 1
@@ -205,7 +205,7 @@ end
 function M.roll(server, battle, actor, pct)
 	if pct >= 100 then return true end
 	if pct <= 0 then return false end
-	local ok, result = pcall(function() return server:rollCombatAbility(battle, actor, pct) end)
+	local ok, result = pcall(function() return server:rollAbility(battle, actor, pct) end)
 	if ok and type(result) == "boolean" then return result end
 	return server:rngInt(1, 100) <= pct
 end

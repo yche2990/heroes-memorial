@@ -47,9 +47,9 @@ function Script:apply(mechanics, server, target)
 	add({ type = "GENERAL_DAMAGE_PREMY", val = -99, hidden = true, stacking = "h6MmShadeDmg" })
 	add({ type = "NO_RETALIATION", val = 0, hidden = true, stacking = "h6MmShadeNoRet" })
 	add({ type = "H6_MM_SHADE_H6C", val = self.aura or 30, stacking = "h6MmShade", icon = "h6/abilities/mm_StalkingShade" })
-	M.addOther(server, battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmShadeLink", val = shade:unitID(), hidden = true,
+	M.addOther(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmShadeLink", val = shade:unitID(), hidden = true,
 		stacking = "h6MmShadeLink" .. tostring(shade:unitID()) })
-	server:addBattleBonus(battle, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmShadeAura", val = 0, duration = "ONE_BATTLE",
+	server:addBattleBonus(battle, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmShadeAura", val = 0, duration = "ONE_BATTLE",
 		sourceType = "OTHER", hidden = true, stacking = "h6MmShadeAura" })
 	L.show(server, battle, { shade }, self.animation, self.sound)
 	server:refreshBattleUnits(battle)

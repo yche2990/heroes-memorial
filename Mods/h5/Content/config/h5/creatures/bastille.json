@@ -29,7 +29,7 @@
 		"abilities": {
 			"h5AntiGiant": {
 				"icon": "h5/abilities/antiGiant",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AntiGiant",
 				"addInfo": {
 					"attack": 4,
@@ -39,7 +39,7 @@
 			},
 			"h5Bash": {
 				"icon": "h5/abilities/bash",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcEffect",
 				"addInfo": {
 					"effect": "bash",
@@ -55,7 +55,7 @@
 			},
 			"h5BattleRage": {
 				"icon": "h5/abilities/battleRage",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5BattleRage",
 				"addInfo": {
 					"attack": 5,
@@ -277,7 +277,7 @@
 			},
 			"h5MarkOfFire": {
 				"icon": "h5/abilities/markOfFire",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spell": "h5AbMarkOfFire",
@@ -318,7 +318,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -963,7 +963,7 @@
 				"description": "{Immune to Fire}\nImmune to Fire spells"
 			},
 			"h5LiquidFlame": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5LiquidFlame",
 				"val": 9,
 				"addInfo": {
@@ -1258,7 +1258,7 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -1299,7 +1299,7 @@
 			},
 			"h5PreparedPosition": {
 				"icon": "h5/abilities/preparedPosition",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5PreparedPosition",
 				"val": 5,
 				"description": "{Prepared Position}\n+5 Defense while on\nits starting hex"
@@ -1531,7 +1531,7 @@
 				"subtype": "movementTeleporting"
 			},
 			"h5Stormstrike": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Stormstrike",
 				"val": 100,
 				"icon": "h5/abilities/h5Stormstrike",
@@ -1777,13 +1777,13 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
 			"h5BearRoar": {
 				"icon": "h5/abilities/bearRoar",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5BearRoar",
 				"addInfo": {
 					"pf": 0.9,
@@ -2040,7 +2040,7 @@
 			},
 			"h5Wound": {
 				"icon": "h5/abilities/wound",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spell": "h5AbWound",
@@ -2310,7 +2310,7 @@
 			},
 			"h5Wound": {
 				"icon": "h5/abilities/wound",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spell": "h5AbWound",
@@ -2569,7 +2569,7 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -3017,7 +3017,7 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -3046,7 +3046,7 @@
 			},
 			"h5PawStrike": {
 				"icon": "h5/abilities/pawStrike",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcEffect",
 				"addInfo": {
 					"effect": "pushAtb",
@@ -3491,7 +3491,7 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -3768,7 +3768,7 @@
 				"description": "{Immune to Fire}\nImmune to Fire spells"
 			},
 			"fireShield": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
@@ -4080,7 +4080,7 @@
 			},
 			"h5MarkOfFire": {
 				"icon": "h5/abilities/markOfFire",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spell": "h5AbMarkOfFire",
@@ -4127,7 +4127,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -4475,7 +4475,7 @@
 				"description": "{Fire Breath}\nAlso hits the stack\nbehind the target"
 			},
 			"fireShield": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 40,
 				"stacking": "fireShield",
@@ -4777,7 +4777,7 @@
 			},
 			"h5MarkOfFire": {
 				"icon": "h5/abilities/markOfFire",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spell": "h5AbMarkOfFire",
@@ -4813,7 +4813,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -5141,7 +5141,7 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -5176,7 +5176,7 @@
 				"subtype": "acidBreath"
 			},
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -5185,7 +5185,7 @@
 				"description": "~"
 			},
 			"h5ShieldWall": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ShieldWall",
 				"val": 10,
 				"addInfo": {
@@ -5421,7 +5421,7 @@
 				"subtype": "movementTeleporting"
 			},
 			"h5Stormstrike": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Stormstrike",
 				"val": 100,
 				"icon": "h5/abilities/h5Stormstrike",
@@ -5683,7 +5683,7 @@
 				"description": "{Immune to Fire}\nImmune to Fire spells"
 			},
 			"h5Flamewave": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Flamewave",
 				"addInfo": {
 					"pf": 2.0,

@@ -1,6 +1,6 @@
 --- Divine Judgment (H6 Memorial Sanctum, Haven) bookkeeping: battle-wide hidden script the hero carries after learning it (BATTLE_WIDE, stacking h6MmDmgTrack, counted once).
 --- After each attack (counterattacks and second strikes included), the damage dealt is added to the attacker's hidden mark h6MmDealt (whole battle).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

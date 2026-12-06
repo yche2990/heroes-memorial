@@ -1,4 +1,6 @@
 {
+	"battleAction.heroes-memorial.h7.h7MoveThenShoot.tooltip": "Move then Shoot: move to a hex with no adjacent enemy, then shoot once this turn",
+	"battleAction.heroes-memorial.h7.h7ShootThenMove.tooltip": "Shoot then Move: shoot an enemy, then move once more this turn",
 	"heroes-memorial.h7.memorial.swapHigh.pay.1.100gold": "{H7 Memorial Advanced Exchange}\n\nExchange 1 of this troop for the creature shown? The target creature costs more: pay 100 gold extra.",
 	"heroes-memorial.h7.memorial.swapHigh.pay.1.10gold": "{H7 Memorial Advanced Exchange}\n\nExchange 1 of this troop for the creature shown? The target creature costs more: pay 10 gold extra.",
 	"heroes-memorial.h7.memorial.swapHigh.pay.1.110gold": "{H7 Memorial Advanced Exchange}\n\nExchange 1 of this troop for the creature shown? The target creature costs more: pay 110 gold extra.",

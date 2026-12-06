@@ -29,7 +29,7 @@
 		},
 		"abilities": {
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -119,7 +119,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbIceBolt": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -334,7 +334,7 @@
 				"type": "SHOOTER"
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -373,7 +373,7 @@
 				"hidden": true
 			},
 			"fireBall": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
@@ -381,7 +381,7 @@
 				"description": "{Fireball}\nMelee attackers take back 20% as Fire"
 			},
 			"cremation": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cremation",
 				"val": 0,
 				"icon": "h6/abilities/ab_Cremation",
@@ -635,7 +635,7 @@
 		},
 		"abilities": {
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -915,7 +915,7 @@
 				"type": "FLYING"
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -959,7 +959,7 @@
 				"description": "{Wind Shield}\nAttacks cannot be retaliated against"
 			},
 			"chainShot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6ChainShot",
 				"val": 0,
 				"icon": "h6/abilities/ab_Lightning_Strikes",
@@ -1290,7 +1290,7 @@
 		},
 		"abilities": {
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1330,7 +1330,7 @@
 				"hidden": true
 			},
 			"cleansingLight": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cleanse",
 				"val": 0,
 				"icon": "h6/abilities/ab_Cleansing_Light",
@@ -1343,7 +1343,7 @@
 				"hidden": true
 			},
 			"painMirror": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Reflect",
 				"val": 10,
 				"icon": "h6/abilities/ab_Pain_Mirror",
@@ -1355,7 +1355,7 @@
 				}
 			},
 			"epiphany": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Manifest",
 				"val": 0,
 				"icon": "h6/abilities/ab_Epiphany",
@@ -1401,7 +1401,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbSearingLightN": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1612,7 +1612,7 @@
 		},
 		"abilities": {
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1653,7 +1653,7 @@
 				"description": "{Shadow Step}\nTeleports straight to its destination"
 			},
 			"shadowForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6ShadowForm",
 				"val": 0,
 				"icon": "h6/abilities/ab_Shadow_Form",
@@ -1876,7 +1876,7 @@
 		},
 		"abilities": {
 			"hunger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6FirstRound",
 				"val": 0,
 				"icon": "h6/abilities/ab_Hunger",
@@ -2068,7 +2068,7 @@
 		},
 		"abilities": {
 			"hunger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6FirstRound",
 				"val": 0,
 				"icon": "h6/abilities/ab_Hunger",
@@ -2276,7 +2276,7 @@
 				"description": "{Siren Song}\nFoes stopping next to it: charmed, no damage"
 			},
 			"sirenZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Siren",
 				"val": 0,
 				"hidden": true,
@@ -2566,7 +2566,7 @@
 				"type": "FLYING"
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -2587,7 +2587,7 @@
 				"hidden": true
 			},
 			"moonfire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Moonfire",
 				"val": 0,
 				"icon": "h6/abilities/ab_Moonfire_Aura",
@@ -2599,7 +2599,7 @@
 				"description": "{Moonfire Aura}\nFoes it fights take 10 Prime damage per unit"
 			},
 			"rebirth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "rebirth",
 				"val": 50,
 				"addInfo": {
@@ -2609,7 +2609,7 @@
 				"description": "{Rebirth}\n1/battle: revives half count, burns neighbors"
 			},
 			"rebirthBurst": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cremation",
 				"val": 0,
 				"hidden": true,
@@ -2818,7 +2818,7 @@
 				"type": "UNDEAD"
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -2832,7 +2832,7 @@
 				"description": "{Terrifying Presence}\nAdjacent foes: 20% Defend-only, else -2 Morale"
 			},
 			"terrorZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Terror",
 				"val": 0,
 				"hidden": true,
@@ -2886,7 +2886,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbSpectralCurse": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2897,7 +2897,7 @@
 				}
 			},
 			"curseZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6CurseLeech",
 				"val": 0,
 				"hidden": true,
@@ -3090,7 +3090,7 @@
 		},
 		"abilities": {
 			"shadowCloak": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial:h47Stealth",
 				"val": 0,
 				"icon": "h6/abilities/ab_Shadow_Cloak",
@@ -3101,7 +3101,7 @@
 				"description": "{Shadow Cloak}\nInvisible at start; again after 2 idle rounds"
 			},
 			"recloak": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Recloak",
 				"val": 0,
 				"hidden": true,
@@ -3112,7 +3112,7 @@
 				}
 			},
 			"ambush": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:kadIntercept",
 				"val": 100,
 				"stacking": "kadInterceptor",
@@ -3131,7 +3131,7 @@
 				]
 			},
 			"ambushZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:kadIntercept",
 				"val": 0,
 				"hidden": true,
@@ -3143,7 +3143,7 @@
 				}
 			},
 			"wound": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6StrikeExtra",
 				"val": 0,
 				"icon": "h6/abilities/ab_Ferocious_Wound",
@@ -3160,7 +3160,7 @@
 				"description": "{Crippling Wound}\n1st hit per foe: 30% bleed, -3 Speed, 2 rounds"
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,

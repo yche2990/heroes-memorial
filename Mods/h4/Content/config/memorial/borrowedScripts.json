@@ -1,6 +1,6 @@
 {
 	"h47Shove": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h47Shove",
 		"patches": [],
 		"priority": 0,

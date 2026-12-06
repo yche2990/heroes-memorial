@@ -1,5 +1,5 @@
 local Proxy = require("lib/kadAiProxy")   -- Round 352: precise bonus removal (removal ignores the stacking group, see removeExact)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local SL = require("heroes-memorial.h7:combat/h7SLLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -18,7 +18,7 @@ local STACK = "h7RuneShield"
 local ANIM = "h7/fx/h7rShield"
 
 function Script:own(unit)
-	return unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+	return unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 		return b:getStacking() == STACK
 	end)
 end
@@ -38,7 +38,7 @@ function Script:setPool(server, battle, unit, left)
 	if list:size() > 0 then Proxy.removeExact(server, battle, unit, list) end
 	if left > 0 then
 		server:addUnitBonus(battle, unit, {
-			type = "COMBAT_EVENT_TRIGGER",
+			type = "BATTLE_EVENT_TRIGGER",
 			subtype = "heroes-memorial.h7:h7RuneShield",
 			val = left,
 			duration = ENUM.BonusDuration.oneBattle,

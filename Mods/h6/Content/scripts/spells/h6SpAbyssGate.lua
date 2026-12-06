@@ -37,7 +37,7 @@ function Script:apply(mechanics, server, target)
 	add({ type = "NOT_ACTIVE", subtype = key, val = 0 })
 	add({ type = "GENERAL_DAMAGE_REDUCTION", subtype = "damageTypeAll", val = 100 })
 	add({ type = "SPELL_DAMAGE_REDUCTION", subtype = "spellSchool.any", val = 100 })
-	add({ type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpAbyssReturn", val = 0, addInfo = { spell = key, hp = hp } })
+	add({ type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpAbyssReturn", val = 0, addInfo = { spell = key, hp = hp } })
 	if self.animation then
 		server:addObstacle(battle, {
 			pos = u:getPosition(), obstacleType = ENUM.ObstacleType.spellCreated, spell = mechanics:getSpell(),

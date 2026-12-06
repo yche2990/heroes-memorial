@@ -22,9 +22,9 @@ function Script:apply(mechanics, server, target)
 		return
 	end
 	L.show(server, battle, { u }, self.animation, self.sound)
-	L.removeByStacking(server, battle, u, "COMBAT_EVENT_TRIGGER", "h6MmChaos")
+	L.removeByStacking(server, battle, u, "BATTLE_EVENT_TRIGGER", "h6MmChaos")
 	L.removeByStacking(server, battle, u, "H6_MM_CHAOS_H6C", "h6MmChaos")
-	M.addOther(server, battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmChaosHit", val = 0, hidden = true, stacking = "h6MmChaos" })
+	M.addOther(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmChaosHit", val = 0, hidden = true, stacking = "h6MmChaos" })
 	M.addOther(server, battle, u, { type = "H6_MM_CHAOS_H6C", val = n, stacking = "h6MmChaos", icon = "h6/abilities/mm_MarkOfChaos" })
 	server:refreshBattleUnits(battle)
 end

@@ -2,7 +2,7 @@
 --- that spell's mana cost x mult damage (x10 in H6, x0.5 by the conversion rules).
 --- The active ability attaches this script as a battlefield bonus (addInfo.side = casting side), carried by stacks of both sides; handled only once, on the first target the spell hits.
 --- other == nil when a hero casts; for positive spells the casting side is the target's side, for negative / damage spells the other side.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

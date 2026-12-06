@@ -36,7 +36,7 @@ function Script:apply(mechanics, server, target)
 				})
 				if unit and lvl >= (self.growLevel or 3) and self.growScript and (self.grow or 0) > 0 then
 					local d = {
-						type       = "COMBAT_EVENT_TRIGGER",
+						type       = "BATTLE_EVENT_TRIGGER",
 						subtype    = self.growScript,
 						val        = self.grow,
 						duration   = ENUM.BonusDuration.oneBattle,

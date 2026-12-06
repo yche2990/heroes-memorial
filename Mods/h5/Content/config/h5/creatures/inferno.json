@@ -614,7 +614,7 @@
 				"hidden": true
 			},
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -623,7 +623,7 @@
 				"description": "~"
 			},
 			"h5SearingAura": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5SearingAura",
 				"val": 9,
 				"icon": "h5/abilities/h5SearingAura",
@@ -631,7 +631,7 @@
 			},
 			"h5Fear": {
 				"icon": "h5/abilities/fearAttack",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcEffect",
 				"addInfo": {
 					"effect": "fear",
@@ -889,7 +889,7 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -1129,7 +1129,7 @@
 			},
 			"h5AxeOfSlaughter": {
 				"icon": "h5/abilities/axeOfSlaughter",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AxeOfSlaughter",
 				"val": 2,
 				"description": "{Blade of Slaughter}\nAfter attack or retaliation, deals\n2 x target stack size extra damage"
@@ -2342,7 +2342,7 @@
 			},
 			"h5VorpalSword": {
 				"icon": "h5/abilities/vorpalSword",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5VorpalSword",
 				"val": 1,
 				"description": "{Soul Stealer}\nEach attack or retaliation\nkills at least 1 enemy"
@@ -2382,7 +2382,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -2879,7 +2879,7 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -3424,7 +3424,7 @@
 			},
 			"h5ManaDestroyer": {
 				"icon": "h5/abilities/manaDestroy",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaBurn",
 				"addInfo": {
 					"mode": "destroy",
@@ -3680,7 +3680,7 @@
 			},
 			"h5Fear": {
 				"icon": "h5/abilities/fearAttack",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcEffect",
 				"addInfo": {
 					"effect": "fear",
@@ -3691,7 +3691,7 @@
 				"description": "{Fear Attack}\nAttacks may make target\nflee, ATB reset"
 			},
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -3700,7 +3700,7 @@
 				"description": "~"
 			},
 			"h5FrightAura": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5FrightAura",
 				"addInfo": {
 					"range": 3,
@@ -4201,7 +4201,7 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -4441,7 +4441,7 @@
 			},
 			"h5ManaStealer": {
 				"icon": "h5/abilities/manaSteal",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaBurn",
 				"addInfo": {
 					"mode": "steal",
@@ -4711,7 +4711,7 @@
 				"description": "{Ranged Retaliation}\nRetaliates with a shot\nwhen shot at"
 			},
 			"h5ChainShot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ChainShot",
 				"addInfo": {
 					"targets": 3,
@@ -5076,7 +5076,7 @@
 			},
 			"h5Fear": {
 				"icon": "h5/abilities/fearAttack",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcEffect",
 				"addInfo": {
 					"effect": "fear",
@@ -5365,7 +5365,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"

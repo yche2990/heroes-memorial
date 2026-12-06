@@ -132,7 +132,7 @@
 						},
 						"bonuses": [
 							{
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.h7:h7VictoriousStreak",
 								"icon": "h7/abilities/h7VictoriousStreak",
 								"val": 50,
@@ -381,7 +381,7 @@
 						},
 						"bonuses": [
 							{
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.h7:h7EternalServitude",
 								"icon": "h7/abilities/h7EternalServitude",
 								"val": 40,
@@ -523,7 +523,7 @@
 						},
 						"bonuses": [
 							{
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.h7:h7Coordination",
 								"icon": "h7/abilities/h7Coordination",
 								"limiters": [
@@ -660,7 +660,7 @@
 								"stacking": "h7MemorialSanctum_stronghold_0"
 							},
 							{
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.h7:h7FatherSkyFury",
 								"val": 1,
 								"hidden": true,
@@ -782,7 +782,7 @@
 						},
 						"bonuses": [
 							{
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.h7:h7NatureLuck",
 								"icon": "h7/abilities/h7NatureLuck",
 								"limiters": [
@@ -907,7 +907,7 @@
 						},
 						"bonuses": [
 							{
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.h7:h7RuneScattering",
 								"icon": "h7/abilities/h7RuneScattering",
 								"val": 50,

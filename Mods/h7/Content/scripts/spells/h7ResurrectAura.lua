@@ -66,7 +66,7 @@ function Script:apply(mechanics, server, target)
 				if amt > 0 then server:healUnit(battle, unit, amt, level, ENUM.HealPower.permanent) end
 			end
 			local d = {
-				type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7ElrathTouch", val = amount,
+				type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7ElrathTouch", val = amount,
 				duration = ENUM.BonusDuration.nTurns, turns = self.turns or 3,
 				sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = mechanics:getEffectLevel(), sourceID = key, stacking = key .. "Touch"
 			}

@@ -46,7 +46,7 @@
 				"description": "{Shieldguard}\nTakes 35% of adjacent allies' dmg, -25% itself"
 			},
 			"shieldguardZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Shieldguard",
 				"val": 0,
 				"hidden": true,
@@ -274,7 +274,7 @@
 				"description": "{Shieldguard}\nTakes 35% of adjacent allies' dmg, -25% itself"
 			},
 			"shieldguardZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Shieldguard",
 				"val": 0,
 				"hidden": true,
@@ -288,7 +288,7 @@
 				}
 			},
 			"shieldBash": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:kadIntercept",
 				"val": 50,
 				"stacking": "kadInterceptor",
@@ -299,7 +299,7 @@
 				"description": "{Shield Bash}\nHits adjacent foes that leave: 50%, 1/round"
 			},
 			"shieldBashZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:kadIntercept",
 				"val": 0,
 				"hidden": true,
@@ -786,7 +786,7 @@
 				"hidden": true
 			},
 			"cooldown": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1041,7 +1041,7 @@
 		],
 		"abilities": {
 			"pacification": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Pacify",
 				"val": 0,
 				"icon": "h6/abilities/ab_Pacification",
@@ -1250,7 +1250,7 @@
 		},
 		"abilities": {
 			"pacification": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Pacify",
 				"val": 0,
 				"icon": "h6/abilities/ab_Pacification",
@@ -1530,7 +1530,7 @@
 				"hidden": true
 			},
 			"cooldown": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1777,7 +1777,7 @@
 				"hidden": true
 			},
 			"cooldown": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1992,7 +1992,7 @@
 		],
 		"abilities": {
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -2219,7 +2219,7 @@
 		},
 		"abilities": {
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -2246,7 +2246,7 @@
 				"hidden": true
 			},
 			"cleansingLight": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cleanse",
 				"val": 0,
 				"icon": "h6/abilities/ab_Cleansing_Light",
@@ -2286,7 +2286,7 @@
 				"hidden": true
 			},
 			"cooldown": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2754,7 +2754,7 @@
 				"hidden": true
 			},
 			"cooldown": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2984,7 +2984,7 @@
 				"hidden": true
 			},
 			"revert": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SunSteedForm",
 				"val": 0,
 				"hidden": true,
@@ -3058,7 +3058,7 @@
 				"type": "FLYING"
 			},
 			"judgment": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Judgment",
 				"val": 20,
 				"stacking": "h6JudgmentCarrier",
@@ -3069,7 +3069,7 @@
 				"description": "{Blade of Judgment}\n+20% dmg vs foes that killed our creatures"
 			},
 			"judgmentZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Judgment",
 				"val": 0,
 				"hidden": true,
@@ -3319,7 +3319,7 @@
 				"type": "FLYING"
 			},
 			"judgment": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Judgment",
 				"val": 20,
 				"stacking": "h6JudgmentCarrier",
@@ -3330,7 +3330,7 @@
 				"description": "{Blade of Judgment}\n+20% dmg vs foes that killed our creatures"
 			},
 			"judgmentZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Judgment",
 				"val": 0,
 				"hidden": true,

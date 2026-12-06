@@ -202,10 +202,10 @@ function M.setMark(server, battle, unit, key, val, turns)
 	server:addUnitBonus(battle, unit, d, true)
 end
 
---- A script ability on the creature (COMBAT_EVENT_TRIGGER, subtype ending in name); returns that bonus if present (the one with the largest value)
+--- A script ability on the creature (BATTLE_EVENT_TRIGGER, subtype ending in name); returns that bonus if present (the one with the largest value)
 function M.ability(unit, name)
 	local best = nil
-	local list = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" })
+	local list = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" })
 	for i = 1, list:size() do
 		local b = list:getBonus(i)
 		local sub = b:getSubtype() or ""
@@ -295,7 +295,7 @@ end
 function M.roll(server, battle, unit, chance)
 	if chance >= 100 then return true end
 	if chance <= 0 then return false end
-	local ok, r = pcall(function() return server:rollCombatAbility(battle, unit, chance) end)
+	local ok, r = pcall(function() return server:rollAbility(battle, unit, chance) end)
 	if ok and type(r) == "boolean" then return r end
 	return server:rngInt(1, 100) <= chance
 end

@@ -48,7 +48,7 @@
 				"stacking": "h5Necropolis3rdBansheeExpCasts"
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -338,7 +338,7 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -348,7 +348,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -590,7 +590,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -909,7 +909,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -919,7 +919,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -1248,14 +1248,14 @@
 				"description": "{Undead}\nUndead creature"
 			},
 			"drainsLife": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
 				"description": "{Life Drain}\nDrains 50% of damage as\nHP, can revive own stack"
 			},
 			"h5SleepingStrike": {
 				"icon": "h5/abilities/sleepingStrike",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spell": "h5AbSleep",
@@ -1272,7 +1272,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -1505,7 +1505,7 @@
 			},
 			"h47Incorporeal": {
 				"icon": "h5/abilities/incorporeal",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h47Incorporeal",
 				"val": 50,
 				"addInfo": {
@@ -1529,7 +1529,7 @@
 				"val": 1
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -1758,7 +1758,7 @@
 			},
 			"h5Bash": {
 				"icon": "h5/abilities/bash",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcEffect",
 				"addInfo": {
 					"effect": "bash",
@@ -1769,7 +1769,7 @@
 				"description": "{Shield Bash}\nMelee may stun: no\nretaliation, ATB reset"
 			},
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -1778,7 +1778,7 @@
 				"description": "~"
 			},
 			"h5ShieldOther": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AllyAura",
 				"val": 4,
 				"icon": "h5/abilities/auraShield",
@@ -1790,7 +1790,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -2037,7 +2037,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -2330,7 +2330,7 @@
 				"description": "{Undead}\nUndead creature"
 			},
 			"h5DeathCloud": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5DeathCloud",
 				"val": 50,
 				"icon": "h5/abilities/h5DeathCloud",
@@ -2371,7 +2371,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -2381,7 +2381,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -2710,7 +2710,7 @@
 			},
 			"h47Incorporeal": {
 				"icon": "h5/abilities/incorporeal",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h47Incorporeal",
 				"val": 50,
 				"addInfo": {
@@ -2720,7 +2720,7 @@
 			},
 			"h5ManaDrain": {
 				"icon": "h5/abilities/manaDrain",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaDrain",
 				"val": 25,
 				"description": "{Mana Drain}\nHits on casters drain 1\ncast, heal 25% of damage"
@@ -2731,7 +2731,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -2943,7 +2943,7 @@
 				"description": "{Undead}\nUndead creature"
 			},
 			"h5DeathCloud": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5DeathCloud",
 				"val": 50,
 				"icon": "h5/abilities/h5DeathCloud",
@@ -2955,7 +2955,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -3270,7 +3270,7 @@
 			},
 			"h47Incorporeal": {
 				"icon": "h5/abilities/incorporeal",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h47Incorporeal",
 				"val": 50,
 				"addInfo": {
@@ -3284,7 +3284,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -3535,7 +3535,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -3832,7 +3832,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -4056,7 +4056,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -4331,7 +4331,7 @@
 				"description": "{Undead}\nUndead creature"
 			},
 			"drainsLife": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
 				"description": "{Life Drain}\nDrains 50% of damage as\nHP, can revive own stack"
@@ -4342,7 +4342,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -4564,7 +4564,7 @@
 				"description": "{Undead}\nUndead creature"
 			},
 			"drainsLife": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
 				"description": "{Life Drain}\nDrains 50% of damage as\nHP, can revive own stack"
@@ -4575,7 +4575,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -4809,7 +4809,7 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -4819,7 +4819,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -5043,7 +5043,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -5278,7 +5278,7 @@
 				"stacking": "h5NecropolisWraithExpCasts"
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -5511,13 +5511,13 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
 			"h5WeakeningStrike": {
 				"icon": "h5/abilities/weakened",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5WeakeningStrike",
 				"val": 2,
 				"description": "{Weakening Strike}\nTarget -2 Attack and\n-2 Defense, stacks"
@@ -5528,7 +5528,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},

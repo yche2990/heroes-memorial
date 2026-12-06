@@ -139,7 +139,7 @@ function Script:apply(mechanics, server, target)
 		-- H7 audit B3: each cloud has an id (the this-round settled mark is kept per id, so two clouds centered on the same hex count separately)
 		local group = server:rngInt(1, 1000000)
 		server:addBattleBonus(battle, {
-			type       = "COMBAT_EVENT_TRIGGER",
+			type       = "BATTLE_EVENT_TRIGGER",
 			subtype    = self.zoneScript or "heroes-memorial.h7:h7PoisonCloudZone",
 			val        = math.floor(raw),
 			duration   = "ONE_BATTLE",

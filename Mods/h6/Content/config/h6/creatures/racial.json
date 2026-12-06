@@ -41,7 +41,7 @@
 				"type": "MIND_IMMUNITY"
 			},
 			"open": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:h6RcGateOpen",
 				"icon": "h6/abilities/rc_GatingI",
 				"val": 0,

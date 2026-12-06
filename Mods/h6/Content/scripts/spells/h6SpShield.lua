@@ -25,7 +25,7 @@ function Script:apply(mechanics, server, target)
 				end
 				add({ type = "PRIMARY_SKILL", subtype = "defence", val = S.pick(mechanics, self.def) })
 				add({ type = "SPELL_DAMAGE_REDUCTION", subtype = "spellSchool.any", val = S.pick(mechanics, self.mres) })
-				add({ type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpShieldAbsorb", val = 0, addInfo = { pct = self.pct or 100, spell = key, key = key } })
+				add({ type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpShieldAbsorb", val = 0, addInfo = { pct = self.pct or 100, spell = key, key = key } })
 				L.setMark(server, battle, u, key, amount)
 			end
 		end

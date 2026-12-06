@@ -95,7 +95,7 @@ function Script:apply(mechanics, server, target)
 				local sp = Lib.power(mechanics)
 				local pct = math.min(self.echoCap or 60, (self.echoBase or 3) + (self.echoPer or 1.5) * sp)
 				server:addUnitBonus(battle, unit, {
-					type = "COMBAT_EVENT_TRIGGER",
+					type = "BATTLE_EVENT_TRIGGER",
 					subtype = self.echoScript or "heroes-memorial.h7:h7ImplosionEcho",
 					val = math.max(1, math.floor(pct + 0.5)),
 					duration = "N_TURNS",

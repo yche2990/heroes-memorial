@@ -27,7 +27,7 @@ function Script:apply(mechanics, server, target)
 				if Proxy.trial(server) then
 					Proxy.buff(server, battle, u, { type = "PRIMARY_SKILL", subtype = "defence", val = 3, turns = turns })
 				elseif amount > 0 then
-					server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpShieldAbsorb", val = 0,
+					server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpShieldAbsorb", val = 0,
 						duration = "N_TURNS", turns = turns, sourceType = "SPELL_EFFECT", sourceID = key, sourceSecondaryID = mechanics:getEffectLevel(),
 						addInfo = { pct = 100, spell = key, key = key } }, false)
 					L.setMark(server, battle, u, key, amount, turns)

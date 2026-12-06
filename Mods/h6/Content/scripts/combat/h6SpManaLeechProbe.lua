@@ -4,7 +4,7 @@
 --- Parameters: spell (full spell name), amount (mana drained), level (casting level; the handed-over spell effect bonus stores it as sourceSecondaryID)
 --- Review 2026-11-08: A1 the handed-over MANA_DRAIN / h6SpManaLeechEnd now carry the casting level (without it the engine records "any level" = 5 and the right-click description indexes out of range);
 ---               B6 handed() only searches its own side's stacks (when both sides cast Mana Leech it used to take the other side's entry for its own).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local S = require("lib/h6SpLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -38,7 +38,7 @@ local function handoff(self, server, battle, unit, preferOther)
 		sourceSecondaryID = self.level or 0, hidden = true }
 	local function add(t) for k, v in pairs(d) do t[k] = v end; server:addUnitBonus(battle, carrier, t, false) end
 	add({ type = "MANA_DRAIN", val = self.amount or 0, stacking = "h6SpManaLeech" })
-	add({ type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpManaLeechEnd", val = 0, addInfo = { spell = self.spell, minTurns = minTurns } })
+	add({ type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpManaLeechEnd", val = 0, addInfo = { spell = self.spell, minTurns = minTurns } })
 end
 
 function Script:onActionFinished(server, battle, unit, other, payload)

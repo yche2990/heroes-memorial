@@ -113,7 +113,7 @@ function Script:apply(mechanics, server, target)
 	-- The landing script is added to the battlefield and triggered by the stacks on the field at the start of the next round (only one copy of the same script)
 	if server:describeChanges() then -- Round 156: skipped when the AI simulates this move (such commands are not allowed in the simulation and used to flood errors)
 		server:addBattleBonus(battle, {
-			type       = "COMBAT_EVENT_TRIGGER",
+			type       = "BATTLE_EVENT_TRIGGER",
 			subtype    = self.landScript,
 			val        = 0,
 			duration   = "ONE_BATTLE",

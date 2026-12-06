@@ -1,7 +1,7 @@
 // Heroes 6 memorial: script registration of Necropolis creatures
 {
 	"h6AttackStatus": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6AttackStatus",
 		"patches": [],
 		"priority": 0,
@@ -29,7 +29,7 @@
 		"description": ""
 	},
 	"h6Rage": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Rage",
 		"patches": [],
 		"priority": 0,
@@ -45,7 +45,7 @@
 		"description": ""
 	},
 	"h6DeathSeal": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6DeathSeal",
 		"patches": [],
 		"priority": 0,
@@ -77,7 +77,7 @@
 		"description": ""
 	},
 	"h6Putrescence": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Putrescence",
 		"patches": [],
 		"priority": 0,
@@ -115,7 +115,7 @@
 		"description": ""
 	},
 	"h6Dot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Dot",
 		"patches": [],
 		"priority": 0,
@@ -141,7 +141,7 @@
 		"description": ""
 	},
 	"h6LifeDrain": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6LifeDrain",
 		"patches": [],
 		"priority": 0,
@@ -163,7 +163,7 @@
 		"description": ""
 	},
 	"h6Gaze": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Gaze",
 		"patches": [],
 		"priority": 0,
@@ -185,7 +185,7 @@
 		"description": ""
 	},
 	"h6Venom": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Venom",
 		"patches": [],
 		"priority": 0,
@@ -330,7 +330,7 @@
 		}
 	},
 	"h6FormLink": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6FormLink",
 		"patches": [],
 		"priority": 0,

@@ -1,7 +1,7 @@
 // Heroes 6 memorial: script registration. kadIntercept and h47Dive are identical to the scripts of the same name in the H5 memorial
 {
 	"h6SpiritForm": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpiritForm",
 		"patches": [],
 		"priority": 0,
@@ -13,7 +13,7 @@
 		"description": ""
 	},
 	"h6Cooldown": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Cooldown",
 		"patches": [],
 		"priority": 0,
@@ -32,7 +32,7 @@
 		"description": ""
 	},
 	"h6Shieldguard": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Shieldguard",
 		"patches": [],
 		"priority": 0,
@@ -54,7 +54,7 @@
 		"description": ""
 	},
 	"kadIntercept": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/kadIntercept",
 		"patches": [],
 		"priority": 0,
@@ -74,7 +74,7 @@
 		"description": ""
 	},
 	"h6DiveLand": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6DiveLand",
 		"patches": [],
 		"priority": 0,
@@ -96,7 +96,7 @@
 		"description": ""
 	},
 	"h6Pacify": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Pacify",
 		"patches": [],
 		"priority": 0,
@@ -112,7 +112,7 @@
 		"description": ""
 	},
 	"h6Judgment": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Judgment",
 		"patches": [],
 		"priority": 0,
@@ -132,7 +132,7 @@
 		"description": ""
 	},
 	"h6Cleanse": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Cleanse",
 		"patches": [],
 		"priority": 0,
@@ -342,7 +342,7 @@
 		}
 	},
 	"h6SunSteedForm": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SunSteedForm",
 		"patches": [],
 		"priority": 0,

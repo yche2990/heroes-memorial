@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Proxy = require("lib/kadAiProxy")   -- Round 344: precise bonus removal (mark-fix)
 local BattleLog = require("battleLog")
 local L = require("combat/h5B3Lib")
@@ -64,7 +64,7 @@ function Script:onBeforeAttacked(server, battle, unit, other, payload)
 	for i = 2, #taunters do
 		if taunters[i]:getAvailableHealth() > best:getAvailableHealth() then best = taunters[i] end
 	end
-	if not server:rollCombatAbility(battle, best, L.procChance(best, other, self.pf or 1.2)) then return end
+	if not server:rollAbility(battle, best, L.procChance(best, other, self.pf or 1.2)) then return end
 
 	local rest = otherReduction(unit)
 	local pct = 95 - rest

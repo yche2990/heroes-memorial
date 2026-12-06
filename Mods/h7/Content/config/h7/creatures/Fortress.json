@@ -51,7 +51,7 @@
 				"hidden": true
 			},
 			"h7SchoolImmunity_fire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -62,7 +62,7 @@
 				"description": "~"
 			},
 			"h7FireBreath": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7FireBreath",
 				"val": 20,
 				"addInfo": {
@@ -72,7 +72,7 @@
 				"description": "~"
 			},
 			"h7TrailOfFire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7TrailOfFire",
 				"val": 13,
 				"addInfo": {
@@ -82,7 +82,7 @@
 				"description": "{Trail of Fire}\nPath burns 1 round: foes passing take 13×stack"
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -312,7 +312,7 @@
 		},
 		"abilities": {
 			"h7Wild": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Wild",
 				"icon": "h7/abilities/h7Wild",
 				"description": "{Wild}\nWhen meleed: attacks twice until its next turn"
@@ -503,13 +503,13 @@
 		},
 		"abilities": {
 			"h7Wild": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Wild",
 				"icon": "h7/abilities/h7Wild",
 				"description": "{Wild}\nWhen meleed: attacks twice until its next turn"
 			},
 			"h7Rage": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Rage",
 				"addInfo": {
 					"damage": 3,
@@ -888,14 +888,14 @@
 				"type": "FLYING"
 			},
 			"h7Soulfire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Soulfire",
 				"val": 2,
 				"icon": "h7/abilities/h7Soulfire",
 				"description": "{Soulfire}\nAdjacent allies +1 Morale, +2 Speed, 1 turn."
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -1119,14 +1119,14 @@
 				"description": "{Water Vulnerability}\nTakes 25% more Water damage."
 			},
 			"h7MagmaBlood": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagmaBlood",
 				"val": 0,
 				"icon": "h7/abilities/h7MagmaBlood",
 				"description": "{Magma Blood}\nImmune to Fire curses; Fire spells kill max 1"
 			},
 			"h7HammerOfArkath": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7HammerOfArkath",
 				"val": 50,
 				"icon": "h7/abilities/h7HammerOfArkath",
@@ -1155,7 +1155,7 @@
 				]
 			},
 			"hammerFx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AbStrike",
 				"val": 0,
 				"hidden": true,
@@ -1168,13 +1168,13 @@
 				}
 			},
 			"h7HammerRefund": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7HammerRefund",
 				"icon": "h7/abilities/h7ThrowingHammer",
 				"description": "{Throwing Hammer}\nOne shot only, +7 Attack, no range penalty\nRefunded if it fails to kill an enemy."
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -1428,7 +1428,7 @@
 		},
 		"abilities": {
 			"h7WarfareGuard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareGuard",
 				"hidden": true,
 				"description": "~",
@@ -1444,7 +1444,7 @@
 				"description": "{Water Vulnerability}\nTakes 25% more Water damage."
 			},
 			"h7MagmaBlood": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagmaBlood",
 				"val": 0,
 				"icon": "h7/abilities/h7MagmaBlood",
@@ -1675,7 +1675,7 @@
 				"type": "SHOOTER"
 			},
 			"h7Nimble": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Nimble",
 				"val": 13,
 				"icon": "h7/abilities/h7Nimble",
@@ -2120,7 +2120,7 @@
 				"description": "{Water Vulnerability}\nTakes 25% more Water damage."
 			},
 			"h7SchoolImmunity_fire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -2346,7 +2346,7 @@
 				"description": "{Water Vulnerability}\nTakes 25% more Water damage."
 			},
 			"h7SchoolImmunity_fire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -2590,7 +2590,7 @@
 				"hidden": true
 			},
 			"h7SchoolImmunity_fire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -2601,7 +2601,7 @@
 				"description": "~"
 			},
 			"h7FireBreath": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7FireBreath",
 				"val": 20,
 				"addInfo": {
@@ -2837,7 +2837,7 @@
 				"type": "SHOOTER"
 			},
 			"h7RuneOfBalance": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7RuneOfBalance",
 				"val": 1,
 				"icon": "h7/abilities/h7RuneOfBalance",
@@ -3099,7 +3099,7 @@
 				"type": "SHOOTER"
 			},
 			"h7RuneOfBalance": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7RuneOfBalance",
 				"val": 1,
 				"icon": "h7/abilities/h7RuneOfBalance",
@@ -3354,7 +3354,7 @@
 		},
 		"abilities": {
 			"h7DwarvenShieldwall": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7DwarvenShieldwall",
 				"val": 9,
 				"icon": "h7/abilities/h7DwarvenShieldwall",
@@ -3551,21 +3551,21 @@
 				"type": "FLYING"
 			},
 			"fireShield": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 25,
 				"stacking": "fireShield",
 				"description": "{Fire Shield}\nMelee attackers/retaliators take 25% as Fire"
 			},
 			"h7Soulfire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Soulfire",
 				"val": 2,
 				"icon": "h7/abilities/h7Soulfire",
 				"description": "{Soulfire}\nAdjacent allies +1 Morale, +2 Speed, 1 turn."
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",

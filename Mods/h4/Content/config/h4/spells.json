@@ -1967,7 +1967,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"poisonAtk": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "h4Proc",
 								"val": 100,
 								"addInfo": {
@@ -3453,7 +3453,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"drain": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "lifeDrain",
 								"val": 50,
 								"duration": "N_TURNS"
@@ -6784,7 +6784,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"slay": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "h4Proc",
 								"addInfo": {
 									"mode": "slayer",
@@ -8034,7 +8034,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"slay": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "h4Proc",
 								"addInfo": {
 									"mode": "slayer",
@@ -9248,7 +9248,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"shield": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "fireShield",
 								"val": 20,
 								"duration": "N_TURNS"
@@ -10823,7 +10823,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"rebirth": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "rebirth",
 								"val": 25,
 								"duration": "N_TURNS"
@@ -12567,7 +12567,7 @@
 						"type": "heroes-memorial:h5Timed",
 						"bonus": {
 							"mirror": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "fireShield",
 								"val": 50,
 								"duration": "N_TURNS"

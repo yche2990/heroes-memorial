@@ -1,7 +1,7 @@
 --- Heroes IV Memorial: Medusa Stone Gaze. Chance and kills as the engine's combat/deathStare (called directly).
 --- The engine casts the Death Stare spell with castSpell, and the client plays that spell's Heroes III animation, which the script cannot replace; so this step is taken over:
 --- targets are checked with the Death Stare spell's immunity conditions, the Heroes IV stone_gaze plays, then creatures are killed by count (as the spell's killByCount) and the battle log is written as by the spell.
-local Core = require("combat/deathStare")
+local Core = require("battleEvent/deathStare")
 local Fx = require("heroes-memorial.h4:combat/h4FxCore")
 local BattleLog = require("battleLog")
 local Script = setmetatable({}, {__index = Core})

@@ -23,7 +23,7 @@ function Script:apply(mechanics, server, target)
 			if u:getSide() ~= side then
 				add({ type = "NOT_ACTIVE", subtype = key, val = 0 })
 			else
-				add({ type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpPetrifyBreak", val = 0, addInfo = { spell = key } })
+				add({ type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpPetrifyBreak", val = 0, addInfo = { spell = key } })
 			end
 		end
 	end

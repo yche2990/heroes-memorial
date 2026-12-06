@@ -1,8 +1,8 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
---- Settling of the H6 Dynasty Weapon Transfer Life (Sandro's Staff level 5 gives the hero a BATTLE_WIDE COMBAT_EVENT_TRIGGER, carried by stacks of both sides,
+--- Settling of the H6 Dynasty Weapon Transfer Life (Sandro's Staff level 5 gives the hero a BATTLE_WIDE BATTLE_EVENT_TRIGGER, carried by stacks of both sides,
 --- one per stacking):
 ---   after a hero's cast (other == nil) hits a living stack, the damage of that hit is worked out (health before - health after in the target's entry),
 ---   and living stacks of the other side carrying H6DYN_LIFELINK regain val% of it as health (healing only, no resurrection; Ring of Oblivion irrelevant).

@@ -1,5 +1,5 @@
 --- Retribution Aura (H6): after being attacked in melee (counterattacks excluded), val% (at most 30%) of the damage taken is returned to the attacker as Light damage. Parameter: spell (full spell name)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

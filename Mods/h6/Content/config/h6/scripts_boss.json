@@ -1,7 +1,7 @@
 // Heroes 6 memorial: script registration of the bosses
 {
 	"h6BossWard": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BossWard",
 		"patches": [],
 		"priority": 0,
@@ -13,7 +13,7 @@
 		"description": ""
 	},
 	"h6Enrage": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Enrage",
 		"patches": [],
 		"priority": 0,
@@ -53,7 +53,7 @@
 		"description": ""
 	},
 	"h6BossWorm": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BossWorm",
 		"patches": [],
 		"priority": 0,
@@ -78,7 +78,7 @@
 		"description": ""
 	},
 	"h6BossAzkaal": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BossAzkaal",
 		"patches": [],
 		"priority": 0,
@@ -100,7 +100,7 @@
 		"description": ""
 	},
 	"h6BossMalassa": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BossMalassa",
 		"patches": [],
 		"priority": 0,
@@ -129,7 +129,7 @@
 		"description": ""
 	},
 	"h6BossMichael": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BossMichael",
 		"patches": [],
 		"priority": 0,
@@ -157,7 +157,7 @@
 		"description": ""
 	},
 	"h6BossWraith": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BossWraith",
 		"patches": [],
 		"priority": 0,
@@ -209,7 +209,7 @@
 		"description": ""
 	},
 	"h6BossAvatar": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BossAvatar",
 		"patches": [],
 		"priority": 0,
@@ -246,7 +246,7 @@
 		"description": ""
 	},
 	"h6BossKirin": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BossKirin",
 		"patches": [],
 		"priority": 0,

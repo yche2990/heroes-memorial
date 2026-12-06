@@ -83,7 +83,7 @@
 				"val": 1
 			},
 			"h6dyn_L3": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynShield",
 				"val": 85,
 				"stacking": "h6dynShield_angelicAlliance",
@@ -125,7 +125,7 @@
 				"val": 1
 			},
 			"h6dyn_L3": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynShield",
 				"val": 85,
 				"stacking": "h6dynShield_angelicAlliance",
@@ -173,7 +173,7 @@
 				"val": 1
 			},
 			"h6dyn_L3": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynShield",
 				"val": 85,
 				"stacking": "h6dynShield_angelicAlliance",
@@ -345,7 +345,7 @@
 				"description": "Enemy holds Arachne: -1"
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 15,
 				"stacking": "lifeDrain"
@@ -396,7 +396,7 @@
 				"description": "Enemy holds Arachne: -1"
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 15,
 				"stacking": "lifeDrain"
@@ -2443,7 +2443,7 @@
 				"val": 2
 			},
 			"h6dyn_L5": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynRoundGrowth",
 				"val": 1,
 				"stacking": "h6dynRoundGrowth_swordOfTheWolf",
@@ -2781,7 +2781,7 @@
 				"val": 1
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynStartBuff",
 				"val": 0,
 				"stacking": "h6dynStartBuff_swordOfThePirateKing",
@@ -2840,7 +2840,7 @@
 				"val": 1
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynStartBuff",
 				"val": 0,
 				"stacking": "h6dynStartBuff_swordOfThePirateKing",
@@ -2994,7 +2994,7 @@
 				"addInfo": true
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynEnemyDeath",
 				"val": 1,
 				"stacking": "h6dynEnemyDeath_swordOfNemesis",
@@ -3045,7 +3045,7 @@
 				"addInfo": true
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynEnemyDeath",
 				"val": 1,
 				"stacking": "h6dynEnemyDeath_swordOfNemesis",
@@ -3152,7 +3152,7 @@
 				"val": 1
 			},
 			"h6dyn_start": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynStartBuff",
 				"val": 0,
 				"stacking": "h6dynStartBuff_edgeOfBalance",
@@ -3209,7 +3209,7 @@
 				"val": 1
 			},
 			"h6dyn_start": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynStartBuff",
 				"val": 0,
 				"stacking": "h6dynStartBuff_edgeOfBalance",
@@ -3271,7 +3271,7 @@
 				"val": 1
 			},
 			"h6dyn_start": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynStartBuff",
 				"val": 0,
 				"stacking": "h6dynStartBuff_edgeOfBalance",
@@ -4187,7 +4187,7 @@
 				"val": 5
 			},
 			"h6dyn_L5": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynFocus",
 				"val": 40,
 				"stacking": "h6dynFocus_staffOfAshasEightfold",
@@ -4603,7 +4603,7 @@
 				"addInfo": true
 			},
 			"h6dyn_L5hit": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynTransferLifeHit",
 				"val": 50,
 				"stacking": "h6dynTransferLifeHit_staffOfSandro",
@@ -4949,7 +4949,7 @@
 				"subtype": "any"
 			},
 			"h6dyn_L5": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynShield",
 				"val": 112,
 				"stacking": "h6dynShield_staffOfTheTides",
@@ -5087,7 +5087,7 @@
 				"val": 2
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynDazeOnSpell",
 				"val": 0,
 				"stacking": "h6dynDazeOnSpell_theOblivion",
@@ -5139,7 +5139,7 @@
 				"val": 2
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynDazeOnSpell",
 				"val": 0,
 				"stacking": "h6dynDazeOnSpell_theOblivion",
@@ -5250,7 +5250,7 @@
 				"val": 1
 			},
 			"h6dyn_L3": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynStartBuff",
 				"val": 0,
 				"stacking": "h6dynStartBuff_thunderStaff",
@@ -5305,7 +5305,7 @@
 				"val": 1
 			},
 			"h6dyn_L3": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynStartBuff",
 				"val": 0,
 				"stacking": "h6dynStartBuff_thunderStaff",
@@ -5365,7 +5365,7 @@
 				"val": 1
 			},
 			"h6dyn_L3": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynStartBuff",
 				"val": 0,
 				"stacking": "h6dynStartBuff_thunderStaff",
@@ -5638,7 +5638,7 @@
 				"val": 1
 			},
 			"h6dyn_L2": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynManaDrain",
 				"val": 2,
 				"stacking": "h6dynManaDrain_staffOfTheNetherworld",
@@ -5670,7 +5670,7 @@
 				"val": 1
 			},
 			"h6dyn_L2": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynManaDrain",
 				"val": 2,
 				"stacking": "h6dynManaDrain_staffOfTheNetherworld",
@@ -5708,7 +5708,7 @@
 				"val": 1
 			},
 			"h6dyn_L2": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynManaDrain",
 				"val": 2,
 				"stacking": "h6dynManaDrain_staffOfTheNetherworld",
@@ -5756,7 +5756,7 @@
 				"val": 1
 			},
 			"h6dyn_L2": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynManaDrain",
 				"val": 2,
 				"stacking": "h6dynManaDrain_staffOfTheNetherworld",
@@ -5901,7 +5901,7 @@
 				"subtype": "damageTypeMelee"
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynLastStand",
 				"val": 30,
 				"stacking": "h6dynLastStand_staffOfCrystalRoses",
@@ -5947,7 +5947,7 @@
 				"subtype": "damageTypeMelee"
 			},
 			"h6dyn_L4": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynLastStand",
 				"val": 30,
 				"stacking": "h6dynLastStand_staffOfCrystalRoses",
@@ -5965,7 +5965,7 @@
 				"addInfo": true
 			},
 			"h6dyn_L5track": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6dynDealtTracker",
 				"val": 0,
 				"stacking": "h6dynDealtTracker_staffOfCrystalRoses",

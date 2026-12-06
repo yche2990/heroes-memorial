@@ -479,7 +479,7 @@
 				"type": "FLYING"
 			},
 			"randomCurse": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Random Curse}\nCasts a random harmful spell\non the target after a hit",
 				"subtype": "h4Proc",
 				"addInfo": {
@@ -489,6 +489,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 15,
@@ -934,7 +938,7 @@
 				"type": "UNDEAD"
 			},
 			"h4NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4NecroRaise",
 				"hidden": true
 			},
@@ -1359,7 +1363,7 @@
 				"type": "UNDEAD"
 			},
 			"curse": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Curse}\nCasts Curse on the target when attacking",
 				"subtype": "h4Proc",
 				"val": 100,
@@ -1373,7 +1377,7 @@
 				"icon": "h4/abilities/curse"
 			},
 			"h4NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4NecroRaise",
 				"hidden": true
 			},
@@ -1601,7 +1605,7 @@
 				"subtype": "spellSchool.water"
 			},
 			"freeze": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Freezing Attack}\n30% chance on hit to freeze the target for 2 turns (not Water-immune)",
 				"subtype": "h4Proc",
 				"val": 30,
@@ -2274,7 +2278,7 @@
 		},
 		"abilities": {
 			"swallow": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Swallow}\n20% chance on a hit to swallow 20%\nof the target stack (at least 1)",
 				"subtype": "h4Proc",
 				"val": 20,
@@ -2985,7 +2989,7 @@
 				"val": 50
 			},
 			"negateFirstStrike": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "negateFirstStrike"
@@ -3413,6 +3417,10 @@
 			"shooter": {
 				"type": "SHOOTER"
 			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
+			},
 			"h4FireAttackVsEfreet": {
 				"type": "HATE",
 				"subtype": "creature.h4Efreet",
@@ -3725,7 +3733,7 @@
 				"val": 3
 			},
 			"massCaster": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"hidden": true,
 				"addInfo": {
@@ -3949,7 +3957,7 @@
 		},
 		"abilities": {
 			"weakness": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Weakness}\nCasts Weakness on the target when attacking",
 				"subtype": "h4Proc",
 				"val": 100,
@@ -3964,6 +3972,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 20,
@@ -4212,7 +4224,7 @@
 				"description": "{First Strike}\nRetaliates before the attacker strikes"
 			},
 			"bind": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Bind}\nBinds the target so it cannot move",
 				"subtype": "h4Proc",
 				"val": 100,
@@ -4466,7 +4478,7 @@
 				"hidden": true
 			},
 			"negateFirstStrike": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "negateFirstStrike"
@@ -4983,6 +4995,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 16,
@@ -5239,7 +5255,7 @@
 				"stacking": "h4DarkChampionExpJousting"
 			},
 			"terror": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Fear}\n20% chance on hit to frighten the target for 1 turn (not mind-immune)",
 				"subtype": "h4Proc",
 				"val": 20,
@@ -5254,7 +5270,7 @@
 				"icon": "h4/abilities/terror"
 			},
 			"h4NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4NecroRaise",
 				"hidden": true
 			},
@@ -5733,7 +5749,7 @@
 				"val": 5
 			},
 			"berserk": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Berserk}\nUncontrollable: attacks the nearest enemy; never waits or hits allies",
 				"subtype": "h4Proc",
 				"addInfo": {

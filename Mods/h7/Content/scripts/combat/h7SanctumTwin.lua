@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local R = require("heroes-memorial.h7:combat/h7BloodRageLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -15,11 +15,11 @@ Script.__index = Script
 local MOD = "heroes-memorial.h7:"
 
 --- The added champion B missed the battle start (onBattleStart has already been sent), so its battle setup is done here (review R1: school immunity lists of Shadow/Black/Blaze Dragons,
---- the Fire Giant's Magma Blood, the Celestial Envoy's Pure Aura, settlement scripts of damage over time / stun), matched by script id (the subtype of COMBAT_EVENT_TRIGGER):
+--- the Fire Giant's Magma Blood, the Celestial Envoy's Pure Aura, settlement scripts of damage over time / stun), matched by script id (the subtype of BATTLE_EVENT_TRIGGER):
 local function setupTwin(server, battle, u)
 	local Imm = require("heroes-memorial.h7:combat/h7ImmuneLib")
 	local St = require("heroes-memorial.h7:combat/h7StatusLib")
-	local ok, list = pcall(function() return u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }) end)
+	local ok, list = pcall(function() return u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }) end)
 	if not ok or list == nil then return end
 	for i = 1, list:size() do
 		local b = list:getBonus(i)

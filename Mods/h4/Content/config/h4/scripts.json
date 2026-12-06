@@ -1,6 +1,6 @@
 {
 	"h4Proc": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h4Proc",
 		"patches": [],
 		"priority": 0,
@@ -141,7 +141,7 @@
 		}
 	},
 	"h4FireShield": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h4FireShield",
 		"patches": [],
 		"priority": 50,
@@ -152,7 +152,7 @@
 		"description": "Heroes IV: Fire Shield (same rules as the engine fireShield, with Heroes IV effects)"
 	},
 	"h4LifeDrain": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h4LifeDrain",
 		"patches": [],
 		"priority": 0,
@@ -163,7 +163,7 @@
 		"description": "Heroes IV: Life Drain (same rules as the engine lifeDrain, with Heroes IV effects)"
 	},
 	"h4Rebirth": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h4Rebirth",
 		"patches": [],
 		"priority": 0,
@@ -178,7 +178,7 @@
 		"description": "Heroes IV: Rebirth (same rules as the engine rebirth, with Heroes IV effects)"
 	},
 	"h4DeathStare": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h4DeathStare",
 		"patches": [],
 		"priority": 100,
@@ -196,7 +196,7 @@
 		"description": "Heroes IV: Death Stare (same rules as the engine deathStare, with Heroes IV effects)"
 	},
 	"h4NecroRaise": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h4NecroRaise",
 		"patches": [],
 		"priority": 0,
@@ -206,5 +206,11 @@
 			"additionalProperties": false
 		},
 		"description": "Heroes IV Necromancy: with 4 or more Heroes IV undead stacks, post-battle Necromancy raises the matching Heroes IV creatures"
+	},
+	// Heroes IV line of sight: a patch appended to the engine's damage calculation
+	"core:damageCalculator": {
+		"patches": {
+			"append": "damage/h4LineOfSight"
+		}
 	}
 }

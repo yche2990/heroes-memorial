@@ -17,7 +17,7 @@ local ANIM = "h7/fx/slShadowCloakHit"
 local SOUND = "h7/spell_shadow_cloak_tick.ogg"
 
 local function ownTriggers(unit)
-	return unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+	return unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 		return string.find(tostring(b:getSubtype() or ""), KEY, 1, true) ~= nil
 	end)
 end

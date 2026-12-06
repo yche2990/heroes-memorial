@@ -49,7 +49,7 @@
 				"description": "{Orc Shield}\nTakes 25% less ranged damage"
 			},
 			"tasteOfBlood": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6TasteOfBlood",
 				"val": 10,
 				"icon": "h6/abilities/ab_Taste_of_Blood",
@@ -292,7 +292,7 @@
 				"description": "{Orc Shield}\nTakes 25% less ranged damage"
 			},
 			"tasteOfBlood": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6TasteOfBlood",
 				"val": 10,
 				"icon": "h6/abilities/ab_Taste_of_Blood",
@@ -318,7 +318,7 @@
 				"hidden": true
 			},
 			"assault": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Assault",
 				"val": 25,
 				"icon": "h6/abilities/ab_Assault",
@@ -573,7 +573,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbCripplingTraps": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -860,7 +860,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbCripplingTraps": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -885,7 +885,7 @@
 				"hidden": true
 			},
 			"vicious": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Vicious",
 				"val": 50,
 				"icon": "h6/abilities/ab_Vicious_Strike",
@@ -897,7 +897,7 @@
 				}
 			},
 			"viciousZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Vicious",
 				"val": 0,
 				"hidden": true,
@@ -1616,7 +1616,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbSkyEarth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1877,7 +1877,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbSkyEarth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1906,7 +1906,7 @@
 				]
 			},
 			"cooldown_h6AbSkyEarthMass": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2139,7 +2139,7 @@
 				"description": "{Vigilant Scout}\nAuto-shoots a foe first moving within 10 hexes"
 			},
 			"vigilantZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Vigilant",
 				"val": 0,
 				"hidden": true,
@@ -2152,7 +2152,7 @@
 				}
 			},
 			"manoeuvre": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Manoeuvre",
 				"val": 0,
 				"icon": "h6/abilities/ab_Manoeuvre",
@@ -2404,7 +2404,7 @@
 				"description": "{Vigilant Scout}\nAuto-shoots a foe first moving within 10 hexes"
 			},
 			"vigilantZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Vigilant",
 				"val": 0,
 				"hidden": true,
@@ -2417,7 +2417,7 @@
 				}
 			},
 			"manoeuvre": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Manoeuvre",
 				"val": 0,
 				"icon": "h6/abilities/ab_Manoeuvre",
@@ -2428,9 +2428,14 @@
 				}
 			},
 			"mobileShooter": {
-				"type": "FREE_SHOOTING",
+				"type": "H7_MOBILE_SHOOTER_H7C",
 				"icon": "h6/abilities/ab_Mobile_Shooter",
-				"description": "{Mobile Shooter}\nCan shoot even when adjacent to foes"
+				"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot."
+			},
+			"h7MobilePhase": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7MobilePhase",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -2667,7 +2672,7 @@
 				"val": 1
 			},
 			"warFury": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6WarFury",
 				"val": 0,
 				"icon": "h6/abilities/ab_War_Fury",
@@ -2716,7 +2721,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbFeralCharge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2936,7 +2941,7 @@
 				"val": 1
 			},
 			"warFury": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6WarFury",
 				"val": 0,
 				"icon": "h6/abilities/ab_War_Fury",
@@ -2985,7 +2990,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbAllAroundSlash": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -3209,7 +3214,7 @@
 				"val": 1
 			},
 			"impervious": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Impervious",
 				"val": 0,
 				"icon": "h6/abilities/ab_Impervious_to_Pain",
@@ -3261,7 +3266,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbSlam": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -3495,7 +3500,7 @@
 				"val": 1
 			},
 			"impervious": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Impervious",
 				"val": 0,
 				"icon": "h6/abilities/ab_Impervious_to_Pain",
@@ -3523,7 +3528,7 @@
 				"type": "SHOOTER"
 			},
 			"burningRage": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BurningRage",
 				"val": 20,
 				"icon": "h6/abilities/ab_Burning_Rage",
@@ -3535,7 +3540,7 @@
 				}
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -3575,7 +3580,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbMightySlam": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,

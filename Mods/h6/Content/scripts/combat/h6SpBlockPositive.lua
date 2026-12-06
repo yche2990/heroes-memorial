@@ -1,5 +1,5 @@
 --- Annulment (H6): no beneficial spells while it lasts; a beneficial spell received is dispelled.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local S = require("lib/h6SpLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

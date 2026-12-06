@@ -9,7 +9,7 @@
 ---   attack damage only absorbs the part not yet restored by other scripts (H6 Heavenly Armor, Earth Mother's Blessing, Sacrifice, Ignore Pain, Feign Death...), and the amount absorbed is recorded on the target's
 ---   MEMORIAL_MARK mark (stacking "h6Healed|<attacker id>"); onBeforeAttacked clears these marks. Spell damage is worked out from the difference between unitBefore and current health.
 ---   Several restoring effects together restore at most one share of the same hit.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

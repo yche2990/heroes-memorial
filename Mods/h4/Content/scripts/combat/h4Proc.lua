@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("heroes-memorial.h4:combat/h7StatusLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -6,7 +6,7 @@ Script.__index = Script
 --- Heroes IV Memorial: chance-based abilities after attacks (Stun, Fear, Freeze, Swallow) and Giant Slayer.
 --- Chances read Deduction (CHANGECHANCE_BOOST, via h7StatusLib.roll).
 ---
---- Parameters (addInfo of COMBAT_EVENT_TRIGGER):
+--- Parameters (addInfo of BATTLE_EVENT_TRIGGER):
 ---   mode   "incap" makes the target unable to act; "swallow" swallow; "slayer" giant slayer
 ---   val    trigger chance (%)
 ---   incap: turns = number of the target's own turns it lasts (default 1); show = display bonus type; log = battle log number; fx = hit animation (H4 effect of the same name);
@@ -160,10 +160,10 @@ local function poisoned(t)
 end
 
 local function ensureTick(server, battle, unit)
-	local has = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h4ProcTick" end)
+	local has = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h4ProcTick" end)
 	if has:size() > 0 then return end
 	server:addBattleBonus(battle, {
-		type = "COMBAT_EVENT_TRIGGER", subtype = "h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
+		type = "BATTLE_EVENT_TRIGGER", subtype = "h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
 		duration = "ONE_BATTLE", sourceType = "OTHER", stacking = "h4ProcTick"
 	})
 end
@@ -690,10 +690,10 @@ end
 function Script:divineGuard(server, battle, unit)
 	local side = tostring(unit:getSide())
 	local tag = "h4DivineWatch" .. side
-	local has = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end)
+	local has = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end)
 	if has:size() > 0 then return end
 	server:addBattleBonus(battle, {
-		type = "COMBAT_EVENT_TRIGGER", subtype = "h4Proc", val = self.val or 20, hidden = true,
+		type = "BATTLE_EVENT_TRIGGER", subtype = "h4Proc", val = self.val or 20, hidden = true,
 		addInfo = { mode = "divineWatch", side = side, schools = self.schools or {} },
 		duration = "ONE_BATTLE", sourceType = "OTHER", stacking = tag
 	})

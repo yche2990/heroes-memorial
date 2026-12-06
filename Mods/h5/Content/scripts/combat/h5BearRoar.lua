@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h5B3Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -36,7 +36,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 		if canFear(t) then
 			local pf = self.pf or 0.9
 			if not t:getCreature():isDoubleWide() then pf = pf * (self.smallMult or 2) end
-			if server:rollCombatAbility(battle, unit, L.procChance(unit, t, pf)) then
+			if server:rollAbility(battle, unit, L.procChance(unit, t, pf)) then
 				table.insert(scared, t)
 			end
 		end

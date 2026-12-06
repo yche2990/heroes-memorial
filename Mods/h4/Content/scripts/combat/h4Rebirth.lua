@@ -1,5 +1,5 @@
 --- Heroes IV Memorial: Phoenix rebirth. Rules as the engine's combat/rebirth, with the Heroes IV rebirth effect (firebird).
-local Core = require("combat/rebirth")
+local Core = require("battleEvent/rebirth")
 local Fx = require("heroes-memorial.h4:combat/h4FxCore")
 local Script = setmetatable({}, {__index = Core})
 Script.__index = Script

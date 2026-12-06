@@ -2,7 +2,7 @@
 --- i.e. +100% damage from this hit) and the attacker gets a temporary no-Luck bonus; both are removed after the hit and the remaining charges go down by 1; when used up the mark is removed.
 --- Review B9 (2026-11-08): the +100% used to sit on the attacker (GENERAL_DAMAGE_PREMY), so with breath or sweep attacks hitting several targets in one blow,
 --- unmarked stacks hit by the same blow took double damage too; it now sits on the marked target itself and only affects its share. No-Luck stays on the attacker (Luck is rolled once per blow).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -37,7 +37,7 @@ function Script:onAfterAttacked(server, battle, unit, other, payload)
 		server:addUnitBonus(battle, unit, { type = "H6_MM_CHAOS_H6C", val = n - 1, stacking = "h6MmChaos", duration = ENUM.BonusDuration.oneBattle,
 			sourceType = ENUM.BonusSource.other, sourceID = unit:getCreature():getJsonKey(), icon = "h6/abilities/mm_MarkOfChaos" }, true)
 	else
-		L.removeByStacking(server, battle, unit, "COMBAT_EVENT_TRIGGER", "h6MmChaos")
+		L.removeByStacking(server, battle, unit, "BATTLE_EVENT_TRIGGER", "h6MmChaos")
 	end
 end
 

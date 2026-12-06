@@ -1,5 +1,5 @@
 --- Agony (H6): takes val Dark damage at the start of each round (Dark reduction and immunity as the Agony spell), living troops only. Parameter: spell (full spell name)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

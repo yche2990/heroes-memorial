@@ -28,7 +28,7 @@
 		},
 		"abilities": {
 			"h7Backstab": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Backstab",
 				"icon": "h7/abilities/h7Backstab",
 				"description": "{Backstab}\nMelee +50% dmg vs foes hit by allies this turn",
@@ -243,7 +243,7 @@
 				"hidden": true
 			},
 			"h7MagicImmunity": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicImmunity",
 				"val": 0,
 				"addInfo": {
@@ -253,7 +253,7 @@
 				"description": "~"
 			},
 			"h7AcidDot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AcidDot",
 				"icon": "h7/abilities/h7WitheringBreath",
 				"description": "{Withering Breath}\nAttacked foes take 50%, 25% dmg next 2 rounds",
@@ -263,7 +263,7 @@
 				}
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -494,7 +494,7 @@
 		},
 		"abilities": {
 			"h7WarfareGuard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareGuard",
 				"hidden": true,
 				"description": "~",
@@ -748,7 +748,7 @@
 				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
 			},
 			"h7SchoolImmunity_earth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -943,7 +943,7 @@
 		},
 		"abilities": {
 			"lifeDrain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
 				"description": "{Life Drain}\nHalf of damage dealt heals and revives it."
@@ -958,7 +958,7 @@
 				"hidden": true
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -1189,7 +1189,7 @@
 				"type": "SHOOTER"
 			},
 			"h7Mesmerize": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Mesmerize",
 				"icon": "h7/abilities/h7Mesmerize",
 				"description": "{Mesmerize}\nLucky hit: target stunned 1 turn; damage frees",
@@ -1432,7 +1432,7 @@
 				"type": "SHOOTER"
 			},
 			"h7Mesmerize": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Mesmerize",
 				"icon": "h7/abilities/h7Mesmerize",
 				"description": "{Mesmerize}\nLucky hit: target stunned 1 turn; damage frees",
@@ -1444,11 +1444,14 @@
 				}
 			},
 			"h7MobileShooter": {
-				"type": "COMBAT_EVENT_TRIGGER",
-				"subtype": "h7MobileShooter",
-				"val": 100,
+				"type": "H7_MOBILE_SHOOTER_H7C",
 				"icon": "h7/abilities/h7MobileShooter",
-				"description": "{Mobile Shooter}\nIf it only moves, it then shoots nearest foe."
+				"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot."
+			},
+			"h7MobilePhase": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h7MobilePhase",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -2073,7 +2076,7 @@
 		},
 		"abilities": {
 			"h7PoisonedBlades": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7PoisonedBlades",
 				"icon": "h7/abilities/h7PoisonedBlades",
 				"description": "{Poisoned Blades}\nRising Dark dmg for 3 rounds, from 2×stack",
@@ -2084,7 +2087,7 @@
 				}
 			},
 			"h7Backstab": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Backstab",
 				"icon": "h7/abilities/h7Backstab",
 				"description": "{Backstab}\nMelee +50% dmg vs foes hit by allies this turn",
@@ -2295,7 +2298,7 @@
 				"hidden": true
 			},
 			"h7SchoolImmunity_dark": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -2306,7 +2309,7 @@
 				"description": "~"
 			},
 			"h7AcidDot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AcidDot",
 				"icon": "h7/abilities/h7WitheringBreath",
 				"description": "{Withering Breath}\nAttacked foes take 50%, 25% dmg next 2 rounds",
@@ -2574,7 +2577,7 @@
 				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
 			},
 			"h7SchoolImmunity_dark": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -2585,14 +2588,14 @@
 				"description": "~"
 			},
 			"h7HeartOfDarkness": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7HeartOfDarkness",
 				"val": 50,
 				"hidden": true,
 				"description": "~"
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -3014,7 +3017,7 @@
 				"description": "{Darkness Immunity}\nImmune to Dark curses; half Dark damage."
 			},
 			"h7SchoolImmunity_dark": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -3439,7 +3442,7 @@
 				"description": "{Earth Immunity}\nImmune to Earth curses; half Earth damage."
 			},
 			"h7SchoolImmunity_earth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {

@@ -191,7 +191,7 @@ function Script:apply(mechanics, server, target)
 				C.setMark(server, battle, u, SEQ, seq, nil)
 			end
 			server:addBattleBonus(battle, {
-				type       = "COMBAT_EVENT_TRIGGER",
+				type       = "BATTLE_EVENT_TRIGGER",
 				subtype    = self.tickScript or "heroes-memorial.h5:h5AbStormTick",
 				val        = seq,
 				duration   = "ONE_BATTLE",

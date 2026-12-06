@@ -86,12 +86,12 @@ end
 local NOT_FOR_LIGHT = { SPELLCASTER = true, CASTS = true, NO_SPELLCAST_BY_DEFAULT = true }
 local function steedOnly(b)
 	if NOT_FOR_LIGHT[b:getType()] then return true end
-	-- Round 419: COMBAT_EVENT_TRIGGER is not in the engine's bonus type table, so getType() returns an empty string; the subtype carries the mod prefix
+	-- Round 419: BATTLE_EVENT_TRIGGER is not in the engine's bonus type table, so getType() returns an empty string; the subtype carries the mod prefix
 	local t, sub = b:getType(), tostring(b:getSubtype() or "")
-	return (t == "" or t == "COMBAT_EVENT_TRIGGER") and (sub == "h6Cooldown" or sub:sub(-12) == ":h6Cooldown")
+	return (t == "" or t == "BATTLE_EVENT_TRIGGER") and (sub == "h6Cooldown" or sub:sub(-12) == ":h6Cooldown")
 end
 
---- Round 419: bonuses whose type cannot be read (COMBAT_EVENT_TRIGGER etc.) cannot be rebuilt as they are, so they are not moved
+--- Round 419: bonuses whose type cannot be read (BATTLE_EVENT_TRIGGER etc.) cannot be rebuilt as they are, so they are not moved
 local function rebuildable(b) return (b:getType() or "") ~= "" end
 
 --- Bonuses that change during battle and must be moved both ways: spell effects, and temporary bonuses with source "other / creature ability" added by scripts (ability marks, cooldowns...)

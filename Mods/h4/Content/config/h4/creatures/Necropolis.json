@@ -257,7 +257,7 @@
 				"val": 50
 			},
 			"h4NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4NecroRaise",
 				"hidden": true
 			},
@@ -704,7 +704,7 @@
 				"val": 25
 			},
 			"h4NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4NecroRaise",
 				"hidden": true
 			},
@@ -921,14 +921,14 @@
 				"description": "{No Retaliation}\nEnemies cannot retaliate"
 			},
 			"lifeDrain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Life Drain}\nHeals 50% of damage dealt,\ncan revive fallen members",
 				"subtype": "h4LifeDrain",
 				"val": 50,
 				"icon": "h4/abilities/lifeDrain"
 			},
 			"h4NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4NecroRaise",
 				"hidden": true
 			},
@@ -1136,7 +1136,7 @@
 		},
 		"abilities": {
 			"poison": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Poison}\nPoisons the target for 15 turns: 1/4 of the first damage each turn",
 				"subtype": "h4Proc",
 				"val": 100,
@@ -1148,6 +1148,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 15,
@@ -1410,7 +1414,7 @@
 				"subtype": "movementTeleporting"
 			},
 			"lifeWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 75,
 				"addInfo": {
@@ -1671,7 +1675,7 @@
 				"val": 50
 			},
 			"terror": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Terror}\nMelee targets cannot retaliate\nand are driven back 2 hexes",
 				"subtype": "h4Proc",
 				"addInfo": {
@@ -1680,7 +1684,7 @@
 				"icon": "h4/abilities/panic"
 			},
 			"terrorPush": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h4:h47Shove",
 				"val": 100,
 				"addInfo": {
@@ -1699,7 +1703,7 @@
 				"type": "DRAGON_NATURE"
 			},
 			"h4NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4NecroRaise",
 				"hidden": true
 			},

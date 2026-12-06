@@ -32,7 +32,7 @@ function Script:apply(mechanics, server, target)
 		if unit and unit:isAlive() then
 			local dmg = mechanics:applySpellBonus(math.floor(raw), unit)
 			server:addUnitBonus(battle, unit, {
-				type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7HauntingPlague", val = dmg,
+				type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7HauntingPlague", val = dmg,
 				duration = ENUM.BonusDuration.nTurns, turns = self.turns or 4,
 				sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = mechanics:getEffectLevel(), sourceID = key, stacking = key .. "#" .. tostring(group),
 				hidden = true, addInfo = { count = count, group = group }

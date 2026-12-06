@@ -31,6 +31,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 10,
@@ -252,7 +256,7 @@
 		},
 		"abilities": {
 			"stun": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Stun}\n25% chance on a melee hit to stun\nthe target for 1 turn",
 				"subtype": "h4Proc",
 				"val": 25,
@@ -692,7 +696,7 @@
 				"description": "{Long Weapon}\nCan attack enemies 2 hexes away;\nthey cannot retaliate"
 			},
 			"negateFirstStrike": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "negateFirstStrike"
@@ -904,7 +908,7 @@
 				"val": 1
 			},
 			"deathWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 50,
 				"addInfo": {
@@ -1132,7 +1136,7 @@
 		},
 		"abilities": {
 			"deathWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 50,
 				"addInfo": {
@@ -1144,6 +1148,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 12,

@@ -1,6 +1,6 @@
 --- H6 memorial hero spells, batch 3: zones settle once at the start of each round (spells/h6SpZone adds one entry to the battlefield per cast).
 --- Handled by the living stack with the lowest id; does nothing once all of the zone's obstacles are gone. Parameters: see zoneTick in lib/h6SpLib
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local S = require("lib/h6SpLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

@@ -32,7 +32,7 @@
 		],
 		"abilities": {
 			"shadowCloak": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial:h47Stealth",
 				"val": 0,
 				"icon": "h6/abilities/ab_Shadow_Cloak",
@@ -43,7 +43,7 @@
 				"description": "{Shadow Cloak}\nInvisible at start; again after 2 idle rounds"
 			},
 			"recloak": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Recloak",
 				"val": 0,
 				"hidden": true,
@@ -54,7 +54,7 @@
 				}
 			},
 			"ambush": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:kadIntercept",
 				"val": 100,
 				"stacking": "kadInterceptor",
@@ -73,7 +73,7 @@
 				]
 			},
 			"ambushZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:kadIntercept",
 				"val": 0,
 				"hidden": true,
@@ -315,7 +315,7 @@
 		},
 		"abilities": {
 			"shadowCloak": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial:h47Stealth",
 				"val": 0,
 				"icon": "h6/abilities/ab_Shadow_Cloak",
@@ -326,7 +326,7 @@
 				"description": "{Shadow Cloak}\nInvisible at start; again after 2 idle rounds"
 			},
 			"recloak": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Recloak",
 				"val": 0,
 				"hidden": true,
@@ -337,7 +337,7 @@
 				}
 			},
 			"ambush": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:kadIntercept",
 				"val": 100,
 				"stacking": "kadInterceptor",
@@ -356,7 +356,7 @@
 				]
 			},
 			"ambushZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:kadIntercept",
 				"val": 0,
 				"hidden": true,
@@ -398,7 +398,7 @@
 				"hidden": true
 			},
 			"poisonBlade": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6StrikeExtra",
 				"val": 1,
 				"icon": "h6/abilities/ab_Poisoned_Blades",
@@ -923,7 +923,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbDeathSpin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1166,7 +1166,7 @@
 				"type": "SHOOTER"
 			},
 			"harrowing": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6StrikeExtra",
 				"val": 20,
 				"icon": "h6/abilities/ab_Harrowing_Vision",
@@ -1180,7 +1180,7 @@
 				}
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -1193,7 +1193,7 @@
 				}
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1443,7 +1443,7 @@
 				"type": "SHOOTER"
 			},
 			"harrowing": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6StrikeExtra",
 				"val": 20,
 				"icon": "h6/abilities/ab_Harrowing_Vision",
@@ -1457,7 +1457,7 @@
 				}
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -1470,7 +1470,7 @@
 				}
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1519,7 +1519,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbMindProbe": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -1812,7 +1812,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbCripplingSting": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2078,7 +2078,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbParalyzingSting": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2595,7 +2595,7 @@
 				]
 			},
 			"cooldown_h6AbDarkPurge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2606,7 +2606,7 @@
 				}
 			},
 			"darkPurge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6DarkPurge",
 				"val": 0,
 				"hidden": true,
@@ -3084,7 +3084,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbMightySlash": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -3095,7 +3095,7 @@
 				}
 			},
 			"fightingSpirit": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6FightingSpirit",
 				"val": 1,
 				"icon": "h6/abilities/ab_Fighting_Spirit",
@@ -3326,7 +3326,7 @@
 				"description": "{Terrifying Presence}\nAdjacent foes: 20% Defend-only, else -2 Morale"
 			},
 			"terrorZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Terror",
 				"val": 0,
 				"hidden": true,
@@ -3382,7 +3382,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbWither": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -3393,7 +3393,7 @@
 				}
 			},
 			"witherZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6WitherTick",
 				"val": 0,
 				"hidden": true,
@@ -3624,7 +3624,7 @@
 				"description": "{Terrifying Presence}\nAdjacent foes: 20% Defend-only, else -2 Morale"
 			},
 			"terrorZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Terror",
 				"val": 0,
 				"hidden": true,
@@ -3680,7 +3680,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbWither": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -3691,7 +3691,7 @@
 				}
 			},
 			"witherZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6WitherTick",
 				"val": 0,
 				"hidden": true,

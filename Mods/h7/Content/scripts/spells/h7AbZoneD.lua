@@ -169,7 +169,7 @@ function Script:apply(mechanics, server, target)
 	if describe then
 		if self.tick then
 			server:addBattleBonus(battle, {
-				type       = "COMBAT_EVENT_TRIGGER",
+				type       = "BATTLE_EVENT_TRIGGER",
 				subtype    = self.tick,
 				val        = 0,
 				duration   = ENUM.BonusDuration.oneBattle,

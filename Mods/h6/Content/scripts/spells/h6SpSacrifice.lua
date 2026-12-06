@@ -64,7 +64,7 @@ function Script:apply(mechanics, server, target)
 	local d = { duration = "N_TURNS", turns = turns, sourceType = "SPELL_EFFECT", sourceID = key, sourceSecondaryID = mechanics:getEffectLevel() }
 	local function add(u, t) for k, v in pairs(d) do t[k] = v end; server:addUnitBonus(battle, u, t, false) end
 	S.removeSpell(server, battle, ward, key)
-	add(ward, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpSacrificeLink", val = 0,
+	add(ward, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpSacrificeLink", val = 0,
 		addInfo = { spell = key, partner = victim:unitID(), reduce = S.pick(mechanics, self.reduce) or 33 } })
 	add(victim, { type = "STACKS_SPEED", val = 0 })    -- Only so that the sacrificer also shows this spell
 	if server:describeChanges() then server:refreshBattleUnits(battle) end

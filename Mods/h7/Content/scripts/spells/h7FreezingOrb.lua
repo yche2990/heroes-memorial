@@ -96,7 +96,7 @@ function Script:apply(mechanics, server, target)
 	end
 
 	server:addUnitBonus(battle, orb, {
-		type       = "COMBAT_EVENT_TRIGGER",
+		type       = "BATTLE_EVENT_TRIGGER",
 		subtype    = self.tickScript or "heroes-memorial.h7:h7FreezingOrbTick",
 		val        = dmg,
 		duration   = ENUM.BonusDuration.oneBattle,

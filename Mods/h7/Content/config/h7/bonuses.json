@@ -1,4 +1,24 @@
 {
+	// Mobile shooter (two battle actions, Shoot then Move and Move then Shoot, see battleActions.json)
+	"H7_MOBILE_SHOOTER_H7C": {
+		"creatureNature": false,
+		"graphics": { "icon": "h7/abilities/h7MobileShooter" },
+		"description": "{Mobile Shooter}\nTwo buttons in the action panel:\nShoot then Move, Move then Shoot.",
+		"valueDescriptions": {
+			"1": "Move then Shoot cannot end next to an enemy.",
+			"2": "Shoot then Move or Move then Shoot was used this turn: only the other half is left."
+		}
+	},
+	"H7_MOBILE_SHOT_H7C": {
+		"hidden": true,
+		"creatureNature": false,
+		"description": "{Shoot then Move}\nHas shot this turn and may still move."
+	},
+	"H7_MOBILE_MOVED_H7C": {
+		"hidden": true,
+		"creatureNature": false,
+		"description": "{Move then Shoot}\nHas moved this turn and may still shoot."
+	},
 	"H7_AURA_MARK_H7C": {
 		"hidden": true,
 		"creatureNature": false

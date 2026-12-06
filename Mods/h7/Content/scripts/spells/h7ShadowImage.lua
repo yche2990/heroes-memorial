@@ -51,7 +51,7 @@ function Script:apply(mechanics, server, target)
 			}, true)
 			if guard then
 				local d = {
-					type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7ImageGuard", val = 1,
+					type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7ImageGuard", val = 1,
 					duration = ENUM.BonusDuration.nTurns, turns = self.guardTurns or 3,
 					sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = mechanics:getEffectLevel(), sourceID = mechanics:getSpell():getJsonKey()
 				}

@@ -41,7 +41,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -112,7 +112,7 @@
 				"hidden": true
 			},
 			"enrage": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Enrage",
 				"val": 0,
 				"icon": "h6/abilities/ab_Enrage",
@@ -128,7 +128,7 @@
 				"description": "{Furious Outburst}\nBelow 35% HP: +1 attack, +5 Speed, +30% dmg"
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -155,7 +155,7 @@
 				"description": "{Burrow}\nMoves underground straight to its destination"
 			},
 			"worm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWorm",
 				"val": 0,
 				"icon": "h6/abilities/ab_Evasive",
@@ -276,7 +276,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -347,7 +347,7 @@
 				"hidden": true
 			},
 			"azkaal": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossAzkaal",
 				"val": 0,
 				"icon": "h6/abilities/ab_Hateful_Retaliation",
@@ -458,7 +458,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -659,7 +659,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -723,7 +723,7 @@
 				"description": "{Dragon Breath}\nAttack also hits the hex behind the target"
 			},
 			"malassa": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossMalassa",
 				"val": 0,
 				"icon": "h6/abilities/ab_Fatigue",
@@ -735,7 +735,7 @@
 				"description": "{Exhaustion}\nMelee foes -40% dmg 2 rounds, max 2, no dispel"
 			},
 			"doomZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossMalassa",
 				"val": 0,
 				"hidden": true,
@@ -857,7 +857,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -910,7 +910,7 @@
 				"hidden": true
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -934,7 +934,7 @@
 				"description": "{Undead}\nWater spell damage -20%\nLight spell damage +20%"
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -950,7 +950,7 @@
 				"type": "SHOOTER"
 			},
 			"venom": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Venom",
 				"val": 0,
 				"icon": "h6/abilities/ab_Venomous_Touch",
@@ -1085,7 +1085,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -1144,7 +1144,7 @@
 				"description": "{Absolute Purity}\nImmune to all negative spells"
 			},
 			"enrage": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Enrage",
 				"val": 0,
 				"icon": "h6/abilities/ab_Enrage",
@@ -1166,7 +1166,7 @@
 				"type": "FLYING"
 			},
 			"devotion": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossMichael",
 				"val": 0,
 				"icon": "h6/abilities/ab_Avenging_Rage",
@@ -1273,7 +1273,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -1326,7 +1326,7 @@
 				"hidden": true
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1367,7 +1367,7 @@
 				"hidden": true
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -1486,7 +1486,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -1539,7 +1539,7 @@
 				"hidden": true
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1569,7 +1569,7 @@
 				"type": "DRAGON_NATURE"
 			},
 			"wraith": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWraith",
 				"val": 0,
 				"icon": "h6/abilities/ab_Withering_Wave",
@@ -1611,7 +1611,7 @@
 				"description": "{Wraith Curse}\nCooldown 1: Dark dmg; its dmg heals the wraith"
 			},
 			"curseZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6CurseLeech",
 				"val": 0,
 				"hidden": true,
@@ -1687,7 +1687,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -1745,7 +1745,7 @@
 				"description": "{Void Body}\nCannot move"
 			},
 			"avatar": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossAvatar",
 				"val": 0,
 				"icon": "h6/abilities/ab_Curse_of_Oblivion",
@@ -1762,7 +1762,7 @@
 				"description": "{Oblivion, Dread, Erase}\nIgnores 1st hit; Daze -60% aura; push; reflect"
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -1872,7 +1872,7 @@
 				"val": 2
 			},
 			"bossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -1925,7 +1925,7 @@
 				"hidden": true
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1933,7 +1933,7 @@
 				"description": "{Spirit Form}\n-50% damage taken until it first acts"
 			},
 			"enrage": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Enrage",
 				"val": 0,
 				"icon": "h6/abilities/ab_Enrage",
@@ -1949,7 +1949,7 @@
 				"description": "{Furious Outburst}\nBelow 35% HP: +1 attack, +5 Speed, +30% dmg"
 			},
 			"kirin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossKirin",
 				"val": 0,
 				"icon": "h6/abilities/ab_Riptide",
@@ -2151,7 +2151,7 @@
 		},
 		"abilities": {
 			"channel": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6BossWraith",
 				"val": 0,
 				"icon": "h6/abilities/ab_Withering_Wave",
@@ -2245,7 +2245,7 @@
 				"description": "{Undead}\nWater spell damage -20%\nLight spell damage +20%"
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",

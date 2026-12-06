@@ -23,9 +23,9 @@ function Script:apply(mechanics, server, target)
 	local n = math.max(3, S.pick(mechanics, self.turns) - math.floor(M.attack(mechanics) / 10))
 	if Proxy.trial(server) then Proxy.damage(server, battle, u, u:getAvailableHealth() * Proxy.controlRatio(8 / n, 1)); return end
 	L.show(server, battle, { u }, self.animation, self.sound)
-	L.removeByStacking(server, battle, u, "COMBAT_EVENT_TRIGGER", "h6MmDoom")
+	L.removeByStacking(server, battle, u, "BATTLE_EVENT_TRIGGER", "h6MmDoom")
 	L.removeByStacking(server, battle, u, "H6_MM_DOOM_H6C", "h6MmDoom")
-	M.addOther(server, battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmDoomTick", val = 0, hidden = true, stacking = "h6MmDoom",
+	M.addOther(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmDoomTick", val = 0, hidden = true, stacking = "h6MmDoom",
 		addInfo = { animation = self.death or "", sound = self.deathSound or "" } })
 	M.addOther(server, battle, u, { type = "H6_MM_DOOM_H6C", val = n, stacking = "h6MmDoom", icon = "h6/abilities/mm_Doom" })
 	server:refreshBattleUnits(battle)

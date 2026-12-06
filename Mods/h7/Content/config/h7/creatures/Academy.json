@@ -31,7 +31,7 @@
 				"type": "SHOOTER"
 			},
 			"h7PiercingShot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7PiercingShotApprentice",
 				"icon": "h7/abilities/h7PiercingShotApprentice",
 				"description": "{Piercing Shot}\nPierces a line; others on it (allies too) burn"
@@ -266,7 +266,7 @@
 		},
 		"abilities": {
 			"h7WarfareGuard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareGuard",
 				"hidden": true,
 				"description": "~",
@@ -283,7 +283,7 @@
 				"hidden": true
 			},
 			"h7ArcaneWings": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7ArcaneWings",
 				"icon": "h7/abilities/h7ArcaneWings",
 				"description": "{Arcane Wings}\nRound end: each adjacent foe gets random curse"
@@ -524,7 +524,7 @@
 				"description": "{Water Vulnerability}\nTakes 25% more Water damage."
 			},
 			"h7SchoolImmunity_fire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -759,7 +759,7 @@
 				"description": "{Water Vulnerability}\nTakes 25% more Water damage."
 			},
 			"h7SchoolImmunity_fire": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -1004,7 +1004,7 @@
 				"hidden": true
 			},
 			"h7MagicAbsorption": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicAbsorption",
 				"icon": "h7/abilities/h7MagicAbsorption",
 				"description": "{Magic Absorption}\nNext attack adds spell damage taken (capped)"
@@ -1216,7 +1216,7 @@
 				"type": "SHOOTER"
 			},
 			"h7PiercingShot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7PiercingShotApprentice",
 				"icon": "h7/abilities/h7PiercingShotApprentice",
 				"description": "{Piercing Shot}\nPierces a line; others on it (allies too) burn"
@@ -1477,7 +1477,7 @@
 				"type": "FLYING"
 			},
 			"h7PrimeImmunity": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7PrimeImmunity",
 				"val": 50,
 				"icon": "h7/abilities/h7PrimeImmunity",
@@ -1489,7 +1489,7 @@
 				"val": 50
 			},
 			"h7ManaDrain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7ManaDrain",
 				"val": 1,
 				"icon": "h7/abilities/h7ManaDrain",
@@ -1703,7 +1703,7 @@
 				"type": "FLYING"
 			},
 			"h7PrimeImmunity": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7PrimeImmunity",
 				"val": 50,
 				"icon": "h7/abilities/h7PrimeImmunity",
@@ -1715,13 +1715,13 @@
 				"val": 50
 			},
 			"h7MagicTouch": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicTouch",
 				"icon": "h7/abilities/h7MagicTouch",
 				"description": "{Magic Touch}\nAttacks apply a random curse (replaces old)"
 			},
 			"h7ManaDrain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7ManaDrain",
 				"val": 1,
 				"icon": "h7/abilities/h7ManaDrain",
@@ -1954,7 +1954,7 @@
 				"hidden": true
 			},
 			"h7MagicImmunity": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicImmunity",
 				"val": 0,
 				"addInfo": {
@@ -2167,7 +2167,7 @@
 				"description": "{Unfettered}\nImmune to all slowing effects."
 			},
 			"h7Unfettered": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Unfettered",
 				"val": 0,
 				"hidden": true,
@@ -2384,7 +2384,7 @@
 				"hidden": true
 			},
 			"h7MagicImmunity": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicImmunity",
 				"val": 0,
 				"addInfo": {
@@ -2972,7 +2972,7 @@
 				"description": "{Unfettered}\nImmune to all slowing effects."
 			},
 			"h7Unfettered": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Unfettered",
 				"val": 0,
 				"hidden": true,
@@ -3187,13 +3187,13 @@
 				"hidden": true
 			},
 			"h7ArcaneWings": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7ArcaneWings",
 				"icon": "h7/abilities/h7ArcaneWings",
 				"description": "{Arcane Wings}\nRound end: each adjacent foe gets random curse"
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -3437,13 +3437,13 @@
 				"hidden": true
 			},
 			"h7MagicAbsorption": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7MagicAbsorption",
 				"icon": "h7/abilities/h7MagicAbsorption",
 				"description": "{Magic Absorption}\nNext attack adds spell damage taken (capped)"
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",

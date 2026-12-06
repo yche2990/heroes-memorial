@@ -31,7 +31,7 @@
 				"val": 1
 			},
 			"berserk": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Berserk}\nUncontrollable: attacks the nearest enemy; never waits or hits allies",
 				"subtype": "h4Proc",
 				"addInfo": {
@@ -263,6 +263,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 4,
@@ -906,6 +910,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 7,
@@ -1202,7 +1210,7 @@
 				"val": 3
 			},
 			"massCaster": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"hidden": true,
 				"addInfo": {
@@ -1653,7 +1661,7 @@
 				"type": "FLYING"
 			},
 			"lightning": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Lightning Strike}\n20% chance to call lightning on the target;\nimmune to lightning itself",
 				"subtype": "h4Proc",
 				"val": 20,

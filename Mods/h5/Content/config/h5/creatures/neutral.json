@@ -208,7 +208,7 @@
 			},
 			{
 				"bonus": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "enchanted",
 					"addInfo": {
 						"spell": "airShield",
@@ -296,7 +296,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -540,7 +540,7 @@
 			},
 			"h5DeadlyStrike": {
 				"icon": "h5/abilities/deadlyStrike",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5DeadlyStrike",
 				"val": 25,
 				"addInfo": {
@@ -554,7 +554,7 @@
 				"hidden": true
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -1069,7 +1069,7 @@
 				"description": "{Immune to Fire}\nImmune to Fire spells"
 			},
 			"fireShield": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
@@ -1415,7 +1415,7 @@
 			},
 			"h5Poison": {
 				"icon": "h5/abilities/poison",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Poison",
 				"addInfo": {
 					"perCreature": 4,
@@ -1652,7 +1652,7 @@
 			},
 			"h5HexingAttack": {
 				"icon": "h5/abilities/hexingAttack",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spells": [
@@ -1703,13 +1703,13 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
 			},
 			"h5NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5NecroRaise",
 				"hidden": true
 			},
@@ -1924,14 +1924,14 @@
 				"description": "{Immune to Fire}\nImmune to Fire spells"
 			},
 			"fireShield": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "fireShield",
 				"val": 20,
 				"stacking": "fireShield",
 				"description": "{Fire Shield}\nReflects 20% of melee\ndamage to attacker"
 			},
 			"rebirth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "rebirth",
 				"val": 100,
 				"addInfo": {
@@ -2266,7 +2266,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -2483,7 +2483,7 @@
 			"singular": "Wolf",
 			"plural": "Wolves"
 		},
-		"description": "Wolves are level 4 neutral units in Heroes V. They have {Pack Hunter} (when attacking, other Wolf stacks next to the target attack too) and {Howl} (summons the same number of Wolves, once per battle).\n\nWolves are extremely dangerous, bloodthirsty creatures that always fight in packs and use their abilities cleverly. When one Wolf in a pack attacks and the others are nearby, they attack the same target too. And before attacking, they let out a terrible howl that summons nearby companions to join the fight. So when fighting Wolves, remember one thing: more Wolves will be coming.",
+		"description": "Wolves are level 4 neutral units in Heroes V. They have {Pack Hunter} (when attacking, other Wolf stacks next to the target strike it too, and it retaliates as usual) and {Howl} (summons the same number of Wolves, once per battle).\n\nWolves are extremely dangerous, bloodthirsty creatures that always fight in packs and use their abilities cleverly. When one Wolf in a pack attacks and the others are nearby, they attack the same target too. And before attacking, they let out a terrible howl that summons nearby companions to join the fight. So when fighting Wolves, remember one thing: more Wolves will be coming.",
 		"faction": "neutral",
 		"level": 4,
 		"cost": {
@@ -2507,10 +2507,10 @@
 		},
 		"abilities": {
 			"h5PackHunter": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5PackHunter",
 				"icon": "h5/abilities/h5PackHunter",
-				"description": "{Pack Hunter}\nAllied Wolf stacks next\nto the target join in"
+				"description": "{Pack Hunter}\nAllied Wolf stacks next to\nthe target strike it too"
 			},
 			"cast_h5AbHowl": {
 				"type": "SPELLCASTER",

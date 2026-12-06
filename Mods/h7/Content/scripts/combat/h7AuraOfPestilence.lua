@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h7StatusLib")
 local BattleLog = require("battleLog")
 local AttackLib = require("combat/h7AttackLib")

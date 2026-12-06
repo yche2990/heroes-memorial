@@ -1,5 +1,5 @@
 --- Moment of Judgment (H6 Memorial Sanctum, Haven): damage +val% when attacking an enemy with Anathema (H6_MM_STATUS_H6C, stacking h6MmAnathema); the target's Anathema is removed after the attack.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local M = require("lib/h6MmLib")
 local Script = setmetatable({}, {__index = Base})

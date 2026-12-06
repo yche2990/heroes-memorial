@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("heroes-memorial.h7:combat/h7SLLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -20,7 +20,7 @@ local ANIM = "h7/fx/slCelestialArmorTick"
 local SOUND = "h7/spell_celestial_armor_tick.ogg"
 
 function Script:own(unit)
-	return L.ownBonuses(unit, "COMBAT_EVENT_TRIGGER", KEY):filter(function(b)
+	return L.ownBonuses(unit, "BATTLE_EVENT_TRIGGER", KEY):filter(function(b)
 		return string.find(tostring(b:getSubtype() or ""), KEY, 1, true) ~= nil
 	end)
 end
@@ -42,7 +42,7 @@ function Script:setPool(server, battle, unit, left)
 	local b = list:getBonus(1)
 	local turns = b:getTurnsRemain()
 	local d = {
-		type = "COMBAT_EVENT_TRIGGER",
+		type = "BATTLE_EVENT_TRIGGER",
 		subtype = b:getSubtype(),
 		val = left,
 		duration = ENUM.BonusDuration.nTurns,

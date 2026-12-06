@@ -25,7 +25,7 @@
 				"stacking": "h4PotStrength0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -69,7 +69,7 @@
 				"stacking": "h4PotSpeed0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -114,7 +114,7 @@
 				"stacking": "h4PotHealth0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -158,7 +158,7 @@
 				"stacking": "h4PotLuck0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -202,7 +202,7 @@
 				"stacking": "h4PotMirth0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -246,7 +246,7 @@
 				"stacking": "h4PotResistance0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -290,7 +290,7 @@
 				"stacking": "h4PotFireResistance0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -329,7 +329,7 @@
 		},
 		"bonuses": {
 			"eff0": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 30,
 				"hidden": true,
@@ -348,7 +348,7 @@
 				"stacking": "h4PotCold0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -387,7 +387,7 @@
 		},
 		"bonuses": {
 			"eff0": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -400,7 +400,7 @@
 				"stacking": "h4PotQuickness0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -439,7 +439,7 @@
 		},
 		"bonuses": {
 			"eff0": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -478,7 +478,7 @@
 		},
 		"bonuses": {
 			"eff0": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,
@@ -491,7 +491,7 @@
 				"stacking": "h4PotImmortality0"
 			},
 			"fx": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"val": 100,
 				"hidden": true,

@@ -1,7 +1,7 @@
 --- Jinx (H6 Memorial Sanctum, Sanctuary; ability of the pet Shadow Panther cub): at battle start each enemy stack randomly gets one of Chilled, Frozen, Soaked or Dazed
 --- (original H6 statuses, applied as spells, immunity follows each status's own rules). After learning it, all of the hero's stacks carry this hidden script;
 --- the first stack to trigger puts the statuses on all enemies, later ones skip when they see the enemies already marked.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

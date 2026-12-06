@@ -24,7 +24,7 @@ end
 local function dots(u)
 	local total = 0
 	local keys = agonyKeys()
-	local agony = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return keys[b:getSourceID()] == true end)
+	local agony = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return keys[b:getSourceID()] == true end)
 	for i = 1, agony:size() do local b = agony:getBonus(i); total = total + b:getVal() * math.max(1, b:getTurnsRemain() - 1) end
 	local h6 = u:getBonuses({ type = "H6_DOT_H6C" })
 	for i = 1, h6:size() do local b = h6:getBonus(i); total = total + b:getVal() * math.max(1, b:getTurnsRemain() - 1) end

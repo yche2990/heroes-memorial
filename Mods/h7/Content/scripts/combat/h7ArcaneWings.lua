@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h7AttackLib")
 local S = require("combat/h7StatusLib")
 local Script = setmetatable({}, {__index = Base})

@@ -1,0 +1,25 @@
+{
+	// Mobile shooter: the two actions (bonus H7_MOBILE_SHOOTER_H7C; Centaur Marauder, Medusa Sorceress, and the Heroes VI Marauder Centaur and Mother Breeder)
+	"h7ShootThenMove": {
+		"script": "h7ShootThenMoveAction",
+		"trigger": { "type": "H7_MOBILE_SHOOTER_H7C" },
+		"priority": 3,
+		"turnStatus": "keep",
+		"button": {
+			"order": 40,
+			"icon": "h7/abilities/btnShootThenMove",
+			"tooltip": "Shoot then Move: shoot an enemy, then move once more this turn"
+		}
+	},
+	"h7MoveThenShoot": {
+		"script": "h7MoveThenShootAction",
+		"trigger": { "type": "H7_MOBILE_SHOOTER_H7C" },
+		"priority": 3,
+		"turnStatus": "keep",
+		"button": {
+			"order": 41,
+			"icon": "h7/abilities/btnMoveThenShoot",
+			"tooltip": "Move then Shoot: move to a hex with no adjacent enemy, then shoot once this turn"
+		}
+	}
+}

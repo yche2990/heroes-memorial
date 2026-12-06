@@ -5,7 +5,7 @@
 --- "Already restored" convention (review A5 2026-11-08, see the healedValue section of combat/h6Lib): only restores the part other scripts (shields, Sacrifice, Ignore Pain...) have not restored yet,
 --- then records the amount in a MEMORIAL_MARK on the target (stacking "h6Healed|<attacker id>"); onBeforeAttacked clears these marks.
 --- It still "falls" when other scripts have already restored everything (falling depends on being hit, not on how much was restored). Several restoring effects together restore at most one share of the same hit.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -41,7 +41,7 @@ function Script:onAfterAttacked(server, battle, unit, other, payload)
 	L.removeByStacking(server, battle, unit, "H6_MM_FEIGN_H6C", "h6MmFeign")
 	L.log(server, battle, "H6_MM_STATUS_H6C", 3, { L.name(unit) }, {})
 	if not unit:isAlive() or others(battle, unit) == 0 then
-		L.removeByStacking(server, battle, unit, "COMBAT_EVENT_TRIGGER", "h6MmFeign")
+		L.removeByStacking(server, battle, unit, "BATTLE_EVENT_TRIGGER", "h6MmFeign")
 		return
 	end
 	L.setMark(server, battle, unit, "h6MmFeignDown", L.hexIndex(unit:getPosition()) + 1)
@@ -55,15 +55,15 @@ function Script:onActionFinished(server, battle, unit, other, payload)
 	if idx == nil or unit:isGhost() or not unit:isAlive() then return end
 	if others(battle, unit) == 0 then
 		L.clearMark(server, battle, unit, "h6MmFeignDown")
-		L.removeByStacking(server, battle, unit, "COMBAT_EVENT_TRIGGER", "h6MmFeign")
+		L.removeByStacking(server, battle, unit, "BATTLE_EVENT_TRIGGER", "h6MmFeign")
 		return
 	end
 	if server:describeChanges() then
-		server:addBattleBonus(battle, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmFeignEnd", val = 0, duration = "ONE_BATTLE",
+		server:addBattleBonus(battle, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmFeignEnd", val = 0, duration = "ONE_BATTLE",
 			sourceType = "OTHER", hidden = true, stacking = "h6MmFeignEnd" })
 	end
 	L.setMark(server, battle, unit, "h6MmFeignSpeed", self.val or 4)
-	L.removeByStacking(server, battle, unit, "COMBAT_EVENT_TRIGGER", "h6MmFeign")
+	L.removeByStacking(server, battle, unit, "BATTLE_EVENT_TRIGGER", "h6MmFeign")
 	local state = unit:copy()
 	state:setGhost(true)
 	state:setHadMorale(true)

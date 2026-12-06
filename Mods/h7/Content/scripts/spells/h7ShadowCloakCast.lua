@@ -32,7 +32,7 @@ function Script:apply(mechanics, server, target)
 			local marks = unit:getBonuses({ type = self.mark })
 			if marks:size() > 0 then server:removeUnitBonuses(battle, unit, marks) end
 			local d = {
-				type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7ShadowCloakSpell", val = n,
+				type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7ShadowCloakSpell", val = n,
 				duration = ENUM.BonusDuration.nTurns, turns = turns,
 				sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = mechanics:getEffectLevel(), sourceID = key, stacking = key,
 				addInfo = { mark = self.mark, flag = self.flag }

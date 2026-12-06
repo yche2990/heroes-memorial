@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local BattleLog = require("battleLog")
 local L = require("combat/h5B3Lib")
 local Proxy = require("lib/kadAiProxy")   -- Round 375: bonuses removed precisely

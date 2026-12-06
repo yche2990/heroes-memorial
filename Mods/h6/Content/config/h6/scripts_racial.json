@@ -43,7 +43,7 @@
 		"stringRegistrations": [ "hoverText" ]
 	},
 	"h6RcGateCharge": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6RcGateCharge",
 		"patches": [],
 		"priority": 0,
@@ -54,7 +54,7 @@
 		}
 	},
 	"h6RcRageCharge": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6RcRageCharge",
 		"patches": [],
 		"priority": 0,
@@ -75,7 +75,7 @@
 		}
 	},
 	"h6RcGateOpen": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6RcGateOpen",
 		"patches": [],
 		"priority": 0,
@@ -105,7 +105,7 @@
 		}
 	},
 	"h6RcGatedLink": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6RcGatedLink",
 		"patches": [],
 		"priority": 0,

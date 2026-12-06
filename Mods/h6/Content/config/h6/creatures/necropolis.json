@@ -33,7 +33,7 @@
 		"shots": 24,
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -289,7 +289,7 @@
 		"shots": 24,
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -320,7 +320,7 @@
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
 			},
 			"webbingSpears": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6AttackStatus",
 				"val": 2,
 				"icon": "h6/abilities/ab_Webbing_Spears",
@@ -562,7 +562,7 @@
 		],
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -791,7 +791,7 @@
 		},
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -819,7 +819,7 @@
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
 			},
 			"rage": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Rage",
 				"val": 30,
 				"icon": "h6/abilities/ab_Rage_Against_the_Living",
@@ -1034,7 +1034,7 @@
 		],
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -1054,7 +1054,7 @@
 				"description": "{Incorporeal}\nAttack dmg taken -25%\nPasses units/obstacles"
 			},
 			"deathSeal": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6DeathSeal",
 				"val": 50,
 				"stacking": "h6DeathSealCarrier",
@@ -1069,7 +1069,7 @@
 				}
 			},
 			"deathSealZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6DeathSeal",
 				"val": 0,
 				"hidden": true,
@@ -1081,7 +1081,7 @@
 				}
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1300,7 +1300,7 @@
 		},
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -1320,7 +1320,7 @@
 				"description": "{Intangible}\nAttack dmg taken -35%\nPasses units/obstacles"
 			},
 			"deathSeal": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6DeathSeal",
 				"val": 50,
 				"stacking": "h6DeathSealCarrier",
@@ -1335,7 +1335,7 @@
 				}
 			},
 			"deathSealZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6DeathSeal",
 				"val": 0,
 				"hidden": true,
@@ -1347,7 +1347,7 @@
 				}
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
@@ -1603,7 +1603,7 @@
 		"shots": 24,
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -1614,7 +1614,7 @@
 				"type": "SHOOTER"
 			},
 			"darkEmbrace": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6AttackStatus",
 				"val": 15,
 				"icon": "h6/abilities/ab_Dark_Embrace",
@@ -1863,7 +1863,7 @@
 		"shots": 24,
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -1874,7 +1874,7 @@
 				"type": "SHOOTER"
 			},
 			"darkEmbrace": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6AttackStatus",
 				"val": 15,
 				"icon": "h6/abilities/ab_Dark_Embrace",
@@ -1900,7 +1900,7 @@
 				"description": "{Light Weakness}\nLight Magic damage taken +20%"
 			},
 			"lifeDrain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6LifeDrain",
 				"val": 50,
 				"hidden": true,
@@ -1939,7 +1939,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbLifeDrain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2193,7 +2193,7 @@
 		],
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -2204,7 +2204,7 @@
 				"type": "FLYING"
 			},
 			"aura": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Putrescence",
 				"val": 5,
 				"icon": "h6/abilities/ab_Aura_of_Putrescence",
@@ -2433,7 +2433,7 @@
 		},
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -2444,7 +2444,7 @@
 				"type": "FLYING"
 			},
 			"aura": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Putrescence",
 				"val": 5,
 				"icon": "h6/abilities/ab_Aura_of_Putrescence",
@@ -2461,7 +2461,7 @@
 				}
 			},
 			"contagion": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Putrescence",
 				"val": 0,
 				"propagator": "BATTLE_WIDE",
@@ -2484,7 +2484,7 @@
 				"description": "{Contagion}\nRot spreads 1 stack/round to living allies"
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -2536,7 +2536,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbBreathOfVermin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -2750,7 +2750,7 @@
 		],
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -2762,7 +2762,7 @@
 				"subtype": "movementTeleporting"
 			},
 			"drain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 20,
 				"stacking": "h6NecroVampireExpLifeDrain",
@@ -2918,7 +2918,7 @@
 			},
 			{
 				"bonus": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "lifeDrain",
 					"stacking": "h6NecroVampireExpLifeDrain"
 				},
@@ -2983,7 +2983,7 @@
 		},
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -2995,7 +2995,7 @@
 				"subtype": "movementTeleporting"
 			},
 			"drain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 25,
 				"stacking": "h6NecroVampireLordExpLifeDrain",
@@ -3042,7 +3042,7 @@
 				"hidden": true
 			},
 			"cooldown_h6AbOutOfTime": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Cooldown",
 				"val": 0,
 				"hidden": true,
@@ -3189,7 +3189,7 @@
 			},
 			{
 				"bonus": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "lifeDrain",
 					"stacking": "h6NecroVampireLordExpLifeDrain"
 				},
@@ -3258,7 +3258,7 @@
 		],
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -3293,7 +3293,7 @@
 				"hidden": true
 			},
 			"balefulGaze": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Gaze",
 				"val": 20,
 				"icon": "h6/abilities/ab_Baleful_Gaze",
@@ -3305,14 +3305,14 @@
 				}
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"description": "{Spirit Form}\n-50% damage taken until it first acts"
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -3349,7 +3349,7 @@
 				"hidden": true
 			},
 			"formLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6FormLink",
 				"val": 0,
 				"hidden": true,
@@ -3555,7 +3555,7 @@
 		},
 		"abilities": {
 			"h6NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6NecroRaise",
 				"hidden": true
 			},
@@ -3590,7 +3590,7 @@
 				"hidden": true
 			},
 			"balefulGaze": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Gaze",
 				"val": 25,
 				"icon": "h6/abilities/ab_Baleful_Gaze",
@@ -3602,14 +3602,14 @@
 				}
 			},
 			"spiritForm": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6SpiritForm",
 				"val": 50,
 				"icon": "h6/abilities/ab_Spirit_Form",
 				"description": "{Spirit Form}\n-50% damage taken until it first acts"
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -3653,7 +3653,7 @@
 				"hidden": true
 			},
 			"formLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6FormLink",
 				"val": 0,
 				"hidden": true,
@@ -3890,7 +3890,7 @@
 				"hidden": true
 			},
 			"venomousTouch": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Venom",
 				"val": 10,
 				"icon": "h6/abilities/ab_Venomous_Touch",
@@ -3902,7 +3902,7 @@
 				}
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -3939,7 +3939,7 @@
 				"hidden": true
 			},
 			"formLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6FormLink",
 				"val": 0,
 				"hidden": true,
@@ -4197,7 +4197,7 @@
 				"hidden": true
 			},
 			"venomousTouch": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Venom",
 				"val": 12,
 				"icon": "h6/abilities/ab_Venomous_Touch",
@@ -4209,7 +4209,7 @@
 				}
 			},
 			"dotZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6Dot",
 				"val": 0,
 				"hidden": true,
@@ -4253,7 +4253,7 @@
 				"hidden": true
 			},
 			"formLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h6FormLink",
 				"val": 0,
 				"hidden": true,

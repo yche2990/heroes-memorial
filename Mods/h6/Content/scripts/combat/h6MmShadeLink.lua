@@ -1,5 +1,5 @@
 --- Entangling Shade (H6 Memorial Sanctum, Dungeon): when the original stack is wiped out, its illusion (val = illusion stack id) disappears and the illusion's aura is removed too.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

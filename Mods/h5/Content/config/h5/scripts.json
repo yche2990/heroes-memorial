@@ -1,6 +1,6 @@
 {
 	"h5PlagueTick": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5PlagueTick",
 		"patches": [],
 		"priority": 0,
@@ -12,7 +12,7 @@
 		"description": "{Decay}\nTakes ${val} Earth damage after each action."
 	},
 	"h5ShieldTick": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ShieldTick",
 		"patches": [],
 		"priority": 0,
@@ -28,7 +28,7 @@
 		"description": "{Celestial Shield}\nAttack damage taken is reduced by ${reduce}%, absorbing up to ${val} damage in total."
 	},
 	"h5Frags": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Frags",
 		"patches": [],
 		"priority": 0,
@@ -40,7 +40,7 @@
 		"description": ""
 	},
 	"h5ProcSpell": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ProcSpell",
 		"patches": [],
 		"priority": 0,
@@ -80,7 +80,7 @@
 		"description": ""
 	},
 	"h5ProcEffect": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ProcEffect",
 		"patches": [],
 		"priority": 0,
@@ -119,7 +119,7 @@
 		"description": ""
 	},
 	"h5PiercingArrow": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5PiercingArrow",
 		"patches": [],
 		"priority": 0,
@@ -138,7 +138,7 @@
 		"description": "{Piercing Arrow}\nShots ignore ${ignore}% of the target's Defense and may knock the target back one hex."
 	},
 	"h5Poison": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Poison",
 		"patches": [],
 		"priority": 0,
@@ -157,7 +157,7 @@
 		"description": "{Poisonous Attack}\nAttacks poison the enemy: for the next ${turns} rounds it takes “${perCreature} x this stack's count” damage each round."
 	},
 	"h5PoisonTick": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5PoisonTick",
 		"patches": [],
 		"priority": 0,
@@ -169,7 +169,7 @@
 		"description": "{Poison}\nTakes ${val} damage at the start of each round."
 	},
 	"h5Regeneration": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Regeneration",
 		"patches": [],
 		"priority": 0,
@@ -188,7 +188,7 @@
 		"description": "{Vitality Regeneration}\nRestores ${min}-${max} Hit Points at the start of each round."
 	},
 	"h5Enraged": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Enraged",
 		"patches": [],
 		"priority": 0,
@@ -200,7 +200,7 @@
 		"description": "{Enrage}\nEach time a friendly stack is wiped out, Attack rises by “the fallen creature's Attack x that stack's share of army strength” (rounded, at least +1), cumulative per stack."
 	},
 	"h5BattleRage": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5BattleRage",
 		"patches": [],
 		"priority": 0,
@@ -222,7 +222,7 @@
 		"description": "{Battle Rage}\nAfter taking damage: +${attack} Attack and +${initiative} Initiative for ${turns} rounds."
 	},
 	"h5BattleFrenzy": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5BattleFrenzy",
 		"patches": [],
 		"priority": 0,
@@ -234,7 +234,7 @@
 		"description": "{Battle Frenzy}\nEach retaliation deals ${val}% of the previous retaliation's damage."
 	},
 	"h5FierceRetaliation": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5FierceRetaliation",
 		"patches": [],
 		"priority": 0,
@@ -246,7 +246,7 @@
 		"description": "{Fierce Retaliation}\nRetaliation deals ${val}% of normal damage."
 	},
 	"h5FastAttack": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5FastAttack",
 		"patches": [],
 		"priority": 0,
@@ -258,7 +258,7 @@
 		"description": "{Swift Attack}\nWhen attacking a slowed target, the target cannot retaliate."
 	},
 	"h5AntiGiant": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5AntiGiant",
 		"patches": [],
 		"priority": 0,
@@ -277,7 +277,7 @@
 		"description": "{Giant Slayer}\n+${attack} Attack and +${defence} Defense when fighting large creatures."
 	},
 	"h5AxeOfSlaughter": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5AxeOfSlaughter",
 		"patches": [],
 		"priority": 0,
@@ -289,7 +289,7 @@
 		"description": "{Blade of Slaughter}\nAttacks and retaliations deal an extra “target count x ${val}” damage to the target."
 	},
 	"h5VorpalSword": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5VorpalSword",
 		"patches": [],
 		"priority": 0,
@@ -301,7 +301,7 @@
 		"description": "{Soul Stealer}\nEach attack or retaliation kills at least ${val} enemy units."
 	},
 	"h5DeadlyStrike": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5DeadlyStrike",
 		"patches": [],
 		"priority": 0,
@@ -317,7 +317,7 @@
 		"description": "{Deadly Strike}\nAttacks and retaliations have a ${val}% chance to strike off ${share}% of the enemy stack's total Hit Points."
 	},
 	"h5WeakeningStrike": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5WeakeningStrike",
 		"patches": [],
 		"priority": 0,
@@ -329,7 +329,7 @@
 		"description": "{Weakening Strike}\nEach hit lowers the enemy's Attack and Defense by ${val} each (cumulative for the battle, not below 0)."
 	},
 	"h5TakeRoots": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5TakeRoots",
 		"patches": [],
 		"priority": 0,
@@ -341,7 +341,7 @@
 		"description": "{Take Roots}\n+${val}% Defense when waiting or defending, and unlimited retaliations until the end of its next action."
 	},
 	"h5PreparedPosition": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5PreparedPosition",
 		"patches": [],
 		"priority": 0,
@@ -353,7 +353,7 @@
 		"description": "{Prepared Position}\n+${val} Defense while standing on its deployment position; lost permanently once it moves away."
 	},
 	"h5Agility": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Agility",
 		"patches": [],
 		"priority": 0,
@@ -365,7 +365,7 @@
 		"description": "{Agility}\n+${val} Defense per hex moved, until the end of its next action."
 	},
 	"h47Incorporeal": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h47Incorporeal",
 		"patches": [],
 		"priority": 0,
@@ -386,7 +386,7 @@
 		}
 	},
 	"h5ForgetRetaliation": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ForgetRetaliation",
 		"patches": [],
 		"priority": 0,
@@ -398,7 +398,7 @@
 		"description": ""
 	},
 	"h5AcidBlood": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5AcidBlood",
 		"patches": [],
 		"priority": 0,
@@ -410,7 +410,7 @@
 		"description": "{Acid Blood}\nWhen attacked in melee, sprays acid toward the attacker's side; enemies within 4 hexes in a line take ${val}% of this stack's normal damage"
 	},
 	"h5ChainShot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ChainShot",
 		"patches": [],
 		"priority": 0,
@@ -429,7 +429,7 @@
 		"description": "{Chain Shot}\nAfter a shot, the arrow jumps in turn to the ${targets} nearest enemy stacks, halving damage with each jump; Demons are unaffected"
 	},
 	"h5ChampionCharge": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ChampionCharge",
 		"patches": [],
 		"priority": 0,
@@ -445,7 +445,7 @@
 		"description": "{Champion Charge}\nAfter charging at least ${minDistance} hexes, a melee attack deals ${val}% damage to the enemy behind the target"
 	},
 	"h5Cowardice": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Cowardice",
 		"patches": [],
 		"priority": 0,
@@ -457,7 +457,7 @@
 		"description": "{Cowardice}\nDoes not retaliate after being attacked in melee and flees to a random empty hex within movement range"
 	},
 	"h5DeathCloud": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5DeathCloud",
 		"patches": [],
 		"priority": 0,
@@ -469,7 +469,7 @@
 		"description": "{Death Cloud}\nWhen shooting, non-undead stacks around the target (friend or foe) take ${val}% damage"
 	},
 	"h5MagicAttack": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5MagicAttack",
 		"patches": [],
 		"priority": 0,
@@ -481,7 +481,7 @@
 		"description": "{Magic Strike}\nEvery stack along the line of fire (including friendly ones) takes the same damage"
 	},
 	"h5LightningBreath": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5LightningBreath",
 		"patches": [],
 		"priority": 0,
@@ -493,7 +493,7 @@
 		"description": "{Lightning Breath}\nWhen attacking, the target and enemies adjacent to it share the damage; no effect on retaliation"
 	},
 	"h5LiquidFlame": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5LiquidFlame",
 		"patches": [],
 		"priority": 0,
@@ -509,7 +509,7 @@
 		"description": "{Liquid Flame}\nAfter attacking, leaves fire on the target's hex for ${turns} rounds; stacks entering the fire take ${val} Fire damage per Lava Dragon"
 	},
 	"h5LizardBite": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5LizardBite",
 		"patches": [],
 		"priority": 0,
@@ -521,7 +521,7 @@
 		"description": "{Lizard Bite}\nWhen an ally attacks an enemy adjacent to this stack, this stack bites too, dealing ${val}% of normal damage"
 	},
 	"h5PackHunter": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5PackHunter",
 		"patches": [],
 		"priority": 0,
@@ -530,10 +530,10 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Pack Hunter}\nWhen attacking, other Wolf packs adjacent to the target join the attack"
+		"description": "{Pack Hunter}\nWhen attacking, other Wolf packs adjacent to the target strike it too; it retaliates as usual"
 	},
 	"h5RainbowBreath": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5RainbowBreath",
 		"patches": [],
 		"priority": 0,
@@ -549,7 +549,7 @@
 		"description": "{Rainbow Breath}\nEnemies in random hexes 1-${maxRadius} behind the target in the attack direction each take normal damage once"
 	},
 	"h5RideByAttack": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5RideByAttack",
 		"patches": [],
 		"priority": 0,
@@ -561,7 +561,7 @@
 		"description": "{Ride-By Attack}\nWhen charging, enemies adjacent to both sides of the path take ${val}% damage"
 	},
 	"h5RiderCharge": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5RiderCharge",
 		"patches": [],
 		"priority": 0,
@@ -573,7 +573,7 @@
 		"description": "{Rider Charge}\nFor each hex charged, ${val}% of the target's Defense is ignored (max 100%)"
 	},
 	"h5ShieldWall": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ShieldWall",
 		"patches": [],
 		"priority": 0,
@@ -589,7 +589,7 @@
 		"description": "{Shield Wall}\nFor each hex an enemy moves before a melee attack, damage to this stack is reduced by ${val}% (max ${max}%); no effect against flyers"
 	},
 	"h5Stormstrike": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Stormstrike",
 		"patches": [],
 		"priority": 0,
@@ -601,7 +601,7 @@
 		"description": "{Stormstrike}\nAfter a melee hit, lightning chains between adjacent enemies, each taking the same damage as the hit"
 	},
 	"h5Flamewave": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Flamewave",
 		"patches": [],
 		"priority": 0,
@@ -620,7 +620,7 @@
 		"description": "{Flamewave}\nAttacks may unleash a fan-shaped wave of fire; within ${length} rows behind the target, row N takes 1/N of base damage"
 	},
 	"h5FrightAura": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5FrightAura",
 		"patches": [],
 		"priority": 100,
@@ -639,7 +639,7 @@
 		"description": "{Aura of Fear}\nEnemies within ${range} hexes have -${morale} Morale"
 	},
 	"h5SearingAura": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5SearingAura",
 		"patches": [],
 		"priority": 0,
@@ -651,7 +651,7 @@
 		"description": "{Searing Aura}\nAdjacent enemies take ${val} Fire damage per creature in this stack before each of their actions"
 	},
 	"h5WarDance": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5WarDance",
 		"patches": [],
 		"priority": 0,
@@ -663,7 +663,7 @@
 		"description": "{War Dance Combo}\nAttacks all surrounding enemies; the main target takes normal damage, others take ${val}% damage"
 	},
 	"h5AreaZone": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5AreaZone",
 		"patches": [],
 		"priority": 0,
@@ -675,7 +675,7 @@
 		"description": ""
 	},
 	"h5DemonRage": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5DemonRage",
 		"patches": [],
 		"priority": 5,
@@ -687,7 +687,7 @@
 		"description": ""
 	},
 	"h5BearRoar": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5BearRoar",
 		"patches": [],
 		"priority": 0,
@@ -715,7 +715,7 @@
 		"description": "{Bear Roar}\nAttacks may scare the target and enemies around it (delaying their action), with double chance against small creatures; also gives itself +${morale} Morale and +${health}% Hit Points for ${turns} rounds."
 	},
 	"h5MagicMagnetism": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5MagicMagnetism",
 		"patches": [],
 		"priority": 10,
@@ -727,7 +727,7 @@
 		"description": "{Magic Magnetism}\nWhen caught in an area damage spell, allies in the same area take less damage (5% less per week's growth of Magnetic Golems, between 50% and 100%); half of the prevented damage heals this stack. No effect against Armageddon."
 	},
 	"h5EnchantedObsidian": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5EnchantedObsidian",
 		"patches": [],
 		"priority": 0,
@@ -739,7 +739,7 @@
 		"description": "{Enchanted Obsidian}\nUnaffected by all spells except damage spells; damage spells deal no damage and instead restore ${val}% of the damage as Hit Points, and can revive. Fist of Wrath and Call Lightning deal damage as normal."
 	},
 	"h5BondOfLight": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5BondOfLight",
 		"patches": [],
 		"priority": 0,
@@ -755,7 +755,7 @@
 		"description": ""
 	},
 	"h5Taunt": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Taunt",
 		"patches": [],
 		"priority": 0,
@@ -771,7 +771,7 @@
 		"description": ""
 	},
 	"h5Maneuver": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Maneuver",
 		"patches": [],
 		"priority": 0,
@@ -783,7 +783,7 @@
 		"description": "{Maneuver}\nAfter being attacked in melee, retreats to an empty hex within movement range and retaliates with a shot for ${val}% of normal damage; if it cannot retreat, it retaliates in melee as usual."
 	},
 	"h5Treachery": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5Treachery",
 		"patches": [],
 		"priority": 100,
@@ -795,7 +795,7 @@
 		"description": "{Treachery}\nDefects to the enemy when its count falls below ${val}% of the starting count (once per battle, until the battle ends)."
 	},
 	"h5ManaBurn": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ManaBurn",
 		"patches": [],
 		"priority": 0,
@@ -818,7 +818,7 @@
 		"description": ""
 	},
 	"h5ManaDrain": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ManaDrain",
 		"patches": [],
 		"priority": 0,
@@ -1342,7 +1342,7 @@
 		}
 	},
 	"h47DiveLand": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h47DiveLand",
 		"patches": [],
 		"priority": 0,
@@ -1364,7 +1364,7 @@
 		"description": ""
 	},
 	"h5AbPackDiveLand": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5AbPackDiveLand",
 		"patches": [],
 		"priority": 0,
@@ -1383,7 +1383,7 @@
 		"description": ""
 	},
 	"h5AbStormTick": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5AbStormTick",
 		"patches": [],
 		"priority": 0,
@@ -1414,7 +1414,7 @@
 		"description": ""
 	},
 	"h5AbReveal": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5AbReveal",
 		"patches": [],
 		"priority": 0,
@@ -1433,7 +1433,7 @@
 		"description": ""
 	},
 	"h5NecroRaise": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5NecroRaise",
 		"patches": [],
 		"priority": 0,
@@ -1450,7 +1450,7 @@
 		}
 	},
 	"h5UnstoppableCharge": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5UnstoppableCharge",
 		"patches": [],
 		"priority": 0,
@@ -1462,7 +1462,7 @@
 		"description": "{Unstoppable Charge}\nRetaliation deals ${val}% of normal damage."
 	},
 	"h5UrgashCall": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5UrgashCall",
 		"patches": [],
 		"priority": 0,
@@ -1474,7 +1474,7 @@
 		"description": "{Urgash's Call}\nAt battle start, summons reinforcements of the same creature equal to ${val}% of this stack."
 	},
 	"h5AllyAura": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5AllyAura",
 		"patches": [],
 		"priority": 0,
@@ -1502,7 +1502,7 @@
 		}
 	},
 	"h5ManaPool": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5ManaPool",
 		"patches": [],
 		"priority": 0,
@@ -1535,5 +1535,10 @@
 			"additionalProperties": false
 		},
 		"description": "Clone from Phantom Forces (H5): uses the engine's core:clone, marks its source as the original Clone spell, and lasts for the effect's duration"
+	},
+	"core:meleeAttackAction": {
+		"patches": {
+			"append": "battleAction/h5PackHunterStrike"
+		}
 	}
 }

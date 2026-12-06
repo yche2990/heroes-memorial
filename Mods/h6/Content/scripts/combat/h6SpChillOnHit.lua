@@ -1,5 +1,5 @@
 --- Frost Armor (H6): after a stack with this effect is attacked in melee (counterattacks excluded), the attacker is Chilled (heroes-memorial:h6Chilled, original H6 status).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

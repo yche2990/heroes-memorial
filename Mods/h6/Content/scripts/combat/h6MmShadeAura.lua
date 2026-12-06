@@ -1,7 +1,7 @@
 --- Entangling Shade (H6 Memorial Sanctum, Dungeon) illusion aura (battle-level hidden script, added once by spells/h6MmShade): enemies adjacent to the illusion deal -N% damage
 --- (N = value of the "Entangling Shade" status on the illusion). Recalculated by current positions at battle start, at the start of each round, and after every move and action; removed when no longer adjacent or the illusion is gone.
 --- Stacking group h6MmShadeAura<illusion id>; several illusions count separately.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

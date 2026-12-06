@@ -1,7 +1,7 @@
 --- H6 Dynasty Weapons: bonuses attached to stacks at battle start (Prepare to Board, Grounded, Dual Discipline...).
---- The weapon gives the hero this COMBAT_EVENT_TRIGGER: attached directly for own stacks, with BATTLE_WIDE + OPPOSITE_SIDE for enemy ones.
+--- The weapon gives the hero this BATTLE_EVENT_TRIGGER: attached directly for own stacks, with BATTLE_WIDE + OPPOSITE_SIDE for enemy ones.
 --- Parameters: bonuses { name = bonus } (json form, turns = duration), flyers / walkers (only flying / non-flying stacks), anim
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

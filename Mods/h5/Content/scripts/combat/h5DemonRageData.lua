@@ -18,13 +18,13 @@ M.CREATURES = {
 	} },
 	["h5OrcsGoblin2"] = { idx = 2, enraged = false, levels = {
 		{ { ["type"] = "STACK_HEALTH", ["val"] = 2 } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcSpell", ["addInfo"] = { ["spell"] = "h5AbWound", ["pf"] = 0.7, ["mastery"] = 0, ["melee"] = true, ["ranged"] = true } }, { ["type"] = "PRIMARY_SKILL", ["subtype"] = "primarySkill.attack", ["val"] = 6 } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcSpell", ["addInfo"] = { ["spell"] = "h5AbWound", ["pf"] = 0.7, ["mastery"] = 0, ["melee"] = true, ["ranged"] = true } }, { ["type"] = "PRIMARY_SKILL", ["subtype"] = "primarySkill.attack", ["val"] = 6 } },
 		{ { ["type"] = "BLOCKS_RETALIATION" } },
 	} },
 	["h5Orcs3rdGoblinDefiler"] = { idx = 3, enraged = false, levels = {
 		{ { ["type"] = "STACK_HEALTH", ["val"] = 2 } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcSpell", ["addInfo"] = { ["spell"] = "h5AbPurge", ["pf"] = 2.0, ["mastery"] = 3, ["melee"] = true, ["ranged"] = true } }, { ["type"] = "SPELL_AFTER_ATTACK", ["subtype"] = "spell.h5AbCurse", ["val"] = 100, ["addInfo"] = { 1, 2 } } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcSpell", ["addInfo"] = { ["spells"] = { "h5AbCurse", "h5AbSlow", "h5AbWeakness", "h5AbDisruptingRay" }, ["chance"] = 100, ["mastery"] = 3, ["melee"] = true, ["ranged"] = true } }, { ["type"] = "BLOCKS_RETALIATION" } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcSpell", ["addInfo"] = { ["spell"] = "h5AbPurge", ["pf"] = 2.0, ["mastery"] = 3, ["melee"] = true, ["ranged"] = true } }, { ["type"] = "SPELL_AFTER_ATTACK", ["subtype"] = "spell.h5AbCurse", ["val"] = 100, ["addInfo"] = { 1, 2 } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcSpell", ["addInfo"] = { ["spells"] = { "h5AbCurse", "h5AbSlow", "h5AbWeakness", "h5AbDisruptingRay" }, ["chance"] = 100, ["mastery"] = 3, ["melee"] = true, ["ranged"] = true } }, { ["type"] = "BLOCKS_RETALIATION" } },
 	} },
 	["h5OrcsCentaur1"] = { idx = 4, enraged = false, levels = {
 		{ { ["type"] = "PRIMARY_SKILL", ["subtype"] = "primarySkill.attack", ["val"] = 11 } },
@@ -44,12 +44,12 @@ M.CREATURES = {
 	["h5OrcsOrc1"] = { idx = 7, enraged = true, levels = {
 		{ { ["type"] = "STACKS_SPEED", ["val"] = 1 }, { ["type"] = "STACK_HEALTH", ["val"] = 5 } },
 		{ { ["type"] = "CREATURE_DAMAGE", ["subtype"] = "creatureDamageBoth", ["val"] = 3 } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "bash", ["pf"] = 1.5, ["melee"] = true, ["ranged"] = false } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "bash", ["pf"] = 1.5, ["melee"] = true, ["ranged"] = false } } },
 	} },
 	["h5OrcsOrc2"] = { idx = 8, enraged = true, levels = {
 		{ { ["type"] = "STACKS_SPEED", ["val"] = 2 }, { ["type"] = "STACK_HEALTH", ["val"] = 5 } },
 		{ { ["type"] = "CREATURE_DAMAGE", ["subtype"] = "creatureDamageBoth", ["val"] = 3 } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "bash", ["pf"] = 1.5, ["melee"] = true, ["ranged"] = false } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "bash", ["pf"] = 1.5, ["melee"] = true, ["ranged"] = false } } },
 	} },
 	["h5Orcs3rdOrcWarmonger"] = { idx = 9, enraged = true, levels = {
 		{ { ["type"] = "STACK_HEALTH", ["val"] = 9 } },
@@ -88,18 +88,18 @@ M.CREATURES = {
 	} },
 	["h5OrcsCyclop1"] = { idx = 16, enraged = false, levels = {
 		{ { ["type"] = "CREATURE_DAMAGE", ["subtype"] = "creatureDamageBoth", ["val"] = 4 } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5FrightAura", ["addInfo"] = { ["range"] = 3, ["morale"] = 3 } } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "fear", ["pf"] = 0.8, ["melee"] = true, ["ranged"] = true } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5FrightAura", ["addInfo"] = { ["range"] = 3, ["morale"] = 3 } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "fear", ["pf"] = 0.8, ["melee"] = true, ["ranged"] = true } } },
 	} },
 	["h5OrcsCyclop2"] = { idx = 17, enraged = false, levels = {
 		{ { ["type"] = "CREATURE_DAMAGE", ["subtype"] = "creatureDamageBoth", ["val"] = 4 } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5FrightAura", ["addInfo"] = { ["range"] = 3, ["morale"] = 3 } } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "fear", ["pf"] = 0.8, ["melee"] = true, ["ranged"] = true } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5FrightAura", ["addInfo"] = { ["range"] = 3, ["morale"] = 3 } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "fear", ["pf"] = 0.8, ["melee"] = true, ["ranged"] = true } } },
 	} },
 	["h5Orcs3rdCyclopBloodeyed"] = { idx = 18, enraged = false, levels = {
 		{ { ["type"] = "CREATURE_DAMAGE", ["subtype"] = "creatureDamageBoth", ["val"] = 4 } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5FrightAura", ["addInfo"] = { ["range"] = 3, ["morale"] = 3 } } },
-		{ { ["type"] = "COMBAT_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "fear", ["pf"] = 0.8, ["melee"] = true, ["ranged"] = true } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5FrightAura", ["addInfo"] = { ["range"] = 3, ["morale"] = 3 } } },
+		{ { ["type"] = "BATTLE_EVENT_TRIGGER", ["subtype"] = "heroes-memorial.h5:h5ProcEffect", ["addInfo"] = { ["effect"] = "fear", ["pf"] = 0.8, ["melee"] = true, ["ranged"] = true } } },
 	} },
 }
 

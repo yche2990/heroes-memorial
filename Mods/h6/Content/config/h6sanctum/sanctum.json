@@ -156,7 +156,7 @@
 								"stacking": "h6MemorialSanctum_h6MmHourOfJudgement"
 							},
 							{
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.h6:h6MmDmgTrack",
 								"val": 0,
 								"propagator": "BATTLE_WIDE",

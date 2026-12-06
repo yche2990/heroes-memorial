@@ -27,7 +27,7 @@ function Script:apply(mechanics, server, target)
 	local key = mechanics:getSpell():getJsonKey()
 	local side = mechanics:getCasterSide()
 	for _, u in ipairs(battle:getUnitsIf(function(x) return x:getSide() == side and x:isAlive() and not x:isTurret() end)) do
-		server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpManaLeechProbe", val = amount,
+		server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpManaLeechProbe", val = amount,
 			duration = "N_TURNS", turns = 2, sourceType = "SPELL_EFFECT", sourceID = key, sourceSecondaryID = mechanics:getEffectLevel(),
 			hidden = true, addInfo = { spell = key, amount = amount, level = mechanics:getEffectLevel() } }, false) -- level: review A1, the bonus handed over by the probe must also carry the casting level
 	end

@@ -255,7 +255,7 @@
 		},
 		"abilities": {
 			"giantSlayer": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Giant Slayer}\n+20 Attack against level 7+ creatures",
 				"subtype": "h4Proc",
 				"addInfo": {
@@ -267,6 +267,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 10,
@@ -778,7 +782,7 @@
 				"val": 3
 			},
 			"massCaster": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"hidden": true,
 				"addInfo": {
@@ -1068,7 +1072,7 @@
 				"val": 3
 			},
 			"massCaster": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"hidden": true,
 				"addInfo": {
@@ -1544,7 +1548,7 @@
 				"type": "DRAGON_NATURE"
 			},
 			"negateFirstStrike": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"addInfo": {
 					"mode": "negateFirstStrike"
@@ -1764,6 +1768,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 16,

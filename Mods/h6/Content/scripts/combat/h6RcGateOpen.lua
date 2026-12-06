@@ -1,6 +1,6 @@
 --- H6 memorial Gating gate (comes with h6RcInfernalGate): if the gate is still there at the start of the next round, it disappears and summons demons of the same kind as the source stack in its place
 --- (nothing comes if the source stack is wiped out); when the gate is destroyed, the shattering effect plays. Parameters: fx (on summoning), sound, destroyFx, destroySound, unsummonFx, unsummonSound (when returning to the Abyss)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local R = require("lib/h6RcLib")
 local Script = setmetatable({}, {__index = Base})

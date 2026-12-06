@@ -1,7 +1,7 @@
 // Heroes 6 memorial: script registration of neutral creatures
 {
 	"h6FirstRound": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6FirstRound",
 		"patches": [],
 		"priority": 0,
@@ -17,7 +17,7 @@
 		"description": ""
 	},
 	"h6Cremation": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Cremation",
 		"patches": [],
 		"priority": 0,
@@ -42,7 +42,7 @@
 		"description": ""
 	},
 	"h6ChainShot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6ChainShot",
 		"patches": [],
 		"priority": 0,
@@ -64,7 +64,7 @@
 		"description": ""
 	},
 	"h6Manifest": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Manifest",
 		"patches": [],
 		"priority": 0,
@@ -86,7 +86,7 @@
 		"description": ""
 	},
 	"h6Siren": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Siren",
 		"patches": [],
 		"priority": 0,
@@ -112,7 +112,7 @@
 		"description": ""
 	},
 	"h6Moonfire": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Moonfire",
 		"patches": [],
 		"priority": 0,
@@ -134,7 +134,7 @@
 		"description": ""
 	},
 	"h6CurseLeech": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6CurseLeech",
 		"patches": [],
 		"priority": 0,
@@ -154,7 +154,7 @@
 		"description": ""
 	},
 	"h6ShadowForm": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6ShadowForm",
 		"patches": [],
 		"priority": 0,

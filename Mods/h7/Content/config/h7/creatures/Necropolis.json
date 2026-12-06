@@ -41,7 +41,7 @@
 				"hidden": true
 			},
 			"h7HexOfDisruption": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7HexOfDisruption",
 				"icon": "h7/abilities/h7HexOfDisruption",
 				"description": "{Hex of Disruption}\nShot: target & neighbors -16 Defense, 2 rounds",
@@ -51,7 +51,7 @@
 				"val": 16
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -307,7 +307,7 @@
 				"val": 1
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -497,7 +497,7 @@
 		},
 		"abilities": {
 			"h7WarfareGuard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareGuard",
 				"hidden": true,
 				"description": "~",
@@ -523,14 +523,14 @@
 				"type": "DRAGON_NATURE"
 			},
 			"h7SoulReaver": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SoulReaver",
 				"val": 1,
 				"icon": "h7/abilities/h7SoulReaver",
 				"description": "{Soul Reaver}\nPer kill: enemy hero -1 SP; own spells -1 cost"
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -770,7 +770,7 @@
 				"hidden": true
 			},
 			"h7WitheringVenom": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WitheringVenom",
 				"icon": "h7/abilities/h7WitheringVenom",
 				"description": "{Withering Venom}\nRising Dark dmg for 3 rounds, from 4×stack",
@@ -781,7 +781,7 @@
 				}
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -981,7 +981,7 @@
 				"hidden": true
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -1187,7 +1187,7 @@
 				"hidden": true
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -1407,13 +1407,13 @@
 				"description": "{Nightmare}\nNearby enemy stacks lose 30 Morale."
 			},
 			"h7FatalStrike": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7FatalStrike",
 				"icon": "h7/abilities/h7FatalStrike",
 				"description": "{Deadly Strike}\nAny damage dealt kills at least one enemy."
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -1421,7 +1421,7 @@
 				"type": "H7_NECRO_RAISE_H7C"
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -1658,7 +1658,7 @@
 				"description": "{Nightmare}\nNearby enemy stacks lose 30 Morale."
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -1882,7 +1882,7 @@
 				"hidden": true
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -2108,7 +2108,7 @@
 				"hidden": true
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -2357,7 +2357,7 @@
 				"hidden": true
 			},
 			"h7AuraOfPestilence": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraOfPestilence",
 				"icon": "h7/abilities/h7AuraOfPestilence",
 				"description": "{Aura of Pestilence}\nNear foes: 9×stack Earth, -7 Attack, -1 Speed",
@@ -2368,7 +2368,7 @@
 				}
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -2588,7 +2588,7 @@
 				"hidden": true
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -2791,7 +2791,7 @@
 				"hidden": true
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -3003,7 +3003,7 @@
 				"type": "DRAGON_NATURE"
 			},
 			"h7SoulFlayingBreath": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SoulFlayingBreath",
 				"addInfo": {
 					"range": 5,
@@ -3013,14 +3013,14 @@
 				"description": "~"
 			},
 			"h7SoulReaver": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SoulReaver",
 				"val": 1,
 				"icon": "h7/abilities/h7SoulReaver",
 				"description": "{Soul Reaver}\nPer kill: enemy hero -1 SP; own spells -1 cost"
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -3028,7 +3028,7 @@
 				"type": "H7_NECRO_RAISE_H7C"
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -3260,7 +3260,7 @@
 				"type": "FLYING"
 			},
 			"lifeDrain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
 				"description": "{Life Drain}\nHalf of damage dealt heals and revives it."
@@ -3276,7 +3276,7 @@
 				"hidden": true
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -3490,7 +3490,7 @@
 				"type": "FLYING"
 			},
 			"lifeDrain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 50,
 				"description": "{Life Drain}\nHalf of damage dealt heals and revives it."
@@ -3516,7 +3516,7 @@
 				"val": 1
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},

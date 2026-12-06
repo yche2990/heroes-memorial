@@ -35,14 +35,14 @@
 				"description": "{Ranged Retaliation}\nRetaliates at range when shot at."
 			},
 			"h7AuraOfCleansing": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraOfCleansing",
 				"val": 6,
 				"icon": "h7/abilities/h7AuraOfCleansing",
 				"description": "{Aura of Cleansing}\nIt & adjacent allies +6 Defense, 1 cure/round"
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -494,14 +494,14 @@
 				"type": "FLYING"
 			},
 			"h7AuraOfPurity": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraOfPurity",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfPurity",
 				"description": "{Aura of Purity}\nIt and adjacent allies can't be cursed."
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -521,7 +521,7 @@
 				"val": 1
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -754,14 +754,14 @@
 				"type": "SHOOTER"
 			},
 			"h7AuraOfCleansing": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraOfCleansing",
 				"val": 6,
 				"icon": "h7/abilities/h7AuraOfCleansing",
 				"description": "{Aura of Cleansing}\nIt & adjacent allies +6 Defense, 1 cure/round"
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -1221,7 +1221,7 @@
 				"hidden": true
 			},
 			"h7Bash": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Bash",
 				"icon": "h7/abilities/h7Bash",
 				"description": "{Bash}\nLucky hit: no retaliation; stuns 1 turn"
@@ -1615,13 +1615,13 @@
 		},
 		"abilities": {
 			"h7OpportunityRetaliation": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7OpportunityRetaliation",
 				"icon": "h7/abilities/h7OpportunityRetaliation",
 				"description": "{Opportunity Retaliation}\nAlly meleed: retaliates if attacker adjacent"
 			},
 			"h7OpportunityRetaliationZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7OpportunityRetaliation",
 				"hidden": true,
 				"description": "~",
@@ -1840,13 +1840,13 @@
 				"description": "{Cleave}\nStrikes twice; target retaliates after 1st"
 			},
 			"h7OpportunityRetaliation": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7OpportunityRetaliation",
 				"icon": "h7/abilities/h7OpportunityRetaliation",
 				"description": "{Opportunity Retaliation}\nAlly meleed: retaliates if attacker adjacent"
 			},
 			"h7OpportunityRetaliationZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7OpportunityRetaliation",
 				"hidden": true,
 				"description": "~",
@@ -2058,7 +2058,7 @@
 		},
 		"abilities": {
 			"h7WarfareGuard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareGuard",
 				"hidden": true,
 				"description": "~",
@@ -2286,14 +2286,14 @@
 		},
 		"abilities": {
 			"h7SHIELDING": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SHIELDING",
 				"val": 75,
 				"icon": "h7/abilities/h7SHIELDING",
 				"description": "{Shielding}\nAdjacent allies -75% attack dmg; it takes that"
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -2486,7 +2486,7 @@
 				"type": "SHOOTER"
 			},
 			"h7PiercingShot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7PiercingShot",
 				"icon": "h7/abilities/h7PiercingShot",
 				"description": "{Piercing Shot}\nPierces a line; others on it (allies too) hit"
@@ -2885,14 +2885,14 @@
 				"type": "FLYING"
 			},
 			"h7AuraOfPurity": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraOfPurity",
 				"val": 1,
 				"icon": "h7/abilities/h7AuraOfPurity",
 				"description": "{Aura of Purity}\nIt and adjacent allies can't be cursed."
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -3347,7 +3347,7 @@
 				"val": 1
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",

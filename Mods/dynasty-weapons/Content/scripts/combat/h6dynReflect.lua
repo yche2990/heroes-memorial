@@ -1,6 +1,6 @@
 --- H6 Dynasty Weapon, Iron Feather level 5 "Burning Light": after each attack, the stack carrying it takes val% of the damage that attack dealt.
 --- Parameter: anim (reflected damage effect)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

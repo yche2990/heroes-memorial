@@ -71,7 +71,7 @@ function Script:apply(mechanics, server, target)
 	if server:describeChanges() then
 		-- Battle-wide combat event: every stack carries it and the script decides itself who is a sentry and who is a shooter; one per stacking group
 		server:addBattleBonus(battle, {
-			type       = "COMBAT_EVENT_TRIGGER",
+			type       = "BATTLE_EVENT_TRIGGER",
 			subtype    = self.watchScript or "h7FireSentry",
 			val        = 1,
 			duration   = ENUM.BonusDuration.oneBattle,

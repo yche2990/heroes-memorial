@@ -47,7 +47,7 @@ function Script:apply(mechanics, server, target)
 		sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = mechanics:getEffectLevel(), sourceID = key
 	}, false)
 	server:addUnitBonus(battle, martyr, {
-		type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7MartyrEnd", val = share,
+		type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7MartyrEnd", val = share,
 		duration = ENUM.BonusDuration.nTurns, turns = turns,
 		sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = mechanics:getEffectLevel(), sourceID = key, hidden = true
 	}, false)
@@ -60,7 +60,7 @@ function Script:apply(mechanics, server, target)
 				sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = mechanics:getEffectLevel(), sourceID = key, stacking = key .. "Adoration"
 			}, false)
 			local d = {
-				type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7Martyr", val = share,
+				type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h7:h7Martyr", val = share,
 				duration = ENUM.BonusDuration.nTurns, turns = turns,
 				sourceType = ENUM.BonusSource.spellEffect, sourceSecondaryID = mechanics:getEffectLevel(), sourceID = key, stacking = key .. "Share"
 			}

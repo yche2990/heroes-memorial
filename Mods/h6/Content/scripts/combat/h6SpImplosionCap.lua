@@ -1,6 +1,6 @@
 --- Implosion (H6): damage dealt by Implosion cannot be healed or resurrected. The stack's health cap is kept in a hidden mark (total health at battle start - total Implosion damage),
 --- and any recovery (spells, regeneration, life drain...) above the cap is taken back at the next settlement. Parameter: key (mark name)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

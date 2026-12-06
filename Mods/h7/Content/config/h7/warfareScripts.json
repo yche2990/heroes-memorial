@@ -1,6 +1,6 @@
 {
 	"h7WarfareSwap": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareSwap",
 		"patches": [],
 		"priority": 0,
@@ -12,7 +12,7 @@
 		"description": ""
 	},
 	"h7WarfareLink": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareLink",
 		"patches": [],
 		"priority": 0,
@@ -24,7 +24,7 @@
 		"description": ""
 	},
 	"h7WarfareGuard": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareGuard",
 		"patches": [],
 		"priority": 0,
@@ -43,7 +43,7 @@
 		"description": ""
 	},
 	"h7WarfareHarrowShot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareHarrowShot",
 		"patches": [],
 		"priority": 0,
@@ -55,7 +55,7 @@
 		"description": "{Horrid Visions}\nFoes shot take 40% of the damage as Dark for 2 rounds."
 	},
 	"h7WarfareHarrow": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareHarrow",
 		"patches": [],
 		"priority": 0,
@@ -67,7 +67,7 @@
 		"description": "{Horrid Visions}\nTakes ${val} Dark damage at the start of each round."
 	},
 	"h7WarfareRenewal": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareRenewal",
 		"patches": [],
 		"priority": 0,
@@ -79,7 +79,7 @@
 		"description": "{Renewal}\nRestores ${val} HP at the start of each round."
 	},
 	"h7WarfareCloak": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareCloak",
 		"patches": [],
 		"priority": 0,
@@ -91,7 +91,7 @@
 		"description": "{Cloak of Death}\nMelee attackers first take ${val} Dark damage."
 	},
 	"h7WarfareDarkTouch": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareDarkTouch",
 		"patches": [],
 		"priority": 0,
@@ -103,7 +103,7 @@
 		"description": "{Dark Touch}\nAttacks deal an extra ${val} Dark damage per creature."
 	},
 	"h7WarfareFastReload": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h7WarfareFastReload",
 		"patches": [],
 		"priority": 0,

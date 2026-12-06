@@ -33,13 +33,13 @@
 				"type": "SHOOTER"
 			},
 			"h7EntanglingRoots": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7EntanglingRoots",
 				"icon": "h7/abilities/h7EntanglingRoots",
 				"description": "{Entangling Roots}\nHit foes can't move until Treant moves or dies"
 			},
 			"h7LivingShelter": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7LivingShelter",
 				"val": 7,
 				"icon": "h7/abilities/h7LivingShelter",
@@ -49,7 +49,7 @@
 				}
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -1322,7 +1322,7 @@
 				"type": "FLYING"
 			},
 			"h7TreantSynergy": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7TreantSynergy",
 				"val": 9,
 				"addInfo": {
@@ -1332,7 +1332,7 @@
 				"description": "{Treant Symbiosis}\nIt & adjacent allies +9 Defense; heals Treants"
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -1551,7 +1551,7 @@
 				"hidden": true
 			},
 			"h7SchoolImmunity_earth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -1562,7 +1562,7 @@
 				"description": "~"
 			},
 			"h7AcidDot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AcidDot",
 				"icon": "h7/abilities/h7AcidDot",
 				"description": "{Acid Breath}\nActive hit: 50%, then 25% dmg over 2 rounds.",
@@ -1572,7 +1572,7 @@
 				}
 			},
 			"h7SanctumTwin": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SanctumTwin",
 				"hidden": true,
 				"description": "~",
@@ -1801,7 +1801,7 @@
 		},
 		"abilities": {
 			"h7WarfareGuard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareGuard",
 				"hidden": true,
 				"description": "~",
@@ -1830,7 +1830,7 @@
 				"hidden": true
 			},
 			"h7SchoolImmunity_earth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7SchoolImmunity",
 				"val": 0,
 				"addInfo": {
@@ -2278,7 +2278,7 @@
 				"type": "SHOOTER"
 			},
 			"h7DoubleShot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7DoubleShot",
 				"icon": "h7/abilities/h7DoubleShot",
 				"description": "{Double Shot}\nKills 1+: shoots again; target may retaliate"
@@ -2496,7 +2496,7 @@
 				"description": "{Unfettered}\nImmune to all slowing effects."
 			},
 			"h7Unfettered": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Unfettered",
 				"val": 0,
 				"hidden": true,
@@ -2709,7 +2709,7 @@
 				"type": "FLYING"
 			},
 			"h7TreantSynergy": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7TreantSynergy",
 				"val": 9,
 				"addInfo": {
@@ -2719,7 +2719,7 @@
 				"description": "{Treant Symbiosis}\nIt & adjacent allies +9 Defense; heals Treants"
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -2728,7 +2728,7 @@
 				"description": "~"
 			},
 			"h7GiftOfLife": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7GiftOfLife",
 				"val": 1,
 				"icon": "h7/abilities/h7GiftOfLife",
@@ -3299,21 +3299,21 @@
 				"description": "{Unfettered}\nImmune to all slowing effects."
 			},
 			"h7Unfettered": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7Unfettered",
 				"val": 0,
 				"hidden": true,
 				"description": "~"
 			},
 			"h7InspiringPresence": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7InspiringPresence",
 				"val": 1,
 				"icon": "h7/abilities/h7InspiringPresence",
 				"description": "{Inspiring Presence}\nSelf and adjacent allies +1 Morale, +1 Luck."
 			},
 			"h7AuraZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7AuraZone",
 				"val": 0,
 				"stacking": "h7AuraZone",
@@ -3526,7 +3526,7 @@
 				"type": "SHOOTER"
 			},
 			"h7LivingShelter": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7LivingShelter",
 				"val": 7,
 				"icon": "h7/abilities/h7LivingShelter",

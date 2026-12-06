@@ -33,7 +33,7 @@ function Script:apply(mechanics, server, target)
 			if self.adjust then val = Lib.adjust(mechanics, unit, raw) end
 			if val > 0 then
 				local d = {
-					type = "COMBAT_EVENT_TRIGGER",
+					type = "BATTLE_EVENT_TRIGGER",
 					subtype = self.eventScript,
 					val = val,
 					sourceType = "SPELL_EFFECT", sourceSecondaryID = mechanics:getEffectLevel(),

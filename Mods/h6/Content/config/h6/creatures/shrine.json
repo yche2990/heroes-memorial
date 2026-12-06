@@ -41,7 +41,7 @@
 				"type": "MIND_IMMUNITY"
 			},
 			"vanish": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:h6MmLure",
 				"icon": "h6/abilities/mm_Diversion",
 				"val": 0

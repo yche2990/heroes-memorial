@@ -444,6 +444,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 24,
@@ -1109,7 +1113,7 @@
 		},
 		"abilities": {
 			"blind": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Blind}\n40% chance to blind the target",
 				"subtype": "h4Proc",
 				"val": 40,
@@ -1378,7 +1382,7 @@
 				"val": 3
 			},
 			"massCaster": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4Proc",
 				"hidden": true,
 				"addInfo": {
@@ -1626,7 +1630,7 @@
 				"description": "{Breath Attack}\nAlso hits the unit behind the target"
 			},
 			"rebirth": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Rebirth}\n20% of the stack is reborn\nwhen it is wiped out",
 				"subtype": "h4Rebirth",
 				"val": 20,

@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Proxy = require("lib/kadAiProxy")   -- Round 344: precise bonus removal (mark-fix)
 local BattleLog = require("battleLog")
 local L = require("combat/h5B3Lib")
@@ -127,7 +127,7 @@ local function applyLevel(server, battle, unit, level)
 			if desc.hidden == nil then desc.hidden = false end
 			-- Combat-event abilities (Wound Strike, Purge, Fright Aura, Intimidating Attack, Shield Bash...) are hidden: their content is listed level by level by the display bonus H5_BLOOD_RAGE_H5C;
 			-- if not hidden they would show an empty icon and empty description in the ability list (audit A-4, checklist section 10)
-			if desc.type == "COMBAT_EVENT_TRIGGER" then desc.hidden = true end
+			if desc.type == "BATTLE_EVENT_TRIGGER" then desc.hidden = true end
 			server:addUnitBonus(battle, unit, desc, true)
 		end
 	end
@@ -181,9 +181,9 @@ local function consumeEvents(server, battle, unit)
 end
 
 local function hasScript(unit, name)
-	return L.has(unit, { type = "COMBAT_EVENT_TRIGGER", subtype = name })
-		or L.has(unit, { type = "COMBAT_EVENT_TRIGGER", subtype = "core:" .. name })
-		or L.has(unit, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h5:" .. name })
+	return L.has(unit, { type = "BATTLE_EVENT_TRIGGER", subtype = name })
+		or L.has(unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "core:" .. name })
+		or L.has(unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h5:" .. name })
 end
 
 local function isWarcry(spell)

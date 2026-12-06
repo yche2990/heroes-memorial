@@ -7,7 +7,7 @@
 --- and script damage all happen within actions) the stacks involved check once; companions dying during the action (including those killed by Lua script damage) are caught.
 --- Not onDeath: the engine only sends that event for deaths recorded by attacks and spells, not necessarily for kills by script damageUnit, and the attack is not finished when deaths are settled.
 --- Companions killed by damage over time at round start are already put back by onRoundStart.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

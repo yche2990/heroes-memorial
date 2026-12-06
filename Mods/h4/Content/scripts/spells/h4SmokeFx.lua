@@ -28,11 +28,11 @@ function Script:apply(mechanics, server, target)
 		})
 	end
 	local any = battle:getUnitsIf(function(u)
-		return u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h4ProcTick" end):size() > 0
+		return u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h4ProcTick" end):size() > 0
 	end)
 	if #any == 0 then
 		server:addBattleBonus(battle, {
-			type = "COMBAT_EVENT_TRIGGER", subtype = "h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
+			type = "BATTLE_EVENT_TRIGGER", subtype = "h4Proc", val = 0, hidden = true, addInfo = { mode = "tick" },
 			duration = "ONE_BATTLE", sourceType = "OTHER", stacking = "h4ProcTick"
 		})
 	end

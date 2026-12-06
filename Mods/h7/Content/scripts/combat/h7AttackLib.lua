@@ -366,7 +366,7 @@ end
 function M.roll(server, battle, unit, pct)
 	if pct >= 100 then return true end
 	if pct <= 0 then return false end
-	local ok, r = pcall(function() return server:rollCombatAbility(battle, unit, pct) end)
+	local ok, r = pcall(function() return server:rollAbility(battle, unit, pct) end)
 	if ok and type(r) == "boolean" then return r end
 	return server:rngInt(1, 100) <= pct
 end

@@ -3,7 +3,7 @@
 --- val is computed by the spell with the H7 formula: none M x 1.0 - 30, Basic M x 1.5 - 30, Advanced M x 1.5 - 30, Expert (Understanding III) fixed +10.
 --- The engine's extra attack always comes after the counterattack; H7 Expert's "strikes before the counterattack" cannot be done.
 local Proxy = require("lib/kadAiProxy")   -- Round 352: precise bonus removal (removal ignores the stacking group, see removeExact)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

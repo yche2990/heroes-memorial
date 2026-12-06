@@ -165,7 +165,7 @@ local function zoneSides(battle, key, centerIdx)
 	battle:getUnitsIf(function(u)      -- The predicate is called for every stack, so the first living stack is scanned through a side effect
 		if not scanned and u:isAlive() then
 			scanned = true
-			local list = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" })
+			local list = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" })
 			for i = 1, list:size() do
 				local st = list:getBonus(i):getStacking() or ""
 				if st:sub(1, #prefix) == prefix then
@@ -280,7 +280,7 @@ function Script:apply(mechanics, server, target)
 		else
 			info.fxOnly = true
 		end
-		server:addBattleBonus(battle, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpZoneTick", val = 0, duration = "ONE_BATTLE",
+		server:addBattleBonus(battle, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6SpZoneTick", val = 0, duration = "ONE_BATTLE",
 			-- Review C1: the stacking group carries the spell name, casting side and center hex (zoneSides uses them to tell whose statue it is), still ending in a random number, one per cast
 			sourceType = "OTHER", stacking = "h6SpZone:" .. spell:getJsonKey() .. ":" .. tostring(math.floor(side)) .. ":" .. tostring(math.floor(L.hexIndex(center)))
 				.. ":" .. tostring(server:rngInt(1, 999999999)), hidden = true, addInfo = info })

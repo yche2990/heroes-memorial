@@ -1,5 +1,5 @@
 --- Heroes IV Memorial: Fire Shield. Rules as the engine's combat/fireShield, with the Heroes IV burning shield played on the burned attacker (as in original recordings).
-local Core = require("combat/fireShield")
+local Core = require("battleEvent/fireShield")
 local Fx = require("heroes-memorial.h4:combat/h4FxCore")
 local Script = setmetatable({}, {__index = Core})
 Script.__index = Script

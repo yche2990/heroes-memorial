@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local H5 = require("combat/h5Common")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -21,12 +21,12 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 		local t = entry.unit
 		if t and t:isAlive() and not t:isInvincible() and battle:isHostile(unit, t)
 			and (entry.damage or 0) > 0 and H5.isLivingH5(t) and not t:isTurret() then
-			local old = t:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == STACK end)
+			local old = t:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == STACK end)
 			local keep = 0
 			for i = 1, old:size() do keep = math.max(keep, old:getBonus(i):getVal()) end
 			if old:size() > 0 then server:removeUnitBonuses(battle, t, old) end
 			server:addUnitBonus(battle, t, {
-				type       = "COMBAT_EVENT_TRIGGER",
+				type       = "BATTLE_EVENT_TRIGGER",
 				subtype    = "h5PoisonTick",
 				val        = math.max(keep, amount),
 				duration   = ENUM.BonusDuration.nTurns,

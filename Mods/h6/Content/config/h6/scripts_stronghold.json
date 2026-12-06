@@ -1,7 +1,7 @@
 // Heroes 6 memorial: script registration of Stronghold creatures
 {
 	"h6TasteOfBlood": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6TasteOfBlood",
 		"patches": [],
 		"priority": 0,
@@ -20,7 +20,7 @@
 		"description": ""
 	},
 	"h6Assault": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Assault",
 		"patches": [],
 		"priority": 0,
@@ -42,7 +42,7 @@
 		"description": ""
 	},
 	"h6Vicious": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Vicious",
 		"patches": [],
 		"priority": 0,
@@ -65,7 +65,7 @@
 		"description": ""
 	},
 	"h6Vigilant": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Vigilant",
 		"patches": [],
 		"priority": 0,
@@ -87,7 +87,7 @@
 		"description": ""
 	},
 	"h6Manoeuvre": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Manoeuvre",
 		"patches": [],
 		"priority": 0,
@@ -106,7 +106,7 @@
 		"description": ""
 	},
 	"h6WarFury": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6WarFury",
 		"patches": [],
 		"priority": 0,
@@ -118,7 +118,7 @@
 		"description": ""
 	},
 	"h6Impervious": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Impervious",
 		"patches": [],
 		"priority": 0,
@@ -137,7 +137,7 @@
 		"description": ""
 	},
 	"h6BurningRage": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6BurningRage",
 		"patches": [],
 		"priority": 0,

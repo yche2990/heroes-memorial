@@ -1,6 +1,6 @@
 --- H6 memorial Gating charge (given to the hero's stacks by the Tears of Ashan Gating skill; only H6 Inferno creatures count). Original: +50 when a friendly stack lands a lucky or unlucky strike.
 --- The engine does not tell scripts whether a hit was lucky, so instead every attack (counterattacks included) is scaled by Luck: +10, plus +10 per point of Luck or bad luck (at most 3 points).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local R = require("lib/h6RcLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

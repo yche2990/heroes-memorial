@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Proxy = require("lib/kadAiProxy")   -- Round 344: precise bonus removal (mark-fix)
 local A = require("heroes-memorial.h5:combat/h5Area")
 local Script = setmetatable({}, {__index = Base})
@@ -26,7 +26,7 @@ local function bearers(battle)
 	local out = {}
 	local list = battle:getUnitsIf(function(u) return u:isAlive() and not u:isGhost() end)
 	for _, u in ipairs(list) do
-		local cl = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" })
+		local cl = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" })
 		for i = 1, cl:size() do
 			local b = cl:getBonus(i)
 			local sub = b:getSubtype() or ""

@@ -29,7 +29,7 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -292,7 +292,7 @@
 		"abilities": {
 			"h5Agility": {
 				"icon": "h5/abilities/agility",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Agility",
 				"val": 2,
 				"description": "{Agility}\n+2 Defense per hex moved\nuntil end of next action"
@@ -778,7 +778,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -1038,7 +1038,7 @@
 				"type": "FLYING"
 			},
 			"h5RainbowBreath": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5RainbowBreath",
 				"addInfo": {
 					"maxRadius": 5
@@ -1338,7 +1338,7 @@
 			},
 			"h5PiercingArrow": {
 				"icon": "h5/abilities/piercingArrow",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5PiercingArrow",
 				"addInfo": {
 					"ignore": 50,
@@ -1599,7 +1599,7 @@
 		"abilities": {
 			"h5BlindingAttack": {
 				"icon": "h5/abilities/blindingAttack",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spell": "h5AbBlind",
@@ -1617,7 +1617,7 @@
 				"description": "{Bond of Light}\nCopies Light spells cast\non allies at Expert"
 			},
 			"h5BondOfLightWatch": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5BondOfLight",
 				"addInfo": {
 					"mastery": 3
@@ -2090,7 +2090,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -2388,7 +2388,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -2955,7 +2955,7 @@
 			},
 			"h5WardingArrows": {
 				"icon": "h5/abilities/wardingArrows",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcEffect",
 				"addInfo": {
 					"effect": "atbDrop",
@@ -3814,7 +3814,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -4042,7 +4042,7 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -4284,13 +4284,13 @@
 		"abilities": {
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
 			"h5TakeRoots": {
 				"icon": "h5/abilities/takeRoots",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5TakeRoots",
 				"val": 50,
 				"description": "{Take Roots}\nWait/Defend: +50% Defense,\nunlimited retaliation"
@@ -4529,7 +4529,7 @@
 		},
 		"abilities": {
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -4538,7 +4538,7 @@
 				"description": "~"
 			},
 			"h5MagicResAura": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AllyAura",
 				"val": 1,
 				"icon": "h5/abilities/auraMagicRes",
@@ -4780,7 +4780,7 @@
 				"description": "{War Dance Combo}\nHits all adjacent foes\nhalf dmg to non-targets"
 			},
 			"h5WarDance": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5WarDance",
 				"val": 50,
 				"icon": "h5/abilities/h5WarDance"
@@ -4990,7 +4990,7 @@
 		"abilities": {
 			"h5BlindingAttack": {
 				"icon": "h5/abilities/blindingAttack",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spell": "h5AbBlind",
@@ -5003,7 +5003,7 @@
 				"description": "{Blinding Attack}\nMelee attacks may\nBlind the target"
 			},
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -5012,7 +5012,7 @@
 				"description": "~"
 			},
 			"h5MagicResAura": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AllyAura",
 				"val": 1,
 				"icon": "h5/abilities/auraMagicRes",

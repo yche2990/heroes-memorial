@@ -8,7 +8,7 @@
 ---       raw (damage per round not adjusted for the target; review B7, 2026-11-08): at cast time val is already converted for the original target's school reduction / immunity (spells/h6dynAct),
 ---       and the spread copy is converted again for the new target (spell adjustDamage, with any living stack of the opposite side as the caster, through which the hero's spell damage bonus is found);
 ---       no spreading if the new target's converted value is 0 (immune). Old saves without raw copy val as before.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local BattleLog = require("battleLog")
 local Script = setmetatable({}, {__index = Base})
@@ -49,12 +49,12 @@ function Script:onRoundStart(server, battle, unit)
 		for i = 1, around:size() do
 			local o = battle:getUnitByPos(around:at(i), true)
 			if o and o:unitID() ~= unit:unitID() and o:getSide() == unit:getSide() and o:isAlive() and not o:isTurret()
-				and Lib.byStacking(o, { type = "COMBAT_EVENT_TRIGGER" }, self.tag):size() == 0
+				and Lib.byStacking(o, { type = "BATTLE_EVENT_TRIGGER" }, self.tag):size() == 0
 				and server:rngInt(1, 100) <= self.spread then
 				local ov = self:spreadValue(battle, unit, o)
 				if ov > 0 then
 					Lib.addBonus(server, battle, o, {
-						type = "COMBAT_EVENT_TRIGGER", subtype = Lib.MOD .. ":h6dynDot", val = ov,
+						type = "BATTLE_EVENT_TRIGGER", subtype = Lib.MOD .. ":h6dynDot", val = ov,
 						duration = "N_TURNS", turns = math.max(1, self.spreadTurns or 1), sourceType = "SPELL_EFFECT",
 						sourceID = self.spell, stacking = self.tag,
 						addInfo = { spread = self.spread, spreadTurns = self.spreadTurns, anim = self.anim, spell = self.spell, tag = self.tag, bonuses = self.bonuses, status = self.status, raw = self.raw }

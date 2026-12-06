@@ -6,7 +6,7 @@
 ---   so as h5AllyAura of the H5 mod, the script decides with battle:isHostile (hypnotized stacks count for their controller), adds temporary bonuses to adjacent allies and removes them when no longer adjacent.
 ---   Recalculated at battle start, at the start of each round, when an aura creature dies (the aura creature's own script), and after any stack's action (battle-wide hidden script combat/h7AuraZone).
 ---   The same aura does not stack (however many aura creatures are adjacent, only the largest value counts).
----   Kinds are told apart by the COMBAT_EVENT_TRIGGER subtype (script name) on the aura creature; the value is that bonus's val.
+---   Kinds are told apart by the BATTLE_EVENT_TRIGGER subtype (script name) on the aura creature; the value is that bonus's val.
 
 local Proxy = require("lib/kadAiProxy")   -- Round 352: precise bonus removal (removal ignores the stacking group, see removeExact)
 local Imm = require("heroes-memorial.h7:combat/h7ImmuneLib")
@@ -60,10 +60,10 @@ function M.friendly(battle, a, b)
 	return not battle:isHostile(a, b)
 end
 
---- A scripted ability on the creature (COMBAT_EVENT_TRIGGER whose subtype is name or ends with ":name"); returns the one with the largest value
+--- A scripted ability on the creature (BATTLE_EVENT_TRIGGER whose subtype is name or ends with ":name"); returns the one with the largest value
 function M.ability(unit, name)
 	local best = nil
-	local list = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" })
+	local list = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" })
 	for i = 1, list:size() do
 		local b = list:getBonus(i)
 		local sub = b:getSubtype() or ""
@@ -224,7 +224,7 @@ function M.bearers(battle)
 	local out = {}
 	local list = battle:getUnitsIf(function(u) return M.real(u) end)
 	for _, u in ipairs(list) do
-		local cl = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" })
+		local cl = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" })
 		for i = 1, cl:size() do
 			local b = cl:getBonus(i)
 			local sub = b:getSubtype() or ""

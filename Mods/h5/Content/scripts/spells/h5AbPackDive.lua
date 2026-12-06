@@ -91,7 +91,7 @@ function Script:apply(mechanics, server, target)
 
 	if server:describeChanges() then
 		server:addBattleBonus(battle, {
-			type       = "COMBAT_EVENT_TRIGGER",
+			type       = "BATTLE_EVENT_TRIGGER",
 			subtype    = self.landScript,
 			val        = 0,
 			duration   = "ONE_BATTLE",

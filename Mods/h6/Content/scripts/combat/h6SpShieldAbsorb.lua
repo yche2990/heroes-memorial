@@ -3,7 +3,7 @@
 --- "Already restored" convention (review A5 2026-11-08, see the healedValue section of combat/h6Lib): attack damage only absorbs the part other scripts have not restored yet,
 --- then records the absorbed amount in a MEMORIAL_MARK on the target (stacking "h6Healed|<attacker id>"); onBeforeAttacked clears these marks.
 --- Spell damage is the difference between unitBefore and the current health, so earlier restores are already deducted. Several restoring effects together restore at most one share of the same hit.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local S = require("lib/h6SpLib")
 local Script = setmetatable({}, {__index = Base})

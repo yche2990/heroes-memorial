@@ -4,7 +4,7 @@
 	"tears-of-ashan.toa-boss-encounters:urielAU": {
 		"abilities": {
 			"h6BossWard": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:h6BossWard",
 				"val": 0,
 				"icon": "h6/abilities/ab_Boss",
@@ -18,7 +18,7 @@
 				"description": "{Absolute Purity}\nImmune to all negative spells"
 			},
 			"h6HolyRage": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "heroes-memorial.h6:h6Enrage",
 				"val": 0,
 				"icon": "h6/abilities/ab_Holy_Rage",

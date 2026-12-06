@@ -209,10 +209,10 @@ end
 
 --- Add combat/h7StatusTick to the battlefield once (as combat/h7StatusLib.ensureTracker): the prepared mark is removed before an enemy attacks the stack (counterattacks do not get the prepared effect)
 function L.ensureTracker(server, battle, unit)
-	local has = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h7StatusTick" end)
+	local has = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "h7StatusTick" end)
 	if has:size() > 0 then return end
 	server:addBattleBonus(battle, {
-		type = "COMBAT_EVENT_TRIGGER", subtype = "h7StatusTick", val = 0, hidden = true,
+		type = "BATTLE_EVENT_TRIGGER", subtype = "h7StatusTick", val = 0, hidden = true,
 		duration = "ONE_BATTLE", sourceType = "OTHER", stacking = "h7StatusTick"
 	})
 end

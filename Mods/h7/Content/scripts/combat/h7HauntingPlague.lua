@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("heroes-memorial.h7:combat/h7SLLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -30,7 +30,7 @@ end
 
 local function ownTriggers(unit, group)
 	local want = groupKey(group)
-	return unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+	return unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 		return string.find(tostring(b:getSubtype() or ""), KEY, 1, true) ~= nil and b:getStacking() == want
 	end)
 end

@@ -784,7 +784,7 @@
 						"onceIndex": 8,
 						"enemies": {
 							"reflect": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.dynasty-weapons:h6dynReflect",
 								"val": 30,
 								"turns": 3,
@@ -3158,7 +3158,7 @@
 						"onceIndex": 30,
 						"battle": {
 							"winds": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "heroes-memorial.dynasty-weapons:h6dynWindsOfMagic",
 								"val": 0,
 								"turns": 3,

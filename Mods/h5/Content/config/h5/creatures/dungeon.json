@@ -28,7 +28,7 @@
 		},
 		"abilities": {
 			"h5AcidBlood": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AcidBlood",
 				"val": 25,
 				"icon": "h5/abilities/h5AcidBlood",
@@ -36,7 +36,7 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -280,7 +280,7 @@
 		},
 		"abilities": {
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -289,14 +289,14 @@
 				"description": "~"
 			},
 			"h5LizardBite": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5LizardBite",
 				"val": 50,
 				"icon": "h5/abilities/h5LizardBite",
 				"description": "{Lizard Bite}\nJoins ally attacks on\nadjacent foes, 50% dmg"
 			},
 			"h5RideByAttack": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5RideByAttack",
 				"val": 25,
 				"icon": "h5/abilities/h5RideByAttack",
@@ -773,7 +773,7 @@
 		},
 		"abilities": {
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -782,7 +782,7 @@
 				"description": "~"
 			},
 			"h5AuraOfBravery": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AllyAura",
 				"val": 2,
 				"icon": "h5/abilities/auraBravery",
@@ -1320,7 +1320,7 @@
 		"abilities": {
 			"h5WhipStrike": {
 				"icon": "h5/abilities/whipStrike",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spells": [
@@ -1382,7 +1382,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -1613,7 +1613,7 @@
 		"abilities": {
 			"h5Poison": {
 				"icon": "h5/abilities/poison",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Poison",
 				"addInfo": {
 					"perCreature": 1,
@@ -1871,7 +1871,7 @@
 			},
 			"h5Poison": {
 				"icon": "h5/abilities/poison",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Poison",
 				"addInfo": {
 					"perCreature": 1,
@@ -2664,7 +2664,7 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -2674,7 +2674,7 @@
 			},
 			"h5Regeneration": {
 				"icon": "h5/abilities/regeneration",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Regeneration",
 				"addInfo": {
 					"min": 22,
@@ -3214,7 +3214,7 @@
 			},
 			"h5Enraged": {
 				"icon": "h5/abilities/enraged",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5Enraged",
 				"description": "{Enrage}\nAttack rises whenever\nan allied stack dies"
 			},
@@ -3476,7 +3476,7 @@
 			},
 			"h5WhipStrike": {
 				"icon": "h5/abilities/whipStrike",
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ProcSpell",
 				"addInfo": {
 					"spells": [
@@ -3532,7 +3532,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -3822,7 +3822,7 @@
 				"hidden": true
 			},
 			"h5ManaPool": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5ManaPool",
 				"hidden": true,
 				"description": "~"
@@ -4509,14 +4509,14 @@
 		},
 		"abilities": {
 			"h5RiderCharge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5RiderCharge",
 				"val": 20,
 				"icon": "h5/abilities/h5RiderCharge",
 				"description": "{Rider Charge}\nTarget Defense -20%\nper hex charged"
 			},
 			"h5AreaZone": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5AreaZone",
 				"val": 0,
 				"stacking": "h5AreaZone",
@@ -4525,7 +4525,7 @@
 				"description": "~"
 			},
 			"h5LizardBite": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5LizardBite",
 				"val": 50,
 				"icon": "h5/abilities/h5LizardBite",
@@ -4758,7 +4758,7 @@
 		},
 		"abilities": {
 			"h5RiderCharge": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h5RiderCharge",
 				"val": 20,
 				"icon": "h5/abilities/h5RiderCharge",

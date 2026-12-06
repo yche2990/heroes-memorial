@@ -7,7 +7,7 @@
 ---   casterSide   0 attacker / 1 defender (the casting hero's side)
 ---   expert       whether Expert
 ---   hitSpell     damage spell
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Air = require("heroes-memorial.h7:spells/h7AirLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -16,7 +16,7 @@ local DONE = "H7_AIRBURST_DONE_H7C"
 local SHOCK_TURNS = 3
 
 local function myBonuses(unit)
-	return unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+	return unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 		local st = b:getSubtype()
 		return type(st) == "string" and string.find(st, "h7AirBurst", 1, true) ~= nil
 	end)

@@ -39,7 +39,7 @@
 				"hidden": true
 			},
 			"h7NecroRaise": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7NecroRaise",
 				"hidden": true
 			},
@@ -357,7 +357,7 @@
 				}
 			},
 			"h7BloodRageWatch": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7BloodRage",
 				"hidden": true,
 				"stacking": "h7BloodRageWatch"

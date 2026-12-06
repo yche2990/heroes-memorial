@@ -1,6 +1,6 @@
 --- H6 Dynasty Weapon, Sword of the Wolf level 5 "Soul of the Wolf": in H6 the hero's Might +1 each round (stacks without limit).
 --- Approximation: from round 2, own stacks get Attack +val every every rounds (cumulative within this battle). The counter is the hidden bonus H6DYN_ROUNDS on the stack.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Lib = require("spells/h6dynLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

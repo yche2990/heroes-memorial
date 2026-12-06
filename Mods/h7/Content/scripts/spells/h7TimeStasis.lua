@@ -51,7 +51,7 @@ function Script:apply(mechanics, server, target)
 				server:showBattleAnimation(battle, { { unit = unit } }, self.animation or "h7/fx/h7eTimeStasis",
 					self.sound or "h7/spell_time_stasis_impact.ogg", 1.0)
 				server:addBattleBonus(battle, {
-					type       = "COMBAT_EVENT_TRIGGER",
+					type       = "BATTLE_EVENT_TRIGGER",
 					subtype    = self.endScript or "heroes-memorial.h7:h7TimeStasisEnd",
 					val        = 0,
 					duration   = "ONE_BATTLE",

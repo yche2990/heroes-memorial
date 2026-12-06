@@ -1,6 +1,6 @@
 --- Fire Shield (H6): after a stack with this effect is attacked in melee (counterattacks excluded), the attacker takes perCreature Fire damage per creature (Fire reduction and immunity as the Fire Shield spell).
 --- Parameters: perCreature, spell (full name of the Fire Shield spell)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

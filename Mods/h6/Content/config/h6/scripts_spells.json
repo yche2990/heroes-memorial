@@ -253,7 +253,7 @@
 		}
 	},
 	"h6SpChillOnHit": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpChillOnHit",
 		"patches": [],
 		"priority": 0,
@@ -265,7 +265,7 @@
 		"description": "{Ice Armor}\nMelee attackers are Chilled"
 	},
 	"h6SpFireShieldHit": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpFireShieldHit",
 		"patches": [],
 		"priority": 0,
@@ -284,7 +284,7 @@
 		"description": "{Fire Shield}\nMelee attackers take ${perCreature} Fire damage per creature"
 	},
 	"h6SpMoraleGuard": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpMoraleGuard",
 		"patches": [],
 		"priority": 0,
@@ -296,7 +296,7 @@
 		"description": "{Burning Determination}\nMorale cannot be lowered by spells"
 	},
 	"h6SpRetribution": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpRetribution",
 		"patches": [],
 		"priority": 0,
@@ -312,7 +312,7 @@
 		"description": "{Retribution Aura}\nMelee attackers take ${val}% of the damage dealt back as Light damage"
 	},
 	"h6SpShieldAbsorb": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpShieldAbsorb",
 		"patches": [],
 		"priority": 0,
@@ -334,7 +334,7 @@
 		"description": "{Celestial Armor}\nAbsorbs ${pct}% of damage taken until its absorb limit is reached"
 	},
 	"h6SpAgonyTick": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpAgonyTick",
 		"patches": [],
 		"priority": 0,
@@ -356,7 +356,7 @@
 		"description": "{Agony}\nTakes ${val} Dark damage at the start of each turn"
 	},
 	"h6SpBlockPositive": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpBlockPositive",
 		"patches": [],
 		"priority": 0,
@@ -368,7 +368,7 @@
 		"description": "{Abolish}\nCannot receive beneficial spells"
 	},
 	"h6SpPetrifyBreak": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpPetrifyBreak",
 		"patches": [],
 		"priority": 0,
@@ -384,7 +384,7 @@
 		"description": "{Petrification}\nPetrification ends as soon as it acts"
 	},
 	"h6SpImplosionCap": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpImplosionCap",
 		"patches": [],
 		"priority": 0,
@@ -419,7 +419,7 @@
 		}
 	},
 	"h6SpManaLeechProbe": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpManaLeechProbe",
 		"patches": [],
 		"priority": 0,
@@ -440,7 +440,7 @@
 		}
 	},
 	"h6SpManaLeechEnd": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpManaLeechEnd",
 		"patches": [],
 		"priority": 0,
@@ -538,7 +538,7 @@
 		}
 	},
 	"h6SpZoneTick": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpZoneTick",
 		"patches": [],
 		"priority": 0,
@@ -824,7 +824,7 @@
 		}
 	},
 	"h6SpSacrificeLink": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpSacrificeLink",
 		"patches": [],
 		"priority": 0,
@@ -845,7 +845,7 @@
 		}
 	},
 	"h6SpAbyssReturn": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6SpAbyssReturn",
 		"patches": [],
 		"priority": 0,

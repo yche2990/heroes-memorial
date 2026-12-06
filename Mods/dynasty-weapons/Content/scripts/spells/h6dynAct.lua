@@ -208,7 +208,7 @@ function Script:apply(mechanics, server, target)
 						end
 						if per > 0 then
 							Lib.addBonus(server, battle, u, {
-								type = "COMBAT_EVENT_TRIGGER", subtype = Lib.MOD .. ":h6dynDot", val = per,
+								type = "BATTLE_EVENT_TRIGGER", subtype = Lib.MOD .. ":h6dynDot", val = per,
 								turns = self.dot.turns or 3, stacking = "h6dynDot_" .. key,
 								addInfo = { spread = self.dot.spread or 0, spreadTurns = self.dot.spreadTurns or 0,
 								            anim = self.dot.anim or "", spell = key, tag = "h6dynDot_" .. key, bonuses = self.dot.bonuses,

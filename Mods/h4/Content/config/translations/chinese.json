@@ -79,6 +79,7 @@
 	"artifact.heroes-memorial.h4.h4VampiricAmulet.name": "吸血鬼护符",
 	"core.bonus.H4_FEAR_H4C.description": "{恐惧}\n陷入恐惧，暂时不能行动，也不能反击。",
 	"core.bonus.H4_FREEZE_H4C.description": "{冰冻}\n被冻住，暂时不能行动，也不能反击。",
+	"core.bonus.H4_LINE_OF_SIGHT_H4C.description": "{视线受阻}\n射击路线上隔着岩石、树木等障碍物时，\n伤害减少${val}%。",
 	"core.bonus.H4_LOG_H4C.description.1": "%s击晕了%s。",
 	"core.bonus.H4_LOG_H4C.description.10": "%s心生怯懦，不敢全力攻击。",
 	"core.bonus.H4_LOG_H4C.description.11": "英雄违背神器的意志施放了别系魔法，遭到反噬：本方每支部队损失当前总生命的%d%。",

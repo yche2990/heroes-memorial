@@ -8,14 +8,15 @@
 		],
 		"description": "英雄无敌6的兵种、首领和首领宝屋、英雄魔法和兵种技能、种族能力异界之门和血怒，以及纪念魔法学院、换兵所和纪念圣殿。"
 	},
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"author": "yche2990",
 	"modType": "Creatures",
 	"compatibility": {
 		"min": "1.8.0"
 	},
 	"depends": [
-		"tears-of-ashan"
+		"tears-of-ashan",
+		"heroes-memorial.h7"
 	],
 	"creatures": [
 		"config/h6/creatures/castle.json",

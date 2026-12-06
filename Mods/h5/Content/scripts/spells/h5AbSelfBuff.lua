@@ -117,7 +117,7 @@ function Script:apply(mechanics, server, target)
 		inv({ type = "BLOCKS_RETALIATION", val = 0, hidden = true })
 		inv({ type = self.show, val = t })
 		if self.revealScript then
-			inv({ type = "COMBAT_EVENT_TRIGGER", subtype = self.revealScript, val = 0, hidden = true,
+			inv({ type = "BATTLE_EVENT_TRIGGER", subtype = self.revealScript, val = 0, hidden = true,
 				duration = ENUM.BonusDuration.nTurns, stacking = "h5AbReveal", addInfo = { spell = key, mark = self.revealMark } })
 		end
 		logNumbers = { t }

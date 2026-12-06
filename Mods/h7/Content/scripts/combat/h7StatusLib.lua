@@ -70,7 +70,7 @@ end
 function M.roll(server, battle, unit, pct)
 	if pct >= 100 then return true end
 	if pct <= 0 then return false end
-	local ok, r = pcall(function() return server:rollCombatAbility(battle, unit, pct) end)
+	local ok, r = pcall(function() return server:rollAbility(battle, unit, pct) end)
 	if ok and type(r) == "boolean" then return r end
 	return server:rngInt(1, 100) <= pct
 end
@@ -111,10 +111,10 @@ local function has(t, typeName, subtype)
 end
 
 --- School immunity, negative school immunity, immunity to all negative effects
---- Plus H7 X Immunity / Magic Immunity (combat/h7Immunity, COMBAT_EVENT_TRIGGER h7SchoolImmunity with stacking h7SchoolImmunity_<school>,
+--- Plus H7 X Immunity / Magic Immunity (combat/h7Immunity, BATTLE_EVENT_TRIGGER h7SchoolImmunity with stacking h7SchoolImmunity_<school>,
 --- h7MagicImmunity): blocks only that school's negative statuses (damage over time included); damage spells still hit (review R1: these were not recognized before, so Shadow Dragons still got Withering Venom)
 local function h7Immune(t, school)
-	local ok, list = pcall(function() return t:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }) end)
+	local ok, list = pcall(function() return t:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }) end)
 	if not ok or list == nil then return false end
 	for i = 1, list:size() do
 		local b = list:getBonus(i)
@@ -161,9 +161,9 @@ end
 -- ---- Action tracking ---------------------------------------------------------------------------------
 
 function M.ensureTracker(server, battle, unit)
-	if byStacking(unit, "COMBAT_EVENT_TRIGGER", M.TRACKER):size() > 0 then return end
+	if byStacking(unit, "BATTLE_EVENT_TRIGGER", M.TRACKER):size() > 0 then return end
 	server:addBattleBonus(battle, {
-		type = "COMBAT_EVENT_TRIGGER", subtype = M.TRACKER, val = 0, hidden = true,
+		type = "BATTLE_EVENT_TRIGGER", subtype = M.TRACKER, val = 0, hidden = true,
 		duration = "ONE_BATTLE", sourceType = "OTHER", stacking = M.TRACKER
 	})
 end

@@ -126,7 +126,7 @@ function M.summon(server, battle, tpl, count, hex, fx, sound, unsummonFx, unsumm
 	L.setMark(server, battle, s, "h6RcGated", tpl:unitID() + 1)
 	server:addUnitBonus(battle, s, { type = "H6_RC_GATED_H6C", val = 1, duration = ENUM.BonusDuration.oneBattle, sourceType = ENUM.BonusSource.other,
 		sourceID = cr:getJsonKey(), stacking = "h6RcGated", icon = "h6/abilities/rc_GatingI" }, true)
-	server:addUnitBonus(battle, tpl, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6RcGatedLink", val = s:unitID(), hidden = true,
+	server:addUnitBonus(battle, tpl, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6RcGatedLink", val = s:unitID(), hidden = true,
 		duration = ENUM.BonusDuration.oneBattle, sourceType = ENUM.BonusSource.other, sourceID = cr:getJsonKey(),
 		stacking = "h6RcGatedLink" .. tostring(s:unitID()), addInfo = { fx = unsummonFx, sound = unsummonSound } }, true)
 	if fx and server:describeChanges() then server:showBattleAnimation(battle, { { unit = s } }, fx, sound or "", 1.0, true) end

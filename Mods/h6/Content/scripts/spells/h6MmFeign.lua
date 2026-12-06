@@ -22,8 +22,8 @@ function Script:apply(mechanics, server, target)
 		return
 	end
 	L.show(server, battle, { u }, self.animation, self.sound)
-	for _, t in ipairs({ "COMBAT_EVENT_TRIGGER", "H6_MM_FEIGN_H6C" }) do L.removeByStacking(server, battle, u, t, "h6MmFeign") end
-	M.addOther(server, battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmFeignHit", val = self.speed or 4, hidden = true, stacking = "h6MmFeign" })
+	for _, t in ipairs({ "BATTLE_EVENT_TRIGGER", "H6_MM_FEIGN_H6C" }) do L.removeByStacking(server, battle, u, t, "h6MmFeign") end
+	M.addOther(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmFeignHit", val = self.speed or 4, hidden = true, stacking = "h6MmFeign" })
 	M.addOther(server, battle, u, { type = "H6_MM_FEIGN_H6C", val = 1, stacking = "h6MmFeign", icon = "h6/abilities/mm_FeignDeath" })
 	server:refreshBattleUnits(battle)
 end

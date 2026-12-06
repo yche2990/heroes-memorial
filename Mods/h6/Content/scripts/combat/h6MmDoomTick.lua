@@ -1,5 +1,5 @@
 --- Doom (H6 Memorial Sanctum, Necropolis) countdown: remaining rounds -1 at the start of each round; at 0 the whole stack dies (ignoring invincibility). Parameters: animation, sound
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -16,7 +16,7 @@ function Script:onRoundStart(server, battle, unit, other, payload)
 		server:refreshBattleUnits(battle)
 		return
 	end
-	L.removeByStacking(server, battle, unit, "COMBAT_EVENT_TRIGGER", "h6MmDoom")
+	L.removeByStacking(server, battle, unit, "BATTLE_EVENT_TRIGGER", "h6MmDoom")
 	L.log(server, battle, "H6_MM_STATUS_H6C", 2, { L.name(unit) }, {})
 	L.rawHit(server, battle, unit, unit:getAvailableHealth(), (self.animation ~= "" and self.animation) or nil, self.sound)
 	server:refreshBattleUnits(battle)

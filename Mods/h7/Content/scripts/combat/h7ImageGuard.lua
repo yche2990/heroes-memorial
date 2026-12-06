@@ -1,5 +1,5 @@
 local Proxy = require("lib/kadAiProxy")   -- Round 352: precise bonus removal (removal ignores the stacking group, see removeExact)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
@@ -20,7 +20,7 @@ local function own(unit)
 end
 
 local function triggers(unit)
-	return unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+	return unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 		return string.find(tostring(b:getSubtype() or ""), TAG, 1, true) ~= nil
 	end)
 end

@@ -3,7 +3,7 @@
 --- Automatic Blood Rage (Yu's decision: the original Blood Rage is automatic): at the start of each round, Blood Rage activates at the level matching the number of filled charge tiers (up to what the skill allows: Basic II, Advanced III, Expert IV),
 --- spending that much charge; all H6 Stronghold creatures on its side get that Blood Rage level for this round (turns rounds) (h6RcLib.setRage); those already at a higher level (from Blood of Fury) are not lowered.
 --- Parameters: animation, sound (followed by I to IV), turns
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local L = require("combat/h6Lib")
 local R = require("lib/h6RcLib")
 local Script = setmetatable({}, {__index = Base})

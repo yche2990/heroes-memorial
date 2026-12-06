@@ -233,7 +233,7 @@
 				"addInfo": 3
 			},
 			"rangedStun": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Ranged Stun}\n20% chance on a ranged hit to stun\nthe target for 1 turn",
 				"subtype": "h4Proc",
 				"val": 20,
@@ -248,6 +248,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 6,
@@ -478,7 +482,7 @@
 				"icon": "h4/abilities/precision"
 			},
 			"stoneGaze": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Stone Gaze}\nEach medusa has a 10% chance to petrify\nand kill 1 enemy when attacking",
 				"subtype": "h4DeathStare",
 				"val": 10,
@@ -488,7 +492,7 @@
 				"icon": "h4/abilities/stoneGaze"
 			},
 			"stoneGazeRanged": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h4DeathStare",
 				"val": 10,
 				"addInfo": {
@@ -498,6 +502,10 @@
 			},
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"h4LineOfSight": {
+				"type": "H4_LINE_OF_SIGHT_H4C",
+				"val": 50
 			}
 		},
 		"shots": 100,
@@ -733,7 +741,7 @@
 		},
 		"abilities": {
 			"block": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Block}\n30% chance to block a melee or ranged attack\nand take no damage from it",
 				"subtype": "h4Proc",
 				"val": 30,
@@ -951,7 +959,7 @@
 				"subtype": "spellSchool.fire"
 			},
 			"fireShield": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Fire Shield}\nReflects 33% of melee damage taken\nback to the attacker",
 				"subtype": "h4FireShield",
 				"val": 33,
@@ -1193,7 +1201,7 @@
 		},
 		"abilities": {
 			"terror": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"description": "{Fear}\n25% chance on hit to frighten the target for 2 turns (not mind-immune)",
 				"subtype": "h4Proc",
 				"val": 25,

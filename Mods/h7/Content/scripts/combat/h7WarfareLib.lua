@@ -173,7 +173,7 @@ end
 function M.ballistaK(O, G)
 	for _, u in pairs({ [1] = O or false, [2] = G or false }) do
 		if u then
-			local ok, list = pcall(function() return u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }) end)
+			local ok, list = pcall(function() return u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }) end)
 			if ok and list ~= nil then
 				for i = 1, list:size() do
 					local b = list:getBonus(i)
@@ -389,11 +389,11 @@ function M.clearMark(server, battle, u, key) M.removeKey(server, battle, u, M.MA
 --- with the script counting the rounds itself (mark <script>|left). Adding it again only refreshes (the larger value wins)
 function M.setEffect(server, battle, u, script, val, left, icon)
 	local key = "h7Wf:" .. script
-	local old = byStacking(u, "COMBAT_EVENT_TRIGGER", key)
+	local old = byStacking(u, "BATTLE_EVENT_TRIGGER", key)
 	local oldVal = (old ~= nil and old:size() > 0) and old:getBonus(1):getVal() or 0
 	if old ~= nil and old:size() > 0 then server:removeUnitBonuses(battle, u, old) end
 	server:addUnitBonus(battle, u, {
-		type = "COMBAT_EVENT_TRIGGER", subtype = MOD .. script, val = math.max(val, oldVal), stacking = key,
+		type = "BATTLE_EVENT_TRIGGER", subtype = MOD .. script, val = math.max(val, oldVal), stacking = key,
 		duration = ENUM.BonusDuration.oneBattle, sourceType = ENUM.BonusSource.other,
 		valueType = ENUM.BonusValueType.additiveValue, icon = icon
 	}, false)
@@ -401,13 +401,13 @@ function M.setEffect(server, battle, u, script, val, left, icon)
 end
 
 function M.effectVal(u, script)
-	local list = byStacking(u, "COMBAT_EVENT_TRIGGER", "h7Wf:" .. script)
+	local list = byStacking(u, "BATTLE_EVENT_TRIGGER", "h7Wf:" .. script)
 	if list == nil or list:size() == 0 then return nil end
 	return list:getBonus(1):getVal()
 end
 
 function M.clearEffect(server, battle, u, script)
-	M.removeKey(server, battle, u, "COMBAT_EVENT_TRIGGER", "h7Wf:" .. script)
+	M.removeKey(server, battle, u, "BATTLE_EVENT_TRIGGER", "h7Wf:" .. script)
 	M.clearMark(server, battle, u, "h7Wf:" .. script .. "|left")
 end
 

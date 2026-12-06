@@ -1,7 +1,7 @@
 // Heroes 6 memorial: script registration of Inferno creatures
 {
 	"h6Laughter": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Laughter",
 		"patches": [],
 		"priority": 0,
@@ -29,7 +29,7 @@
 		"description": ""
 	},
 	"h6Gluttony": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Gluttony",
 		"patches": [],
 		"priority": 0,
@@ -45,7 +45,7 @@
 		"description": ""
 	},
 	"h6Reflect": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Reflect",
 		"patches": [],
 		"priority": 0,
@@ -67,7 +67,7 @@
 		"description": ""
 	},
 	"h6Proliferate": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Proliferate",
 		"patches": [],
 		"priority": 0,
@@ -89,7 +89,7 @@
 		"description": ""
 	},
 	"h6TasteOfPain": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6TasteOfPain",
 		"patches": [],
 		"priority": 0,
@@ -108,7 +108,7 @@
 		"description": ""
 	},
 	"h6Taunt": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6Taunt",
 		"patches": [],
 		"priority": 0,
@@ -124,7 +124,7 @@
 		"description": ""
 	},
 	"h6HatefulRetaliation": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6HatefulRetaliation",
 		"patches": [],
 		"priority": 0,

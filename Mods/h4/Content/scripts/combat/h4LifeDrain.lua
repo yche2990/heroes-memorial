@@ -1,7 +1,7 @@
 --- Heroes IV Memorial: Life Drain. Rules as the engine's combat/lifeDrain (called directly).
 --- Checked frame by frame against recordings in round 575: the Heroes IV vampire's drain is only the vampire's own attack animation (body turns purple, a blue energy stream in its hand, already in the creature's attack animation);
 --- no extra effect is played on the target or the vampire, only the Drain Life sound. So the engine's SP06_ is replaced by an empty animation plus the Heroes IV Drain Life sound.
-local Core = require("combat/lifeDrain")
+local Core = require("battleEvent/lifeDrain")
 local Fx = require("heroes-memorial.h4:combat/h4FxCore")
 local Script = setmetatable({}, {__index = Core})
 Script.__index = Script

@@ -1,6 +1,6 @@
 --- H6 Dynasty Weapon, Crystal Rose Staff level 4 "Liandra's Resolve": when an own stack's count drops below pct% of the starting count, it gets "Ignore Pain":
 --- damage taken this battle -val% (approximation). Once per stack.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

@@ -278,7 +278,7 @@
 		}
 	},
 	"h5RegenTick": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h5RegenTick",
 		"patches": [],
 		"priority": 0,
@@ -351,7 +351,7 @@
 		}
 	},
 	"h47Stealth": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h47Stealth",
 		"patches": [],
 		"priority": 0,

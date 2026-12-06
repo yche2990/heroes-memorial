@@ -290,7 +290,7 @@
 		}
 	},
 	"h6dynTransferLifeHit": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynTransferLifeHit",
 		"patches": [],
 		"priority": 0,
@@ -302,7 +302,7 @@
 		"description": ""
 	},
 	"h6dynShield": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynShield",
 		"patches": [],
 		"priority": 0,
@@ -337,7 +337,7 @@
 		]
 	},
 	"h6dynDot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynDot",
 		"patches": [],
 		"priority": 0,
@@ -377,7 +377,7 @@
 		"description": ""
 	},
 	"h6dynReflect": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynReflect",
 		"patches": [],
 		"priority": 0,
@@ -393,7 +393,7 @@
 		"description": ""
 	},
 	"h6dynRoundGrowth": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynRoundGrowth",
 		"patches": [],
 		"priority": 0,
@@ -421,7 +421,7 @@
 		]
 	},
 	"h6dynEnemyDeath": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynEnemyDeath",
 		"patches": [],
 		"priority": 100,
@@ -446,7 +446,7 @@
 		]
 	},
 	"h6dynStartBuff": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynStartBuff",
 		"patches": [],
 		"priority": 0,
@@ -480,7 +480,7 @@
 		]
 	},
 	"h6dynLastStand": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynLastStand",
 		"patches": [],
 		"priority": 0,
@@ -508,7 +508,7 @@
 		]
 	},
 	"h6dynDealtTracker": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynDealtTracker",
 		"patches": [],
 		"priority": 0,
@@ -520,7 +520,7 @@
 		"description": ""
 	},
 	"h6dynFocus": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynFocus",
 		"patches": [],
 		"priority": 0,
@@ -545,7 +545,7 @@
 		]
 	},
 	"h6dynDazeOnSpell": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynDazeOnSpell",
 		"patches": [],
 		"priority": 0,
@@ -579,7 +579,7 @@
 		]
 	},
 	"h6dynWindsOfMagic": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynWindsOfMagic",
 		"patches": [],
 		"priority": 0,
@@ -601,7 +601,7 @@
 		"description": ""
 	},
 	"h6dynManaDrain": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6dynManaDrain",
 		"patches": [],
 		"priority": 0,

@@ -1,5 +1,5 @@
 --- Burning Heart (H6): Morale cannot be lowered by magic while it lasts; a morale-lowering spell received is dispelled.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local S = require("lib/h6SpLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

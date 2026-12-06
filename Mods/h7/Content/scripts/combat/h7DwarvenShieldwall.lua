@@ -1,5 +1,5 @@
 local Proxy = require("lib/kadAiProxy")   -- Round 352: precise bonus removal (removal ignores the stacking group, see removeExact)
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local A = require("heroes-memorial.h7:combat/h7AuraLib")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

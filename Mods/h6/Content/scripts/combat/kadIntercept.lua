@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local BattleLog = require("battleLog")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -55,7 +55,7 @@ end
 --- Interceptor's damage percentage (value of the visible bonus, largest of several); 0 if it is not an interceptor
 local function interceptPct(unit)
 	local best = 0
-	local list = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" })
+	local list = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" })
 	for i = 1, list:size() do
 		local b = list:getBonus(i)
 		if b:getStacking() == CARRIER then best = math.max(best, b:getVal()) end

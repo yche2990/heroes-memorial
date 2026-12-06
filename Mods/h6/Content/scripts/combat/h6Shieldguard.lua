@@ -1,4 +1,4 @@
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local BattleLog = require("battleLog")
 local Proxy = require("lib/kadAiProxy") -- Round 354: the shared reduction is removed selectively, with removeExact
 local Script = setmetatable({}, {__index = Base})

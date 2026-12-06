@@ -36,8 +36,8 @@ function Script:apply(mechanics, server, target)
 	end
 	L.show(server, battle, units, self.animation, self.sound)
 	for _, u in ipairs(units) do
-		L.removeByStacking(server, battle, u, "COMBAT_EVENT_TRIGGER", "h6MmJudgement")
-		M.addOther(server, battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmJudgementHit", val = p, stacking = "h6MmJudgement",
+		L.removeByStacking(server, battle, u, "BATTLE_EVENT_TRIGGER", "h6MmJudgement")
+		M.addOther(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "heroes-memorial.h6:h6MmJudgementHit", val = p, stacking = "h6MmJudgement",
 			icon = "h6/abilities/mm_HourOfJudgement" }, 1)
 	end
 	server:refreshBattleUnits(battle)

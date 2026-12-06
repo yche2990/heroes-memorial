@@ -29,7 +29,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -128,7 +128,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -193,7 +193,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -258,7 +258,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -343,7 +343,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -428,7 +428,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -527,7 +527,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -592,7 +592,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -677,7 +677,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -762,7 +762,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -878,7 +878,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -963,7 +963,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1048,7 +1048,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1163,7 +1163,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1248,7 +1248,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1333,7 +1333,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1361,7 +1361,7 @@
 				"hidden": true
 			},
 			"h7WarfareFastReload": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareFastReload",
 				"icon": "h7/abilities/h7wfFastReload"
 			}
@@ -1437,7 +1437,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1502,7 +1502,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1587,7 +1587,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1672,7 +1672,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1700,7 +1700,7 @@
 				"hidden": true
 			},
 			"h7WarfareHarrowShot": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareHarrowShot",
 				"icon": "h7/abilities/h7wfHarrowingVision"
 			}
@@ -1776,7 +1776,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1841,7 +1841,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -1926,7 +1926,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -2011,7 +2011,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -2110,7 +2110,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -2175,7 +2175,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"
@@ -2260,7 +2260,7 @@
 				"type": "SIEGE_WEAPON"
 			},
 			"h7WarfareLink": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "h7WarfareLink",
 				"hidden": true,
 				"description": "~"

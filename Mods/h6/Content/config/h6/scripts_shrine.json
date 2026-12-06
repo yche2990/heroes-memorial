@@ -357,7 +357,7 @@
 		}
 	},
 	"h6MmDmgTrack": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmDmgTrack",
 		"patches": [],
 		"priority": 0,
@@ -368,7 +368,7 @@
 		}
 	},
 	"h6MmJudgementHit": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmJudgementHit",
 		"patches": [],
 		"priority": 0,
@@ -379,7 +379,7 @@
 		}
 	},
 	"h6MmChaosHit": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmChaosHit",
 		"patches": [],
 		"priority": 0,
@@ -390,7 +390,7 @@
 		}
 	},
 	"h6MmDoomTick": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmDoomTick",
 		"patches": [],
 		"priority": 0,
@@ -408,7 +408,7 @@
 		}
 	},
 	"h6MmFeignHit": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmFeignHit",
 		"patches": [],
 		"priority": 0,
@@ -419,7 +419,7 @@
 		}
 	},
 	"h6MmFeignEnd": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmFeignEnd",
 		"patches": [],
 		"priority": 0,
@@ -430,7 +430,7 @@
 		}
 	},
 	"h6MmLure": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmLure",
 		"patches": [],
 		"priority": 0,
@@ -441,7 +441,7 @@
 		}
 	},
 	"h6MmShadeAura": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmShadeAura",
 		"patches": [],
 		"priority": 0,
@@ -452,7 +452,7 @@
 		}
 	},
 	"h6MmShadeLink": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmShadeLink",
 		"patches": [],
 		"priority": 0,
@@ -463,7 +463,7 @@
 		}
 	},
 	"h6MmJinx": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/h6MmJinx",
 		"patches": [],
 		"priority": 0,

@@ -27,7 +27,7 @@
 					"stacking": "h6RcGateOn"
 				},
 				"h6RcGateCharge": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "heroes-memorial.h6:h6RcGateCharge",
 					"val": 0,
 					"hidden": true,
@@ -102,7 +102,7 @@
 					"stacking": "h6RcGateOn"
 				},
 				"h6RcGateCharge": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "heroes-memorial.h6:h6RcGateCharge",
 					"val": 0,
 					"hidden": true,
@@ -177,7 +177,7 @@
 					"stacking": "h6RcGateOn"
 				},
 				"h6RcGateCharge": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "heroes-memorial.h6:h6RcGateCharge",
 					"val": 0,
 					"hidden": true,
@@ -252,7 +252,7 @@
 					"stacking": "h6RcGateOn"
 				},
 				"h6RcGateCharge": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "heroes-memorial.h6:h6RcGateCharge",
 					"val": 0,
 					"hidden": true,
@@ -315,7 +315,7 @@
 					"stacking": "h6RcRageOn"
 				},
 				"h6RcRageCharge": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "heroes-memorial.h6:h6RcRageCharge",
 					"val": 0,
 					"hidden": true,
